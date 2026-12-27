@@ -1,0 +1,39 @@
+name: Unpack deploy package
+on:
+  push:
+    paths:
+      - ".github/workflows/unpack-deploy.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract deploy zip to repository root
+        run: |
+          set -euo pipefail
+          test -f local-business-concepts-deploy.zip
+          rm -rf /tmp/deploy
+          mkdir -p /tmp/deploy
+          python3 -c "import zipfile; zipfile.ZipFile('local-business-concepts-deploy.zip').extractall('/tmp/deploy')"
+          rm -rf /tmp/deploy/__MACOSX
+          src=/tmp/deploy
+          count=$(find /tmp/deploy -mindepth 1 -maxdepth 1 | wc -l)
+          if [ ! -f /tmp/deploy/index.html ] && [ "$count" -eq 1 ]; then
+            only=$(find /tmp/deploy -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ]; then src="$only"; fi
+          fi
+          echo "Deploy source: $src"
+          find "$src" -maxdepth 3 -print
+          cp -a "$src"/. .
+          rm -f local-business-concepts-deploy.zip
+          rm -f .github/workflows/unpack-deploy.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Deploy local business concepts site contents"
+          git push
