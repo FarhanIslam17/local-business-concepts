@@ -1,22 +1,99 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Health Bound Health Network — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#ecfdf5;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#065f46;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(120deg,#111827,#065f46)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #065f46;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#065f46;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Health Bound Health Network, Hamilton.">
+<title>Health Bound Health Network — Design Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Source Sans 3',system-ui,sans-serif;color:#16283a;background:#eef3f1;line-height:1.6}
+:focus-visible{outline:3px solid #e07a3f;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.bar{background:#10222e;color:#ffd9a8;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:15px 5vw;background:rgba(238,243,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid #d3ded8}
+.logo{font-family:Sora;font-weight:800;font-size:21px;line-height:1.15}.logo span{color:#1d7a5f}.logo small{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#5f7482;font-weight:600}
+nav{display:flex;gap:26px;font-weight:600}nav a{text-decoration:none;color:inherit}nav a:hover{color:#1d7a5f}
+.btn{display:inline-block;background:#1d7a5f;color:#fff;padding:13px 24px;border-radius:12px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:15px;transition:.25s}.btn:hover{background:#145c47;transform:translateY(-2px)}
+.btn.alt{background:#fff;color:#16283a;border:1.5px solid #b9cbc2}.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;padding:60px 5vw;max-width:1400px;margin:auto}
+.k{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700;color:#1d7a5f}
+h1{font-family:Sora;font-size:clamp(42px,5.6vw,76px);line-height:1.05;letter-spacing:-.02em;margin:16px 0}h1 span{color:#1d7a5f}
+.lede{font-size:19px;color:#43586a;max-width:52ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.panel{background:#fff;border-radius:24px;padding:14px;box-shadow:0 24px 60px rgba(22,40,58,.14);transform:rotate(1.2deg)}
+.panel img{width:100%;height:340px;object-fit:cover;border-radius:16px;display:block;background:linear-gradient(140deg,#1d7a5f,#10222e)}
+.panel .row{display:flex;justify-content:space-between;gap:12px;padding:16px 10px 6px;font-size:14px}.panel b{font-family:Sora}
+.pill{background:#e3f0e9;color:#145c47;border-radius:999px;padding:3px 12px;font-weight:700;font-size:12px}
+.fix{max-width:1300px;margin:0 auto;padding:18px 26px;background:#fff;border-left:5px solid #e07a3f;border-radius:0 14px 14px 0;width:calc(100% - 10vw)}
+section{padding:64px 5vw;max-width:1400px;margin:auto}h2{font-family:Sora;font-size:clamp(30px,4vw,50px);letter-spacing:-.02em;line-height:1.12;margin:8px 0 12px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}.fbtn{background:#fff;border:1.5px solid #b9cbc2;padding:10px 20px;border-radius:999px;cursor:pointer;font:inherit;font-weight:700}
+.fbtn[aria-pressed="true"]{background:#16283a;color:#fff;border-color:#16283a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(22,40,58,.07);transition:.3s}.card:hover{transform:translateY(-5px)}
+.card .ic{font-size:30px}.card h3{font-family:Sora;margin:12px 0 6px}.card p{color:#52687a;margin:0}.card.hide{display:none}
+.note{font-size:13px;color:#71848f}
+.truth{display:grid;grid-template-columns:1fr 1fr;gap:4vw;background:#10222e;color:#dce8e2;border-radius:28px;padding:52px}
+.truth h2{color:#fff}.truth p{color:#aec4ba}.truth ul{padding-left:20px}.truth li{margin:10px 0}
+.contactbox{background:#fff;color:#16283a;border-radius:18px;padding:28px}.contactbox h3{font-family:Sora;margin-top:0}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}select,input,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1.5px solid #c3d2ca;font:inherit;background:#fff}
+.err{color:#b3401e;min-height:22px;font-weight:600}.summary{background:#eef3f1;border-radius:12px;padding:16px;margin-top:16px;display:none;white-space:pre-line}
+footer{background:#10222e;color:#aec4ba;padding:44px 5vw;font-size:14px}footer strong{color:#fff;font-family:Sora}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.truth,.grid{grid-template-columns:1fr}.truth{padding:32px 22px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#eef3f1;flex-direction:column;padding:18px 5vw}nav.open{display:flex}.burger{display:block}header .btn{display:none}.panel{transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
 </style></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official Health Bound Health Network website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Health Bound Health Network<small>Physio &amp; chiropractic · Hamilton, Ontario</small></div><a class="btn" href="mailto:info@healthbound.ca">Book an appointment</a></header>
-<div class="hero"><div class="k">Hamilton · Physio &amp; chiropractic</div><h1>Hamilton rehab care, easy to find and book.</h1><p>Health Bound Health Network in Hamilton: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Book an appointment</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> One address, one Saturday-hours answer, one contact block.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Physiotherapy</h3><p>What Health Bound Health Network offers, who it is for, and how to get started in Hamilton.</p></article><article><span>02</span><h3>Chiropractic</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Rehabilitation</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Health Bound Health Network · Hamilton, Ontario<br>info@healthbound.ca</p></div><a class="btn" href="mailto:info@healthbound.ca">Book an appointment</a></div></section>
-<footer><strong>Health Bound Health Network</strong> · Hamilton, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Health Bound Health Network. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">Health<span>Bound</span> Health Network<small>Hamilton · Ontario</small></div>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="let n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+<nav><a href="#care">Care finder</a><a href="#visit">Visit info</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Ask about care</a></header>
+<main id="main">
+<div class="hero"><div class="rv"><div class="k">Physiotherapy · Chiropractic · Hamilton</div>
+<h1>One team. One address. <span>One clear answer.</span></h1>
+<p class="lede">Rehab care in Hamilton without the runaround — find the right kind of care for what's bothering you, then reach one consistent contact.</p>
+<div class="cta"><a class="btn" href="#care">Find my care</a><a class="btn alt" href="#visit">Visit information</a></div></div>
+<div class="panel rv"><img src="https://images.unsplash.com/photo-1638202993928-7267aad84c31?q=80&w=1200&auto=format&fit=crop" alt="Clinician reviewing information on a tablet (stock photo)" onerror="this.remove()">
+<div class="row"><div><b>Start with the care finder</b><br>Pick an area — see where to begin.</div><span class="pill">2 min</span></div></div></div>
+<p class="fix"><strong>What this concept fixes:</strong> conflicting address and Saturday hours replaced by one verified source of truth, shown identically in the header, visit section and footer.</p>
+<section id="care" class="rv"><div class="k">Care finder</div><h2>What's bothering you?</h2>
+<p style="color:#43586a;max-width:64ch">Filter by area to see the kind of care usually involved. This is navigation help, not a diagnosis — the clinic assesses you properly.</p>
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1600&auto=format&fit=crop" alt="Clinician consulting with a patient (stock photo)" loading="lazy" onerror="this.remove()" style="width:100%;height:340px;object-fit:cover;border-radius:22px;display:block;margin-top:28px">
+<div class="filters" role="group" aria-label="Filter care by area">
+<button class="fbtn" aria-pressed="true" data-f="all">Everything</button>
+<button class="fbtn" aria-pressed="false" data-f="back">Back &amp; neck</button>
+<button class="fbtn" aria-pressed="false" data-f="joint">Joints &amp; limbs</button>
+<button class="fbtn" aria-pressed="false" data-f="recovery">Injury recovery</button></div>
+<div class="grid" id="cards">
+<article class="card" data-c="back"><div class="ic" aria-hidden="true">🧭</div><h3>Physiotherapy assessment</h3><p>A structured first look at movement, strength and pain — then a plan with milestones you can track.</p></article>
+<article class="card" data-c="back"><div class="ic" aria-hidden="true">👐</div><h3>Chiropractic care</h3><p>Hands-on care for spine and joint complaints, explained before anything happens.</p></article>
+<article class="card" data-c="joint"><div class="ic" aria-hidden="true">🦵</div><h3>Joint &amp; limb rehab</h3><p>Progressive exercise and manual therapy for knees, shoulders, ankles and everything between.</p></article>
+<article class="card" data-c="recovery"><div class="ic" aria-hidden="true">🏃</div><h3>Return-to-activity plans</h3><p>Staged loading so getting back to work, sport or the garden doesn't set you back.</p></article>
+<article class="card" data-c="recovery"><div class="ic" aria-hidden="true">🩹</div><h3>Post-injury rehabilitation</h3><p>Coordinated rehab after accidents and injuries, with paperwork guidance along the way.</p></article>
+<article class="card" data-c="joint"><div class="ic" aria-hidden="true">💪</div><h3>Strength &amp; mobility</h3><p>Targeted programs for stiffness, weakness and the aches that creep up on desk workers.</p></article>
+</div><p class="note">Example care structure for the concept — final services to be confirmed with the clinic. If you have severe or worsening symptoms, seek urgent medical care.</p></section>
+<section id="visit"><div class="truth rv"><div><div class="k" style="color:#ffd9a8">Visit information</div>
+<h2>No more conflicting details.</h2>
+<p>The current web presence shows different addresses, different Saturday hours and three phone numbers. A real version of this page would carry exactly one verified set:</p>
+<ul><li>One clinic address, confirmed by the business</li><li>One set of hours, including Saturdays</li><li>One phone number and one email, everywhere</li><li>Parking and transit notes checked on the ground</li></ul>
+<p>Until the business confirms those details, this concept deliberately publishes none of them rather than guessing.</p></div>
+<div class="contactbox" id="contact"><h3>Ask about care</h3>
+<form id="f" novalidate>
+<label for="area">Area of concern</label><select id="area"><option value="">Choose one…</option><option>Back or neck</option><option>Shoulder / arm</option><option>Knee / leg</option><option>Injury recovery</option><option>Other</option></select>
+<label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name">
+<label for="msg">Briefly, what's going on? (optional)</label><textarea id="msg" rows="3"></textarea>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit">Compose my email</button>
+<div class="summary" id="sum" aria-live="polite"></div>
+<p class="note">Opens your own mail app addressed to info@healthbound.ca. This page submits and books nothing.</p>
+</form></div></div></section>
+</main>
+<footer><strong>Health Bound Health Network</strong> · Hamilton, Ontario · info@healthbound.ca
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Health Bound Health Network. Stock photography via Unsplash. No reviews, prices, hours, addresses or credentials are claimed here; all details to be confirmed with the business before any real site is published.</p></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fbtn').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+document.querySelectorAll('#cards .card').forEach(c=>c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f));});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const a=document.getElementById('area').value,n=document.getElementById('name').value.trim(),m=document.getElementById('msg').value.trim(),err=document.getElementById('err'),sum=document.getElementById('sum');
+if(!a||!n){err.textContent='Choose an area of concern and add your name.';sum.style.display='none';return}
+err.textContent='';const body='Hello Health Bound Health Network,\n\nI would like to ask about care.\nArea of concern: '+a+'\nName: '+n+(m?'\nDetails: '+m:'')+'\n\nThank you.';
+sum.textContent='Your email is ready in your mail app:\n\n'+body;sum.style.display='block';
+location.href='mailto:info@healthbound.ca?subject='+encodeURIComponent('Care enquiry — '+a)+'&body='+encodeURIComponent(body);});
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

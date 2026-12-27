@@ -1,22 +1,98 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Clean Comfort Home Improvements — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#f7fee7;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#365314;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(145deg,#111827,#365314)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #365314;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#365314;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Clean Comfort Home Improvements website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Clean Comfort Home Improvements<small>Roofing &amp; renovations · Kingston, Ontario</small></div><a class="btn" href="mailto:info@cleanrenos.com">Get a quote</a></header>
-<div class="hero"><div class="k">Kingston · Roofing &amp; renovations</div><h1>Kingston roofing and home improvements.</h1><p>Clean Comfort Home Improvements in Kingston: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Get a quote</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> One brand, one domain story, logos that link correctly.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Roofing</h3><p>What Clean Comfort Home Improvements offers, who it is for, and how to get started in Kingston.</p></article><article><span>02</span><h3>Home improvements</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Renovations</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Clean Comfort Home Improvements · Kingston, Ontario<br>info@cleanrenos.com</p></div><a class="btn" href="mailto:info@cleanrenos.com">Get a quote</a></div></section>
-<footer><strong>Clean Comfort Home Improvements</strong> · Kingston, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Clean Comfort Home Improvements. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Clean Comfort Home Improvements in Kingston: roofing, home improvements and renovations with a project planner.">
+<title>Clean Comfort Home Improvements — Design Concept | Kingston</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:'Public Sans',system-ui;background:#f6f1e7;color:#26332a}.bar{background:#33473a;color:#f6f1e7}
+.wrap{max-width:1200px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#f6f1e7ee;backdrop-filter:blur(8px)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:18px}.logo{font-family:Fraunces,serif;font-size:1.35rem;font-weight:700;text-decoration:none}.logo span{display:block;font:700 .68rem 'Public Sans';letter-spacing:.24em;text-transform:uppercase;color:#7a8b6f}
+#nav{display:flex;gap:26px}#nav a{text-decoration:none;font-weight:600}#menuBtn{display:none;background:none;border:1.5px solid #33473a;border-radius:99px;padding:8px 16px;font:inherit}
+.btn{display:inline-block;background:#33473a;color:#f6f1e7;border:0;padding:15px 28px;border-radius:99px;font:700 1rem 'Public Sans';cursor:pointer;text-decoration:none;transition:.25s}.btn:hover{background:#47634f;transform:translateY(-2px)}.btn.alt{background:transparent;color:#33473a;border:1.5px solid #33473a}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center;padding:72px 0 88px}
+.k{letter-spacing:.26em;text-transform:uppercase;font-weight:800;font-size:.78rem;color:#7a8b6f}
+h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2.9rem,6.4vw,5.4rem);line-height:1.02;margin:.3em 0}h1 i{color:#b0713c}
+.hero p{font-size:1.16rem;color:#4c5a4f;max-width:50ch}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;box-shadow:24px 24px 0 #dfe4d2}.arch img{height:620px;width:100%;object-fit:cover}
+section{padding:88px 0}h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(2.1rem,4.4vw,3.3rem);line-height:1.08;margin:0 0 14px}
+.lede{color:#4c5a4f;max-width:60ch;font-size:1.1rem}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:36px 0 0}.tabs button{font:700 1rem 'Public Sans';padding:12px 22px;border-radius:99px;border:1.5px solid #33473a;background:transparent;color:#33473a;cursor:pointer}
+.tabs button[aria-selected=true]{background:#33473a;color:#f6f1e7}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;background:#fffdf7;border:1px solid #e3dcc9;border-radius:28px;padding:clamp(24px,4vw,52px);margin-top:22px}
+.panel img{border-radius:20px;height:360px;width:100%;object-fit:cover}.panel h3{font-family:Fraunces,serif;font-size:2rem;margin:0 0 10px}.panel p,.panel li{color:#4c5a4f}
+.fix{background:#e9e4d2;border-radius:28px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}.fix strong{font-family:Fraunces,serif;font-size:1.7rem}.fix p{margin:0;color:#4c5a4f}
+.builder{background:#33473a;color:#f6f1e7;border-radius:32px;padding:clamp(26px,4.5vw,56px)}.builder .lede{color:#cfd8c9}.builder label span{color:#f6f1e7}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#b9c6b2;font-size:.9rem}.builder .btn{background:#e8b07d;color:#2a1c0e}.builder .btn.alt{background:transparent;color:#f6f1e7;border-color:#f6f1e7}
+.faq p{color:#4c5a4f}footer{padding:48px 0;color:#5c6a5e;border-top:1px solid #ddd5bf}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+@media(max-width:880px){.hero,.panel,.fix{grid-template-columns:1fr}.arch img{height:400px}#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#f6f1e7;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:60px 0}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Clean Comfort Home Improvements website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top">Clean Comfort<span>Home Improvements · Kingston</span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#planner">Project planner</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="wrap hero" id="top"><div class="rv"><p class="k">Kingston, Ontario</p>
+<h1>A calmer home, <i>from the roof down.</i></h1>
+<p>Roofing, home improvements, and renovations under one clear name — so the company you found is the company you are actually writing to.</p>
+<div class="cta"><a class="btn" href="#planner">Plan my project</a><a class="btn alt" href="#services">Explore services</a></div></div>
+<div class="arch rv"><img src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=1600&q=80" alt="Stock photo of a bright home exterior illustrating this design concept" onerror="this.style.opacity='0'"></div></div>
+<section id="services" style="padding-top:0"><div class="wrap"><p class="k rv">Services</p><h2 class="rv">One home.<br>Three kinds of care.</h2>
+<p class="lede rv">Pick a tab. Each one explains what to describe in a first message, so your quote request arrives complete.</p>
+<div class="tabs" role="tablist" aria-label="Services">
+<button role="tab" data-tab="roof" aria-selected="true">Roofing</button>
+<button role="tab" data-tab="improve" aria-selected="false">Home improvements</button>
+<button role="tab" data-tab="reno" aria-selected="false">Renovations</button></div>
+<div class="panel" data-panel="roof" ><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=80" alt="Stock photo of a house with a pitched roof" loading="lazy" onerror="this.style.opacity='0'"><div><h3>Roofing</h3><p>The roof is the first line of comfort. Describe what you are seeing and roughly how old the roof is, if you know.</p><ul><li>Leaks, staining, or visible wear</li><li>Approximate roof age, if known</li><li>Your Kingston-area location</li></ul></div></div>
+<div class="panel" data-panel="improve" hidden><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Stock photo of a renovated living space" loading="lazy" onerror="this.style.opacity='0'"><div><h3>Home improvements</h3><p>Smaller projects that make daily life easier. A short list of what is not working is the best starting point.</p><ul><li>What you want changed, room by room</li><li>Anything that must stay as it is</li><li>Your ideal timing</li></ul></div></div>
+<div class="panel" data-panel="reno" hidden><img src="https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=1200&q=80" alt="Stock photo of a kitchen renovation in progress" loading="lazy" onerror="this.style.opacity='0'"><div><h3>Renovations</h3><p>Bigger transformations, scoped in plain language before anyone talks numbers.</p><ul><li>Rooms involved and current condition</li><li>How you use the space today</li><li>Must-haves versus nice-to-haves</li></ul></div></div>
+</div></section>
+<div class="wrap"><div class="fix rv"><strong>What this concept fixes</strong><p>One brand and one domain story. The current setup mixes names and mislinked logos; here, every page, button, and email points to the same company.</p></div></div>
+<section id="planner"><div class="wrap"><div class="builder rv"><p class="k" style="color:#e8b07d">Project planner</p><h2>Tell us about the project</h2>
+<p class="lede">Four quick choices, then your words. The planner assembles a tidy quote request you can review before sending.</p>
+<form id="enquiry" data-email="info@cleanrenos.com" data-subject="Quote request — Clean Comfort Home Improvements (concept)" novalidate>
+<div class="fgrid"><label><span>Project type</span><select name="Project type"><option>Roofing</option><option>Home improvement</option><option>Renovation</option><option>Not sure yet</option></select></label><label><span>Where in the home?</span><select name="Area"><option>Roof / exterior</option><option>Kitchen</option><option>Bathroom</option><option>Living spaces</option><option>Whole home</option><option>Other</option></select></label><label><span>Timing</span><select name="Timing"><option>As soon as possible</option><option>This season</option><option>Planning ahead</option></select></label><label><span>Town / neighbourhood</span><input name="Location" type="text" placeholder="e.g. Kingston"></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>Describe the project in your own words *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my quote request</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:info@cleanrenos.com">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Good to know</h2>
+<details><summary>Do I need measurements or photos first?</summary><p>No. A plain description starts the conversation; the business can ask for photos or a visit from there.</p></details>
+<details><summary>Does this page send my request?</summary><p>No — it is an unofficial concept. It prepares the message; you send it from your own email app, or copy it.</p></details>
+<details><summary>How do I reach the business?</summary><p>Email <a href="mailto:info@cleanrenos.com">info@cleanrenos.com</a>.</p></details>
+</div></section></main>
+<footer><div class="wrap foot"><div><strong>Clean Comfort Home Improvements</strong> · Kingston, Ontario<br><a href="mailto:info@cleanrenos.com">info@cleanrenos.com</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Clean Comfort Home Improvements. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

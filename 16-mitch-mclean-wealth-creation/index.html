@@ -1,22 +1,206 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Mitch McLean Wealth Creation — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#f0fdf4;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#14532d;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(145deg,#111827,#14532d)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #14532d;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#14532d;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mitch McLean Wealth Creation — Design Concept</title>
+<meta name="description" content="Unofficial design concept for Mitch McLean Wealth Creation, financial guidance in Ottawa, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--pine:#0e2a22;--pine-2:#123830;--cream:#f3efe4;--gold:#c8a45d;--mut:#9db4aa;--ink:#1c2b26;--line:#d9d2bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.bar{background:#081a15;color:#e5d9b8;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 5%;background:rgba(14,42,34,.96);color:var(--cream);backdrop-filter:blur(10px)}
+.logo{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;line-height:1}
+.logo small{display:block;font-family:Inter;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:5px}
+nav{display:flex;gap:28px;font-weight:600;font-size:14px}nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#14231d;padding:14px 28px;text-decoration:none;font-weight:700;border:1px solid var(--gold);transition:.25s;cursor:pointer;font:inherit}
+.btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:#ffffff55}.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.dark:hover{color:var(--pine);border-color:var(--pine)}
+.hero{background:radial-gradient(1100px 600px at 85% -10%,#1d4a3c,var(--pine) 60%);color:var(--cream);padding:88px 7% 96px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:center;position:relative;z-index:1}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:44px;height:1px;background:var(--gold)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(52px,6.4vw,96px);line-height:1.0;margin:26px 0}
+h1 em{color:var(--gold)}
+.hero p{color:#c4d4cc;font-size:18px;max-width:52ch;margin:0 0 36px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:580px;object-fit:cover;display:block;border:1px solid #c8a45d55}
+.hero-img:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #c8a45d66;z-index:-1}
+.hero-img figcaption{position:absolute;left:24px;bottom:24px;background:rgba(8,26,21,.88);border-left:3px solid var(--gold);padding:18px 22px;max-width:330px;backdrop-filter:blur(6px)}
+.hero-img figcaption strong{font-family:"Cormorant Garamond",serif;font-size:22px;display:block}
+.hero-img figcaption span{color:#c4d4cc;font-size:14px}
+section{padding:96px 7%}
+.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:11px;font-weight:700;color:#7d6228}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,4.8vw,64px);line-height:1.05;margin:14px 0 16px;max-width:18ch}
+.lead{color:#5a6a62;font-size:17px;max-width:58ch}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:50px;background:#fbf8ef}
+.pillar{padding:40px 36px;border-left:1px solid var(--line)}.pillar:first-child{border-left:0}
+.pillar .rn{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold);font-size:22px}
+.pillar h3{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;margin:14px 0 10px}
+.pillar p{color:#5a6a62;margin:0}
+/* projection tool */
+.tool{background:var(--pine);color:var(--cream);border-radius:4px;margin:0 3%;padding:64px;display:grid;grid-template-columns:1fr 1.1fr;gap:60px}
+.tool h2{color:#fff}.tool .lead{color:var(--mut)}
+.ctrl{margin:28px 0}.ctrl label{display:flex;justify-content:space-between;font-weight:600;font-size:14px;margin-bottom:10px}
+.ctrl output{color:var(--gold);font-variant-numeric:tabular-nums;font-weight:700}
+input[type=range]{width:100%;accent-color:var(--gold);height:28px;cursor:pointer}
+.chart-box{background:#ffffff08;border:1px solid #ffffff22;padding:30px;align-self:center}
+.chart-box small{letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:var(--mut);font-weight:700}
+.chart-box .big{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,5vw,66px);line-height:1.05;margin:10px 0 4px}
+.chart-box .sub{color:var(--mut);font-size:14px;margin-bottom:20px}
+svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:24px;font-size:13px;color:var(--mut);margin-top:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-1px}
+.note{font-size:13px;color:#7d968b;margin-top:18px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:50px}
+.step{border-top:2px solid var(--pine);padding-top:24px}
+.step i{font-family:"Cormorant Garamond",serif;font-style:italic;color:#9a7c3f;font-size:20px}
+.step h3{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;margin:12px 0 8px}
+.step p{color:#5a6a62;margin:0;font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.split img{width:100%;height:540px;object-fit:cover}
+.quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(27px,3.2vw,40px);line-height:1.3;margin:22px 0}
+.split p{color:#5a6a62}
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:24px;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary:after{content:"+";color:#9a7c3f}.faq details[open] summary:after{content:"–"}
+.faq p{color:#5a6a62;margin:0 0 22px;max-width:66ch}
+.contact{background:var(--pine);color:var(--cream);padding:96px 7%;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.contact h2{color:#fff}.contact p{color:#c4d4cc}
+form{display:grid;gap:14px}
+label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#c4d4cc}
+input,select,textarea{width:100%;margin-top:8px;padding:15px 16px;border:1px solid #ffffff3d;background:#ffffff0d;color:#fff;font:inherit;border-radius:0;text-transform:none;letter-spacing:0}
+select option{color:#111}textarea{min-height:104px;resize:vertical}
+.form-msg{display:none;background:#ffffff12;border-left:3px solid var(--gold);padding:15px 17px;font-size:15px}
+footer{padding:44px 7%;background:#081a15;color:#8fa89c;font-size:14px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer strong{color:#fff;font-family:"Cormorant Garamond",serif;font-size:22px}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:1020px){nav{display:none}.hero-grid,.tool,.split,.contact{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}
+.pillar{border-left:0;border-top:1px solid var(--line)}.pillar:first-child{border-top:0}.process{grid-template-columns:1fr 1fr}
+.tool{margin:0;padding:48px 6%}section{padding:64px 6%}.hero-img img{height:420px}}
+@media(max-width:560px){.process{grid-template-columns:1fr}header .btn{padding:11px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official Mitch McLean Wealth Creation website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Mitch McLean Wealth Creation<small>Financial services · Ottawa, Ontario</small></div><a class="btn" href="mailto:TeamMcLean@Mandevillepc.com">Book a meeting</a></header>
-<div class="hero"><div class="k">Ottawa · Financial services</div><h1>Ottawa financial guidance with a clear process.</h1><p>Mitch McLean Wealth Creation in Ottawa: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Book a meeting</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> One consistent experience claim; current credentials first.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Financial planning</h3><p>What Mitch McLean Wealth Creation offers, who it is for, and how to get started in Ottawa.</p></article><article><span>02</span><h3>Wealth services</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Client support</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Mitch McLean Wealth Creation · Ottawa, Ontario<br>TeamMcLean@Mandevillepc.com</p></div><a class="btn" href="mailto:TeamMcLean@Mandevillepc.com">Book a meeting</a></div></section>
-<footer><strong>Mitch McLean Wealth Creation</strong> · Ottawa, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Mitch McLean Wealth Creation. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">Mitch McLean<small>Wealth Creation · Ottawa</small></div>
+<nav aria-label="Main"><a href="#pillars">Planning</a><a href="#tool">Projection tool</a><a href="#process">Process</a><a href="#faq">Questions</a></nav>
+<a class="btn" href="#contact">Book a conversation</a></header>
+
+<div class="hero"><div class="hero-grid">
+ <div>
+  <div class="eyebrow">Ottawa, Ontario</div>
+  <h1>Wealth, built <em>on purpose.</em></h1>
+  <p>Financial guidance with a clear process: where you stand, where you are headed, and what to do next — presented with the calm the subject deserves.</p>
+  <div class="hero-cta"><a class="btn" href="#tool">Try the projection tool</a><a class="btn ghost" href="#process">See the process</a></div>
+ </div>
+ <figure class="hero-img" style="margin:0">
+  <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80" alt="Financial charts on a screen in a dark office" onerror="this.style.opacity='0'">
+  <figcaption><strong>A plan you can see</strong><span>Goals, timelines, and trade-offs — on one page, in plain terms.</span></figcaption>
+ </figure>
+</div></div>
+
+<section id="main" id="pillars">
+ <div class="reveal"><div class="kicker">Planning pillars</div><h2>Three questions every plan answers.</h2>
+ <p class="lead">Final services and designations to be confirmed. No awards, years, or figures are claimed here that cannot be verified.</p></div>
+ <div class="pillars reveal">
+  <article class="pillar"><span class="rn">I.</span><h3>Where am I?</h3><p>A complete picture of income, savings, debts, and protections — gathered once, kept current.</p></article>
+  <article class="pillar"><span class="rn">II.</span><h3>Where am I going?</h3><p>Retirement, education, a home, a business — goals with dates and dollar figures attached.</p></article>
+  <article class="pillar"><span class="rn">III.</span><h3>What do I do next?</h3><p>A short, ordered list of actions, reviewed as life and markets change.</p></article>
+ </div>
+</section>
+
+<div class="tool" id="tool">
+ <div class="reveal"><div class="kicker" style="color:var(--gold)">Interactive illustration</div>
+ <h2>What could steady saving become?</h2>
+ <p class="lead">Adjust the sliders to see how time and consistency compound. Hypothetical illustration only — not a prediction, guarantee, or personal advice.</p>
+  <div class="ctrl"><label for="monthly">Monthly contribution <output id="o-monthly"></output></label>
+   <input type="range" id="monthly" min="100" max="3000" step="50" value="750"></div>
+  <div class="ctrl"><label for="years">Years invested <output id="o-years"></output></label>
+   <input type="range" id="years" min="5" max="40" step="1" value="25"></div>
+  <div class="ctrl"><label for="ret">Assumed annual return <output id="o-ret"></output></label>
+   <input type="range" id="ret" min="0" max="10" step="0.25" value="5"></div>
+ </div>
+ <div class="chart-box reveal" aria-live="polite"><small>Hypothetical future value</small>
+  <div class="big" id="r-total">—</div>
+  <div class="sub" id="r-sub">—</div>
+  <svg id="chart" viewBox="0 0 560 240" role="img" aria-label="Chart comparing contributions with hypothetical growth"></svg>
+  <div class="legend"><span><i style="background:#5c7a6c"></i>Your contributions</span><span><i style="background:var(--gold)"></i>Hypothetical growth</span></div>
+  <p class="note">Illustration assumes steady contributions and a constant return, before taxes, fees, and inflation. Markets do not move in straight lines.</p>
+ </div>
+</div>
+
+<section id="process">
+ <div class="reveal"><div class="kicker">The process</div><h2>Four conversations, one plan.</h2></div>
+ <div class="process">
+  <div class="step reveal"><i>First</i><h3>Discovery</h3><p>Goals, family, work, and the numbers as they stand today.</p></div>
+  <div class="step reveal"><i>Second</i><h3>Analysis</h3><p>Gaps and opportunities identified, with trade-offs made explicit.</p></div>
+  <div class="step reveal"><i>Third</i><h3>Recommendations</h3><p>A written plan in plain language — what, why, and in what order.</p></div>
+  <div class="step reveal"><i>Ongoing</i><h3>Reviews</h3><p>Regular check-ins as goals, income, and markets evolve.</p></div>
+ </div>
+</section>
+
+<section style="padding-top:0"><div class="split">
+ <img class="reveal" src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1100&q=80" alt="A city skyline at dusk" loading="lazy" onerror="this.style.opacity='0'">
+ <div class="reveal"><div class="kicker">Why it matters</div>
+ <p class="quote">“Most people do not need more products. They need a sequence — what to do first, and what can wait.”</p>
+ <p>That is the story this concept tells: a named advisor in Ottawa, a visible process, and tools that teach instead of tease. Credentials, affiliations, and disclosures would be stated exactly as registered.</p>
+ <p><a class="btn dark" href="#faq" style="background:var(--pine);border-color:var(--pine);color:var(--cream)">Read common questions</a></p></div>
+</div></section>
+
+<section id="faq" style="padding-top:0">
+ <div class="reveal"><div class="kicker">Questions</div><h2>Before a first meeting.</h2></div>
+ <div class="faq reveal">
+  <details><summary>What should I bring to a first conversation?</summary><p>A rough picture is enough: income, savings and investment statements, debts, insurance, and the goals on your mind. Precision can come later.</p></details>
+  <details><summary>Is the projection tool financial advice?</summary><p>No. It is a hypothetical illustration with assumed returns. Personal advice requires knowing your full situation.</p></details>
+  <details><summary>How are fees handled?</summary><p>Fee and compensation details would be stated plainly on the real site, exactly as they apply — ask directly when you reach out.</p></details>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="reveal"><div class="kicker" style="color:var(--gold)">Contact</div><h2>Start with a conversation.</h2>
+ <p>Mitch McLean Wealth Creation · Ottawa, Ontario<br><a href="mailto:TeamMcLean@Mandevillepc.com" style="color:var(--gold)">TeamMcLean@Mandevillepc.com</a></p>
+ <p style="font-size:14px">Concept form only — submissions are not sent or stored. Use the email link for real contact.</p></div>
+ <form id="cform" class="reveal" novalidate>
+  <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+  <label>I am thinking about…<select name="type"><option>Retirement planning</option><option>Saving for a goal</option><option>Protecting my family</option><option>A second opinion</option><option>Not sure yet</option></select></label>
+  <label>Message<textarea name="msg" required placeholder="What is on your mind?"></textarea></label>
+  <button class="btn" type="submit">Prepare my message</button>
+  <div class="form-msg" id="fmsg" role="status"></div>
+ </form>
+</section>
+
+<footer><div><strong>Mitch McLean Wealth Creation</strong><br>Ottawa, Ontario</div>
+<p style="max-width:62ch;margin:0">Unofficial design concept for illustration only. Not affiliated with or endorsed by Mitch McLean Wealth Creation. No reviews, returns, awards, or credentials are claimed here; details and disclosures to be confirmed before any real site is published. Photography: Unsplash.</p></footer>
+
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'$'+Math.round(n).toLocaleString('en-CA');
+function draw(){const m=+$('monthly').value,y=+$('years').value,r=+$('ret').value/100;
+$('o-monthly').textContent=fmt(m)+'/mo';$('o-years').textContent=y+' years';$('o-ret').textContent=(r*100).toFixed(2).replace(/\.?0+$/,'')+'%';
+const pts=[];let bal=0;const mr=r/12;
+for(let yr=0;yr<=y;yr++){pts.push({yr,bal,contrib:m*12*yr});
+ for(let k=0;k<12;k++)bal=bal*(1+mr)+m;}
+const total=pts[y].bal,contrib=m*12*y;
+$('r-total').textContent=fmt(total);
+$('r-sub').textContent=fmt(contrib)+' contributed over '+y+' years · '+fmt(Math.max(0,total-contrib))+' hypothetical growth';
+const W=560,H=240,P=8,max=total||1;
+const X=yr=>P+(W-2*P)*yr/y, Yv=v=>H-P-(H-2*P)*v/max;
+const line=key=>pts.map((p,i)=>(i?'L':'M')+X(p.yr).toFixed(1)+' '+Yv(p[key]).toFixed(1)).join(' ');
+const area=key=>line(key)+' L'+X(y)+' '+(H-P)+' L'+X(0)+' '+(H-P)+' Z';
+$('chart').innerHTML=
+ '<path d="'+area('bal')+'" fill="#c8a45d" opacity="0.85"/>'+
+ '<path d="'+area('contrib')+'" fill="#5c7a6c"/>'+
+ '<path d="'+line('bal')+'" fill="none" stroke="#e5d9b8" stroke-width="2"/>';}
+['monthly','years','ret'].forEach(id=>$(id).addEventListener('input',draw));draw();
+$('cform').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$('fmsg');
+if(!f.name.value.trim()||!f.msg.value.trim()){m.style.display='block';m.textContent='Please add your name and a message.';return;}
+m.style.display='block';m.innerHTML='Thanks, '+f.name.value.trim().split(' ')[0].replace(/</g,'&lt;')+'. This concept does not send messages — please email <a href="mailto:TeamMcLean@Mandevillepc.com" style="color:var(--gold)">TeamMcLean@Mandevillepc.com</a>.';});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

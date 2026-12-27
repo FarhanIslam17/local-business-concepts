@@ -1,22 +1,97 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tecumseh Gold Exchange — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#fefce8;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#854d0e;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(170deg,#111827,#854d0e)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #854d0e;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#854d0e;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Tecumseh Gold Exchange, Windsor.">
+<title>Tecumseh Gold Exchange — Design Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,system-ui,sans-serif;color:#ece5d3;background:#12100c;line-height:1.65}
+:focus-visible{outline:3px solid #d4af37;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:10px;z-index:9}
+.bar{background:#000;color:#d4af37;text-align:center;padding:9px 16px;font-size:13px;letter-spacing:.05em;border-bottom:1px solid #3a3220}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:rgba(18,16,12,.92);backdrop-filter:blur(10px);border-bottom:1px solid #2c2718}
+.logo{font-family:'Cormorant Garamond',serif;font-size:27px;letter-spacing:.04em}.logo span{color:#d4af37}.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#a99e80}
+nav{display:flex;gap:28px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}nav a{text-decoration:none;color:#ece5d3}nav a:hover{color:#d4af37}
+.btn{display:inline-block;background:linear-gradient(135deg,#e8c766,#b8912a);color:#171307;padding:14px 28px;border-radius:2px;text-decoration:none;font-weight:700;letter-spacing:.05em;border:0;cursor:pointer;font-size:15px;transition:.25s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(212,175,55,.25)}
+.btn.line{background:transparent;color:#ece5d3;border:1px solid #6b5f3d}.burger{display:none;background:none;border:0;font-size:26px;color:#ece5d3;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;padding:76px 5vw;max-width:1400px;margin:auto}
+.k{letter-spacing:.34em;text-transform:uppercase;font-size:11px;color:#d4af37;font-weight:700}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(52px,7vw,102px);line-height:1.0;margin:18px 0}h1 i{color:#d4af37}
+.lede{font-size:19px;color:#c9bfa3;max-width:52ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.frame{border:1px solid #6b5f3d;padding:14px;background:#1a1710}.frame img{width:100%;height:520px;object-fit:cover;display:block;background:linear-gradient(150deg,#3a3220,#12100c)}
+.frame figcaption{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#c9bfa3;padding:14px 6px 4px;text-align:center}
+.fix{max-width:1300px;margin:0 auto;padding:18px 26px;background:#1d1a12;border-left:4px solid #d4af37;width:calc(100% - 10vw)}
+section{padding:72px 5vw;max-width:1400px;margin:auto}h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(36px,4.6vw,60px);line-height:1.1;margin:10px 0 14px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #3a3220;margin-top:36px}
+.cols article{padding:32px 28px 32px 0;border-bottom:1px solid #3a3220}.cols .rn{font-family:'Cormorant Garamond',serif;font-style:italic;color:#d4af37;font-size:22px}
+.cols h3{font-family:'Cormorant Garamond',serif;font-size:29px;margin:8px 0 6px;font-weight:600}.cols p{color:#b3a888;margin:0}
+.note{font-size:13px;color:#8d8265}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:5vw;border:1px solid #6b5f3d;padding:54px;background:radial-gradient(800px 400px at 85% 0%,rgba(212,175,55,.14),transparent),#171410}
+.calc p{color:#c9bfa3}label{display:block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:20px 0 8px;color:#d8cdaa}
+select,input{width:100%;padding:13px 14px;background:#100e09;border:1px solid #4a4028;color:#ece5d3;font:inherit;border-radius:2px}
+input[type=range]{accent-color:#d4af37;padding:0;border:0;background:none}
+.result{text-align:center;align-self:center;border:1px solid #3a3220;padding:40px 28px;background:#100e09}
+.result .lab{letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#a99e80}
+.result .val{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,5vw,72px);color:#e8c766;line-height:1.1;margin:10px 0}
+.err{color:#ffb4a2;min-height:22px;font-weight:600}
+.check{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:#1d1a12;border:1px solid #2c2718;padding:18px;text-transform:none;letter-spacing:0;font-size:15px;color:#ece5d3;margin:0;cursor:pointer}
+.check input{width:auto;margin-top:4px;accent-color:#d4af37}.check label.done{border-color:#d4af37;color:#a99e80;text-decoration:line-through}
+footer{background:#000;color:#a99e80;padding:44px 5vw;font-size:14px;border-top:1px solid #2c2718}footer strong{color:#ece5d3;font-family:'Cormorant Garamond',serif;font-size:24px}
+.rv{opacity:0;transform:translateY(24px);transition:.9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.calc,.cols,.check{grid-template-columns:1fr}.calc{padding:32px 22px}.frame img{height:340px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#12100c;flex-direction:column;padding:18px 5vw}nav.open{display:flex}.burger{display:block}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
 </style></head><body>
-<div class="bar">Design concept only — not the official Tecumseh Gold Exchange website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Tecumseh Gold Exchange<small>Gold &amp; jewellery · Windsor, Ontario</small></div><a class="btn" href="mailto:info@tecumsehgold.com">Contact the store</a></header>
-<div class="hero"><div class="k">Windsor · Gold &amp; jewellery</div><h1>Windsor gold and estate service.</h1><p>Tecumseh Gold Exchange in Windsor: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Contact the store</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> One contact form, no visible errors, formatted phone.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Gold buying</h3><p>What Tecumseh Gold Exchange offers, who it is for, and how to get started in Windsor.</p></article><article><span>02</span><h3>Estate jewellery</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>In-store service</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Tecumseh Gold Exchange · Windsor, Ontario<br>info@tecumsehgold.com</p></div><a class="btn" href="mailto:info@tecumsehgold.com">Contact the store</a></div></section>
-<footer><strong>Tecumseh Gold Exchange</strong> · Windsor, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Tecumseh Gold Exchange. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar">Design concept only — not the official Tecumseh Gold Exchange website. Nothing here can be bought or sold.</div>
+<header><div class="logo">Tecumseh <span>Gold</span> Exchange<small>Windsor · Ontario</small></div>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="let n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+<nav><a href="#sell">What we buy</a><a href="#estimate">Estimator</a><a href="#visit">Before you visit</a></nav>
+<a class="btn" href="#estimate">Estimate my gold</a></header>
+<main id="main">
+<div class="hero"><div class="rv"><div class="k">Gold · Jewellery · Estates — Windsor</div>
+<h1>Know what it's worth <i>before</i> you walk in.</h1>
+<p class="lede">A transparent first estimate, a clear explanation of how gold is valued, and one contact form that works — no duplicated blocks, no visible error text.</p>
+<div class="cta"><a class="btn" href="#estimate">Try the estimator</a><a class="btn line" href="#sell">What we buy</a></div></div>
+<figure class="frame rv" style="margin:0"><img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?q=80&w=1200&auto=format&fit=crop" alt="Gold bars (stock photo)" onerror="this.remove()">
+<figcaption>Valued by weight, purity and the day's market — explained in plain terms.</figcaption></figure></div>
+<p class="fix"><strong>What this concept fixes:</strong> duplicated contact form and visible form-error text removed; one working path, one formatted contact, no “Call Now” repeated three times.</p>
+<section id="sell" class="rv"><div class="k">What we buy</div><h2>Brought in every week.</h2>
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1600&auto=format&fit=crop" alt="Gold jewellery detail (stock photo)" loading="lazy" onerror="this.remove()" style="width:100%;height:340px;object-fit:cover;display:block;margin-top:30px;border:1px solid #6b5f3d">
+<div class="cols">
+<article><span class="rn">i.</span><h3>Gold jewellery</h3><p>Chains, rings, bracelets and broken pieces — value is in the metal, not the condition.</p></article>
+<article><span class="rn">ii.</span><h3>Coins &amp; bullion</h3><p>Gold and silver coins and bars, weighed and assessed in front of you.</p></article>
+<article><span class="rn">iii.</span><h3>Estates &amp; collections</h3><p>Inherited pieces handled patiently, item by item, with everything explained before any decision.</p></article>
+</div><p class="note">Example categories for the concept — final buying list and identification requirements to be confirmed with the business.</p></section>
+<section id="estimate"><div class="calc rv"><div><div class="k">Illustrative estimator</div>
+<h2>What might it be worth?</h2>
+<p>Enter the weight, karat and a gold price you have seen quoted. This shows the melt-value maths only — an actual offer depends on testing, the live market and the buyer, and will differ.</p>
+<label for="grams">Weight: <span id="gv">10</span> grams</label>
+<input type="range" id="grams" min="1" max="200" value="10">
+<label for="karat">Karat</label><select id="karat"><option value="0.417">10k (41.7% gold)</option><option value="0.583" selected>14k (58.3% gold)</option><option value="0.75">18k (75% gold)</option><option value="0.917">22k (91.7% gold)</option><option value="1">24k (pure)</option></select>
+<label for="spot">Gold price you saw (CAD per gram, pure)</label><input id="spot" type="number" min="0" step="0.01" placeholder="e.g. 115.00">
+<p class="err" id="err" role="alert"></p>
+<button class="btn" id="go" type="button">Calculate melt value</button></div>
+<div class="result" aria-live="polite"><div class="lab">Illustrative melt value</div><div class="val" id="val">—</div>
+<p class="note">Weight × purity × your entered price. Not a quote, not an offer. Final valuation happens in person after testing.</p>
+<p><a class="btn line" href="mailto:info@tecumsehgold.com?subject=Gold%20valuation%20enquiry">Email an enquiry</a></p></div>
+</div></section>
+<section id="visit" class="rv"><div class="k">Before you visit</div><h2>Bring this, skip the second trip.</h2>
+<div class="check" id="check">
+<label><input type="checkbox"> Photo identification</label>
+<label><input type="checkbox"> The items themselves — even broken or tangled</label>
+<label><input type="checkbox"> Any certificates or receipts you have (helpful, not required)</label>
+<label><input type="checkbox"> A list of questions — offers should be explained, not rushed</label>
+</div><p class="note" id="checkNote">Tick items off as you gather them. Requirements to be confirmed with the business.</p></section>
+</main>
+<footer><strong>Tecumseh Gold Exchange</strong> · Windsor, Ontario · info@tecumsehgold.com
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Tecumseh Gold Exchange. Stock photography via Unsplash. No reviews, prices, hours or offers are claimed here; the estimator is illustrative maths using your own inputs, and all details are to be confirmed with the business before any real site is published.</p></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const grams=document.getElementById('grams');grams.oninput=()=>document.getElementById('gv').textContent=grams.value;
+document.getElementById('go').onclick=()=>{const spot=parseFloat(document.getElementById('spot').value),err=document.getElementById('err');
+if(!spot||spot<=0){err.textContent='Enter a gold price per gram (CAD) to see the maths.';document.getElementById('val').textContent='—';return}
+err.textContent='';const v=grams.value*document.getElementById('karat').value*spot;
+document.getElementById('val').textContent='$'+v.toLocaleString('en-CA',{maximumFractionDigits:0});};
+document.querySelectorAll('#check input').forEach(c=>c.onchange=()=>{c.closest('label').classList.toggle('done',c.checked);
+const done=document.querySelectorAll('#check input:checked').length;
+document.getElementById('checkNote').textContent=done===4?'All set — see you in store. (Requirements to be confirmed with the business.)':done+' of 4 gathered. Requirements to be confirmed with the business.';});
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

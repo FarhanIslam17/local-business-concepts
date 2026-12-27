@@ -1,22 +1,136 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Al-Mulla CPAs — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#f0fdf4;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#14532d;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800;border:2px solid #14532d}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(135deg,#111827,#14532d)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #14532d;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#14532d;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Al-Mulla CPAs website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Al-Mulla CPAs<small>Accounting · Ottawa, Ontario</small></div><a class="btn" href="mailto:info@almullacas.com">Contact the office</a></header>
-<div class="hero"><div class="k">Ottawa · Accounting</div><h1>Ottawa accounting, explained clearly.</h1><p>Al-Mulla CPAs in Ottawa: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Contact the office</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Dated blog content and grammar issues replaced with current services and contact details.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Accounting</h3><p>What Al-Mulla CPAs offers, who it is for, and how to get started in Ottawa.</p></article><article><span>02</span><h3>Tax returns</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Bookkeeping</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Al-Mulla CPAs · Ottawa, Ontario<br>info@almullacas.com</p></div><a class="btn" href="mailto:info@almullacas.com">Contact the office</a></div></section>
-<footer><strong>Al-Mulla CPAs</strong> · Ottawa, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Al-Mulla CPAs. No reviews, prices, hours, credentials, specialist claims, or results are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Al-Mulla CPAs in Ottawa: accounting, tax returns and bookkeeping with a document readiness check and contact builder.">
+<title>Al-Mulla CPAs — Design Concept | Ottawa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600;700&family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:'IBM Plex Sans',system-ui;background:#f4f6f1;color:#1c2b22;
+background-image:linear-gradient(#1c2b220d 1px,transparent 1px),linear-gradient(90deg,#1c2b220d 1px,transparent 1px);background-size:44px 44px}
+.bar{background:#14532d;color:#e9f5ec}
+.wrap{max-width:1180px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#f4f6f1f2;backdrop-filter:blur(8px);border-bottom:2px solid #14532d}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}.logo{font-family:'IBM Plex Serif',serif;font-size:1.5rem;font-weight:700;text-decoration:none}.logo b{color:#14532d}
+.logo span{display:block;font:700 .66rem 'IBM Plex Sans';letter-spacing:.28em;text-transform:uppercase;color:#5f7265}
+#nav{display:flex;gap:28px}#nav a{text-decoration:none;font-weight:600}#menuBtn{display:none;background:none;border:1.5px solid #14532d;color:#14532d;border-radius:4px;padding:8px 16px;font:inherit}
+.btn{display:inline-block;background:#14532d;color:#fff;border:0;padding:15px 28px;border-radius:4px;font:700 1rem 'IBM Plex Sans';cursor:pointer;text-decoration:none;transition:.25s}.btn:hover{background:#1b6b3a;transform:translateY(-2px)}
+.btn.alt{background:transparent;color:#14532d;border:1.5px solid #14532d}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center;padding:80px 0}
+.k{letter-spacing:.28em;text-transform:uppercase;font-weight:700;font-size:.76rem;color:#1b6b3a;font-family:'IBM Plex Mono',monospace}
+h1{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:clamp(2.9rem,6.2vw,5.1rem);line-height:1.04;margin:.3em 0}h1 em{font-style:normal;color:#14532d;border-bottom:5px solid #b7d8bf}
+.hero p{font-size:1.16rem;color:#42564a;max-width:52ch}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.ledger{background:#fff;border:1.5px solid #1c2b22;box-shadow:12px 12px 0 #14532d;padding:28px;font-family:'IBM Plex Mono',monospace}
+.ledger h3{margin:0 0 16px;font-size:.85rem;letter-spacing:.24em;text-transform:uppercase;color:#14532d}
+.ledger .row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px dashed #1c2b2233}
+.ledger .row b{font-family:'IBM Plex Serif',serif;font-size:1.15rem}.ledger .row span{color:#5f7265;text-align:right}
+section{padding:88px 0}h2{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.06;margin:0 0 14px}
+.lede{color:#42564a;max-width:62ch;font-size:1.1rem}
+.rows{margin-top:44px;border-top:2px solid #1c2b22}
+.rows article{display:grid;grid-template-columns:110px 1fr 1.3fr;gap:26px;padding:32px 8px;border-bottom:1px solid #1c2b2226;align-items:baseline;transition:.3s;background:transparent}
+.rows article:hover{background:#fff;padding-left:20px}.rows .no{font-family:'IBM Plex Mono',monospace;color:#1b6b3a;font-weight:700}
+.rows h3{font-family:'IBM Plex Serif',serif;font-size:1.65rem;margin:0}.rows p{color:#42564a;margin:0}
+.fix{background:#14532d;color:#e9f5ec;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.fix strong{font-family:'IBM Plex Serif',serif;font-size:1.7rem}.fix p{margin:0;max-width:66ch}
+.ready{display:grid;grid-template-columns:1fr .8fr;gap:5vw;align-items:start}
+.checks{display:grid;gap:12px;margin-top:28px}
+.checks label{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1.5px solid #1c2b2226;border-radius:6px;padding:16px 18px;cursor:pointer;font-weight:600}
+.checks input{width:20px;height:20px;margin-top:2px;accent-color:#14532d;flex:none}.checks small{display:block;color:#5f7265;font-weight:400}
+.score{background:#1c2b22;color:#e9f5ec;border-radius:8px;padding:clamp(26px,3.5vw,42px);position:sticky;top:110px}
+.score .big{font-family:'IBM Plex Serif',serif;font-size:4.4rem;line-height:1}.bar-track{height:12px;background:#ffffff26;border-radius:99px;overflow:hidden;margin:20px 0}
+.bar-fill{height:100%;width:0;background:#7fc98f;border-radius:99px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.builder{background:#fff;border:1.5px solid #1c2b22;box-shadow:12px 12px 0 #b7d8bf;padding:clamp(26px,4.5vw,56px)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#5f7265;font-size:.9rem}
+.faq p{color:#42564a}footer{padding:48px 0;color:#5f7265;border-top:2px solid #14532d}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+@media(max-width:880px){.hero,.ready,.fix{grid-template-columns:1fr}.rows article{grid-template-columns:64px 1fr}.rows p{grid-column:2}.score{position:static}
+#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#f4f6f1;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:60px 0}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Al-Mulla CPAs website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top">Al-Mulla <b>CPAs</b><span>Ottawa, Ontario</span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#ready">Readiness check</a><a href="#contact">Contact</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="wrap hero" id="top"><div class="rv"><p class="k">Ottawa, Ontario</p>
+<h1>Accounting, <em>explained clearly.</em></h1>
+<p>Accounting, tax returns, and bookkeeping for Ottawa individuals and businesses — current services up front, in language that does not need a translator.</p>
+<div class="cta"><a class="btn" href="#contact">Contact the office</a><a class="btn alt" href="#ready">Check my readiness</a></div></div>
+<div class="rv"><div class="ledger" aria-label="Services at a glance"><h3>The ledger</h3>
+<div class="row"><b>Accounting</b><span>Year-round clarity</span></div>
+<div class="row"><b>Tax returns</b><span>Prepared, explained</span></div>
+<div class="row"><b>Bookkeeping</b><span>Records kept current</span></div>
+<div class="row"><b>First step</b><span>One clear message</span></div></div><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1400&q=80" alt="Stock photo of tax paperwork and a calculator illustrating this accounting design concept" style="margin-top:22px;border:1.5px solid #1c2b22;height:240px;width:100%;object-fit:cover" onerror="this.style.opacity='0'"></div></div>
+<section id="services" style="padding-top:0"><div class="wrap"><p class="k rv">Services</p><h2 class="rv">Three services, plainly stated</h2>
+<div class="rows">
+<article class="rv"><span class="no">01 /</span><h3>Accounting</h3><p>Ongoing accounting support so the numbers are understood before they become urgent. Describe your situation — personal, business, or both.</p></article>
+<article class="rv"><span class="no">02 /</span><h3>Tax returns</h3><p>Returns prepared from the documents you have. The readiness check below shows what to gather before you write.</p></article>
+<article class="rv"><span class="no">03 /</span><h3>Bookkeeping</h3><p>Day-to-day records kept organised and current, so tax time is a review instead of an excavation.</p></article></div></div></section>
+<div class="wrap"><div class="fix rv"><strong>What this concept fixes</strong>
+<p>Dated 2012 blog content and grammar slips are retired. Current services and contact details lead, written the way a careful firm should sound.</p></div></div>
+<section id="ready"><div class="wrap ready"><div class="rv"><p class="k">Readiness check</p><h2>What have you gathered?</h2>
+<p class="lede">Tick what you already have. The check is a planning aid for your first message — not tax advice, and nothing is stored or sent.</p>
+<div class="checks" id="checks">
+<label><input type="checkbox" value="Income slips (T4, T5, etc.)"><span>Income slips<small>T4, T5, or similar statements</small></span></label>
+<label><input type="checkbox" value="Last year's return / notice of assessment"><span>Last year's return<small>Or your notice of assessment</small></span></label>
+<label><input type="checkbox" value="Receipts for deductions or credits"><span>Receipts<small>Anything you believe may be deductible</small></span></label>
+<label><input type="checkbox" value="Business income and expense records"><span>Business records<small>Income and expenses, if self-employed</small></span></label>
+<label><input type="checkbox" value="Questions written down"><span>Your questions<small>Written down, so nothing is forgotten</small></span></label>
+</div></div>
+<div class="score rv" aria-live="polite"><p class="k" style="color:#7fc98f">Gathered so far</p>
+<div class="big"><span id="scoreN">0</span><span style="font-size:1.6rem;color:#9db8a6"> / 5</span></div>
+<div class="bar-track"><div class="bar-fill" id="scoreBar"></div></div>
+<p id="scoreMsg">Tick items as you find them. Even one or two is enough to start the conversation.</p>
+<a class="btn" href="#contact" style="background:#7fc98f;color:#12241a">Write to the office</a></div></div></section>
+<section id="contact" style="padding-top:0"><div class="wrap"><div class="builder rv"><p class="k">Contact</p><h2>Write to the office</h2>
+<p class="lede">Your readiness ticks are added to the message automatically, so the office knows what you already have.</p>
+<form id="enquiry" data-email="info@almullacas.com" data-subject="Enquiry — Al-Mulla CPAs (concept)" novalidate>
+<div class="fgrid"><label><span>I need help with</span><select name="Service"><option>Accounting</option><option>Tax return</option><option>Bookkeeping</option><option>Not sure</option></select></label><label><span>For</span><select name="For"><option>Myself</option><option>My business</option><option>Both</option></select></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>Briefly, what do you need? Please do not include SINs or account numbers in a first message. *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my message</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:info@almullacas.com">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Questions</h2>
+<details><summary>Is the readiness check tax advice?</summary><p>No. It is a document-gathering aid on an unofficial design concept. Tax advice comes from the office, based on your actual situation.</p></details>
+<details><summary>Should I send documents through this page?</summary><p>No — there is no upload here, by design. Never include SINs or account numbers in a first email; the office will tell you how documents are shared.</p></details>
+<details><summary>How do I reach the office?</summary><p>Email <a href="mailto:info@almullacas.com">info@almullacas.com</a>.</p></details>
+</div></section></main>
+<script>
+const boxes=[...document.querySelectorAll('#checks input')];
+function upd(){const n=boxes.filter(b=>b.checked).length;document.getElementById('scoreN').textContent=n;
+document.getElementById('scoreBar').style.width=(n/5*100)+'%';
+document.getElementById('scoreMsg').textContent=n===5?'Everything gathered. Your first message can be a complete one.':n>=3?'Well on your way — the office can guide you on the rest.':n>=1?'A good start. Even a partial set is enough to write.':'Tick items as you find them. Even one or two is enough to start the conversation.';}
+boxes.forEach(b=>b.onchange=upd);upd();
+window.__extra=()=>{const got=boxes.filter(b=>b.checked).map(b=>b.value);return got.length?'Already gathered: '+got.join('; '):''};
+</script>
+<footer><div class="wrap foot"><div><strong>Al-Mulla CPAs</strong> · Ottawa, Ontario<br><a href="mailto:info@almullacas.com">info@almullacas.com</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Al-Mulla CPAs. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

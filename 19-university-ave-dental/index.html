@@ -1,22 +1,90 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>University Ave Dental — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#ecfeff;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#155e75;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(145deg,#111827,#155e75)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #155e75;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#155e75;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for University Ave Dental, Toronto.">
+<title>University Ave Dental — Design Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#12312e;background:#f4f1e8;line-height:1.6}
+a{color:inherit}:focus-visible{outline:3px solid #c98a2d;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.bar{background:#0b2422;color:#f2d492;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(244,241,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid #d8d2c2}
+.logo{font-family:Newsreader,serif;font-size:24px;font-weight:600}.logo small{display:block;font-family:Inter;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#5c716c}
+nav{display:flex;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}nav a:hover{color:#0e6b62}
+.btn{display:inline-block;background:#0e6b62;color:#fff;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:15px;transition:.25s}.btn:hover{background:#0a4f48;transform:translateY(-2px)}
+.btn.alt{background:transparent;color:#12312e;border:1.5px solid #12312e}.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;padding:64px 5vw 40px;max-width:1400px;margin:auto}
+.k{letter-spacing:.24em;text-transform:uppercase;font-size:12px;font-weight:700;color:#0e6b62}
+h1{font-family:Newsreader,serif;font-weight:500;font-size:clamp(44px,6.2vw,84px);line-height:1.02;margin:16px 0}h1 em{color:#0e6b62}
+.lede{font-size:19px;color:#40554f;max-width:52ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,#0e6b62,#12312e);box-shadow:24px 24px 0 #e3dcc8}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s}.arch:hover img{transform:scale(1.07)}
+.fix{max-width:1300px;margin:10px auto;padding:18px 26px;background:#fff;border-left:5px solid #c98a2d;border-radius:0 14px 14px 0;width:calc(100% - 10vw)}
+section{padding:64px 5vw;max-width:1400px;margin:auto}h2{font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,4vw,52px);line-height:1.1;margin:8px 0 14px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #cfc8b2;margin-top:34px}
+.svc article{padding:30px 26px 30px 0;border-bottom:1px solid #cfc8b2}.svc span{color:#c98a2d;font-weight:700}.svc h3{font-family:Newsreader,serif;font-size:26px;margin:10px 0 6px}.svc p{color:#52665f;margin:0}
+.note{font-size:13px;color:#6b7d76}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;background:#0b2422;color:#eef3ec;border-radius:28px;padding:52px}
+.split h2{color:#fff}.split p{color:#bcd0c8}label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+select,input,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #35554e;background:#12312e;color:#fff;font:inherit}
+.err{color:#ffb4a2;font-size:14px;min-height:20px}.summary{background:#f4f1e8;color:#12312e;border-radius:14px;padding:18px;margin-top:18px;display:none;white-space:pre-line}
+.faq details{border-bottom:1px solid #cfc8b2;padding:18px 0}.faq summary{font-family:Newsreader,serif;font-size:22px;cursor:pointer}.faq p{color:#52665f;max-width:70ch}
+footer{background:#0b2422;color:#bcd0c8;padding:44px 5vw;font-size:14px}footer strong{color:#fff;font-family:Newsreader,serif;font-size:22px}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero,.split,.svc{grid-template-columns:1fr}.split{padding:32px 22px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#f4f1e8;flex-direction:column;padding:18px 5vw}nav.open{display:flex}.burger{display:block}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
 </style></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official University Ave Dental website. Nothing here can be booked or bought.</div>
-<header><div class="logo">University Ave Dental<small>Dental · Toronto, Ontario</small></div><a class="btn" href="mailto:info@universityavedentalclinic.ca">Book an appointment</a></header>
-<div class="hero"><div class="k">Toronto · Dental</div><h1>Downtown Toronto dental care.</h1><p>University Ave Dental in Toronto: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Book an appointment</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Real FAQ answers instead of Lorem ipsum.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>General dentistry</h3><p>What University Ave Dental offers, who it is for, and how to get started in Toronto.</p></article><article><span>02</span><h3>Preventive care</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Appointments</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>University Ave Dental · Toronto, Ontario<br>info@universityavedentalclinic.ca</p></div><a class="btn" href="mailto:info@universityavedentalclinic.ca">Book an appointment</a></div></section>
-<footer><strong>University Ave Dental</strong> · Toronto, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by University Ave Dental. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">University Ave Dental<small>Toronto · Ontario</small></div>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="let n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+<nav><a href="#services">Services</a><a href="#visit">Your visit</a><a href="#faq">FAQ</a><a href="#book">Request</a></nav>
+<a class="btn" href="#book">Request an appointment</a></header>
+<main id="main">
+<div class="hero"><div class="rv"><div class="k">Downtown Toronto · Dental care</div>
+<h1>A calmer way to <em>look after</em> your smile.</h1>
+<p class="lede">Clear services, honest answers, and one simple way to ask for an appointment — designed for the phone in your hand, not a desktop from 2012.</p>
+<div class="cta"><a class="btn" href="#book">Request an appointment</a><a class="btn alt" href="#services">Explore services</a></div></div>
+<div class="arch rv"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1200&auto=format&fit=crop" alt="Dentist at work in a bright clinic (stock photo)" onerror="this.remove()"></div></div>
+<p class="fix"><strong>What this concept fixes:</strong> real FAQ answers instead of Lorem ipsum, and a single consistent contact path on every screen size.</p>
+<section id="services" class="rv"><div class="k">Services</div><h2>Everything explained before you sit in the chair.</h2>
+<div class="svc">
+<article><span>01</span><h3>General dentistry</h3><p>Exams, fillings and everyday care, described in plain language — what it is, who it suits, and what happens next.</p></article>
+<article><span>02</span><h3>Preventive care</h3><p>Cleanings and checkups that catch small problems while they are still small, with recall reminders that actually arrive.</p></article>
+<article><span>03</span><h3>Restorative work</h3><p>Crowns, bridges and repairs presented with options and timelines, so decisions never feel rushed.</p></article>
+</div><p class="note">Example service structure for the concept — final services and wording to be confirmed with the clinic before any real site is published.</p></section>
+<div style="padding:0 5vw;max-width:1400px;margin:auto"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1600&auto=format&fit=crop" alt="Dental instruments prepared for treatment (stock photo)" loading="lazy" onerror="this.remove()" style="width:100%;height:380px;object-fit:cover;border-radius:24px;display:block"></div>
+<section id="visit" class="rv"><div class="k">Your visit</div><h2>Three steps, no phone tag.</h2>
+<div class="svc">
+<article><span>Step 1</span><h3>Tell us what you need</h3><p>Use the request builder below. It takes under a minute and opens a ready-to-send email in your own mail app.</p></article>
+<article><span>Step 2</span><h3>The clinic confirms</h3><p>You get a confirmed time directly from the clinic — this concept page itself books nothing.</p></article>
+<article><span>Step 3</span><h3>Arrive prepared</h3><p>One page with what to bring, where to go, and how long to allow. No hunting through PDFs.</p></article>
+</div></section>
+<section id="book"><div class="split rv"><div><div class="k" style="color:#f2d492">Appointment request</div>
+<h2>Build your request.</h2><p>Pick a reason and a preferred window. We will compose the email for you — you review it and press send yourself. Nothing is submitted by this page.</p>
+<p>Prefer email directly?<br><a href="mailto:info@universityavedentalclinic.ca" style="color:#f2d492;font-weight:700">info@universityavedentalclinic.ca</a></p></div>
+<form id="f" novalidate>
+<label for="svc">Reason for visit</label><select id="svc"><option value="">Choose one…</option><option>Checkup &amp; cleaning</option><option>Tooth pain / urgent concern</option><option>Filling or repair</option><option>Consultation</option><option>Other</option></select>
+<label for="when">Preferred time</label><select id="when"><option value="">Choose one…</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekday evening</option><option>First available</option></select>
+<label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name">
+<label for="msg">Anything we should know? (optional)</label><textarea id="msg" rows="3"></textarea>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit" style="background:#c98a2d">Compose my request email</button>
+<div class="summary" id="sum" aria-live="polite"></div>
+</form></div></section>
+<section id="faq" class="faq rv"><div class="k">Questions</div><h2>Answered properly — no placeholder text.</h2>
+<details><summary>How do I book?</summary><p>Email the clinic or use the request builder above. The clinic confirms your actual appointment time; this concept page does not hold a live calendar.</p></details>
+<details><summary>What should I bring to a first visit?</summary><p>Photo ID, any insurance details you want the clinic to check, and a list of medications. The clinic will confirm specifics when your visit is booked.</p></details>
+<details><summary>Do you accept new patients?</summary><p>Availability changes — ask in your request email and the clinic will confirm current status directly.</p></details>
+<details><summary>What will treatment cost?</summary><p>Costs depend on the treatment plan agreed with you. A real version of this page would publish the clinic's own fee guidance, confirmed by the clinic.</p></details>
+</section></main>
+<footer><strong>University Ave Dental</strong> · Toronto, Ontario · info@universityavedentalclinic.ca
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by University Ave Dental. Stock photography via Unsplash. No reviews, prices, hours or credentials are claimed here; all details to be confirmed with the business before any real site is published.</p></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const s=document.getElementById('svc').value,w=document.getElementById('when').value,n=document.getElementById('name').value.trim(),m=document.getElementById('msg').value.trim(),err=document.getElementById('err'),sum=document.getElementById('sum');
+if(!s||!w||!n){err.textContent='Please choose a reason, a preferred time, and add your name.';sum.style.display='none';return}
+err.textContent='';const body='Hello University Ave Dental,\n\nI would like to request an appointment.\nReason: '+s+'\nPreferred time: '+w+'\nName: '+n+(m?'\nNotes: '+m:'')+'\n\nThank you.';
+sum.textContent='Your email is ready in your mail app:\n\n'+body;sum.style.display='block';
+location.href='mailto:info@universityavedentalclinic.ca?subject='+encodeURIComponent('Appointment request — '+s)+'&body='+encodeURIComponent(body);});
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

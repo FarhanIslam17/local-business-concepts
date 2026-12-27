@@ -1,22 +1,104 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Paquette &amp; Paquette — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#f9fafb;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#1f2937;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800;border:2px solid #1f2937}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(135deg,#111827,#1f2937)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #1f2937;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#1f2937;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Paquette &amp; Paquette website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Paquette &amp; Paquette<small>Law · Sudbury / Val Caron, Ontario</small></div><a class="btn" href="mailto:gisele@paquettelawyers.ca">Request a consultation</a></header>
-<div class="hero"><div class="k">Sudbury / Val Caron · Law</div><h1>Sudbury legal help with a clear first step.</h1><p>Paquette &amp; Paquette in Sudbury / Val Caron: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Request a consultation</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Repeated footer blocks and missing address cleaned up; practice areas and contact path first.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Personal injury</h3><p>What Paquette &amp; Paquette offers, who it is for, and how to get started in Sudbury / Val Caron.</p></article><article><span>02</span><h3>Disability litigation</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Criminal defence</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Paquette &amp; Paquette · Sudbury / Val Caron, Ontario<br>gisele@paquettelawyers.ca</p></div><a class="btn" href="mailto:gisele@paquettelawyers.ca">Request a consultation</a></div></section>
-<footer><strong>Paquette &amp; Paquette</strong> · Sudbury / Val Caron, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Paquette &amp; Paquette. No reviews, prices, hours, credentials, specialist claims, or results are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Paquette &amp; Paquette in Sudbury / Val Caron: personal injury, disability litigation and criminal defence with a consultation request builder.">
+<title>Paquette &amp; Paquette — Design Concept | Sudbury / Val Caron</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:Barlow,system-ui;background:#14161a;color:#ece9e2}.bar{background:#a63d2f;color:#fff}
+.wrap{max-width:1220px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#14161af0;border-bottom:1px solid #ffffff1c}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}.logo{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}.logo b{color:#d96a57}
+#nav{display:flex;gap:28px}#nav a{text-decoration:none;font-weight:600}#nav a:hover{color:#d96a57}#menuBtn{display:none;background:none;border:1px solid #fff6;color:#fff;border-radius:4px;padding:8px 16px;font:inherit}
+.btn{display:inline-block;background:#a63d2f;color:#fff;border:0;padding:15px 28px;border-radius:3px;font:700 1.05rem Barlow;cursor:pointer;text-decoration:none;transition:.25s}.btn:hover{background:#c04a39;transform:translateY(-2px)}
+.btn.alt{background:transparent;border:1.5px solid #ece9e2;color:#ece9e2}
+.hero{position:relative;padding:110px 0 96px;overflow:hidden}.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
+.hero .wrap{position:relative}.k{letter-spacing:.3em;text-transform:uppercase;font-weight:700;font-size:.78rem;color:#e09a8a}
+h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(3.4rem,8.5vw,7.2rem);line-height:.94;margin:.25em 0;max-width:12ch}
+h1 em{font-style:normal;color:#d96a57}.hero p{font-size:1.18rem;color:#cfcabf;max-width:54ch}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+section{padding:92px 0}h2{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4rem);line-height:1;margin:0 0 14px}
+.lede{color:#b9b4a8;max-width:62ch;font-size:1.1rem}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 0 0}
+.tabs button{font:700 1.3rem 'Barlow Condensed';letter-spacing:.05em;text-transform:uppercase;text-align:left;padding:22px;border:1px solid #ffffff2a;background:#1c1f25;color:#ece9e2;cursor:pointer;border-radius:6px;transition:.25s}
+.tabs button small{display:block;font:600 .85rem Barlow;text-transform:none;letter-spacing:0;color:#9d988c;margin-top:6px}
+.tabs button[aria-selected=true]{background:#a63d2f;border-color:#a63d2f}.tabs button[aria-selected=true] small{color:#f3d9d3}
+.panel{background:#1c1f25;border:1px solid #ffffff1c;border-radius:6px;padding:clamp(26px,4vw,50px);margin-top:16px;display:grid;grid-template-columns:1.2fr .8fr;gap:5vw}
+.panel h3{font-family:'Barlow Condensed';font-size:2.2rem;text-transform:uppercase;margin:0 0 10px}.panel p{color:#b9b4a8}
+.bring{background:#14161a;border-left:4px solid #a63d2f;padding:22px 26px}.bring strong{text-transform:uppercase;letter-spacing:.14em;font-size:.85rem;color:#e09a8a}
+.bring ul{margin:12px 0 0;padding-left:20px;color:#cfcabf}
+.fix{border:1px solid #ffffff2a;border-radius:6px;padding:clamp(26px,4vw,46px);display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.fix strong{font-family:'Barlow Condensed';font-size:2rem;text-transform:uppercase;color:#d96a57}.fix p{margin:0;color:#b9b4a8;max-width:66ch}
+.builder{background:#ece9e2;color:#1c1f25;border-radius:6px;padding:clamp(26px,4.5vw,56px)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#5c594f;font-size:.9rem}
+.faq p{color:#b9b4a8}.faq details{border-top-color:#ffffff2a}footer{padding:48px 0;color:#9d988c;border-top:1px solid #ffffff1c}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}footer a{color:#d96a57}
+@media(max-width:880px){.tabs,.panel,.fix{grid-template-columns:1fr}#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#14161a;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:62px 0}.hero{padding:76px 0 70px}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Paquette &amp; Paquette website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top">Paquette <b>&amp;</b> Paquette</a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#practice">Practice areas</a><a href="#consult">Consultation</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="hero" id="top"><img class="bg" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80" alt="" onerror="this.style.opacity='0'">
+<div class="wrap"><p class="k rv">Sudbury / Val Caron, Ontario</p>
+<h1 class="rv">Sudbury legal help, <em>clear first step.</em></h1>
+<p class="rv">Personal injury, disability litigation, and criminal defence — each with a plain explanation of what to bring and how a consultation starts.</p>
+<div class="cta rv"><a class="btn" href="#consult">Request a consultation</a><a class="btn alt" href="#practice">Practice areas</a></div></div></div>
+<section id="practice"><div class="wrap"><p class="k rv">Practice areas</p><h2 class="rv">Where do you need help?</h2>
+<p class="lede rv">Choose an area. No legal jargon, no promised outcomes — just what the first conversation covers.</p>
+<div class="tabs" role="tablist" aria-label="Practice areas">
+<button role="tab" data-tab="injury" aria-selected="true">Personal injury<small>After an accident or injury</small></button>
+<button role="tab" data-tab="disability" aria-selected="false">Disability litigation<small>When benefits are in dispute</small></button>
+<button role="tab" data-tab="criminal" aria-selected="false">Criminal defence<small>Facing a charge</small></button></div>
+<div class="panel" data-panel="injury" ><div><h3>Personal injury</h3><p>If you have been hurt, the first conversation is about what happened, how it has affected your life and work, and what documentation exists. You do not need to have it all organised before you write.</p></div><div class="bring"><strong>Helpful to have ready</strong><ul><li>Date and place of the incident</li><li>Medical visits or treatment so far</li><li>Insurance letters you have received</li><li>How the injury affects work and daily life</li></ul></div></div>
+<div class="panel" data-panel="disability" hidden><div><h3>Disability litigation</h3><p>When disability benefits are denied, reduced, or cut off, the details of the policy and the insurer's letters matter. A first conversation maps out what you have and what is missing.</p></div><div class="bring"><strong>Helpful to have ready</strong><ul><li>Your policy or benefits booklet, if available</li><li>Denial or termination letters</li><li>Medical documentation you hold</li><li>Key dates: claim, denial, deadlines</li></ul></div></div>
+<div class="panel" data-panel="criminal" hidden><div><h3>Criminal defence</h3><p>Facing a charge is stressful enough without a confusing website. Start with the charge, the court date if you have one, and a short account of what happened.</p></div><div class="bring"><strong>Helpful to have ready</strong><ul><li>Charge paperwork you received</li><li>Next court date, if set</li><li>Any conditions you are under</li><li>A brief timeline of events</li></ul></div></div>
+</div></section>
+<div class="wrap"><div class="fix rv"><strong>What this concept fixes</strong>
+<p>Repeated footer blocks and a missing address are cleaned up. Practice areas and the consultation path come first — the two things a person in difficulty actually came for.</p></div></div>
+<section id="consult"><div class="wrap"><div class="builder rv"><p class="k" style="color:#a63d2f">Consultation request</p>
+<h2 style="color:#1c1f25">Start the conversation</h2>
+<form id="enquiry" data-email="gisele@paquettelawyers.ca" data-subject="Consultation request — Paquette &amp; Paquette (concept)" novalidate>
+<div class="fgrid"><label><span>Practice area</span><select name="Practice area"><option>Personal injury</option><option>Disability litigation</option><option>Criminal defence</option><option>Not sure</option></select></label><label><span>Preferred reply</span><select name="Preferred reply"><option>Email</option><option>Phone</option></select></label><label><span>Town / area</span><input name="Area" type="text" placeholder="e.g. Sudbury or Val Caron"></label><label><span>Any deadline or court date?</span><input name="Deadline" type="text" placeholder="Optional"></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>Briefly, what happened? Please avoid highly sensitive details in a first message. *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my request</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:gisele@paquettelawyers.ca">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Questions</h2>
+<details><summary>Is anything here legal advice?</summary><p>No. This is an unofficial design concept, not the firm's website. Nothing here is legal advice or a promise of any outcome.</p></details>
+<details><summary>Does this page send my request?</summary><p>No. It prepares the message for your own email app or clipboard; you choose whether to send it.</p></details>
+<details><summary>How do I reach the office?</summary><p>Email <a href="mailto:gisele@paquettelawyers.ca">gisele@paquettelawyers.ca</a>.</p></details>
+</div></section></main>
+<footer><div class="wrap foot"><div><strong>Paquette &amp; Paquette</strong> · Sudbury / Val Caron, Ontario<br><a href="mailto:gisele@paquettelawyers.ca">gisele@paquettelawyers.ca</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Paquette &amp; Paquette. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

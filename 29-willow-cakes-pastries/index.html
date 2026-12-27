@@ -1,22 +1,118 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Willow Cakes &amp; Pastries — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#fff7f9;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#9d4e6b;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(170deg,#111827,#9d4e6b)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #9d4e6b;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#9d4e6b;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Willow Cakes &amp; Pastries website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Willow Cakes &amp; Pastries<small>Bakery · Niagara-on-the-Lake, Ontario</small></div><a class="btn" href="mailto:willowordering@gmail.com">Start a cake enquiry</a></header>
-<div class="hero"><div class="k">Niagara-on-the-Lake · Bakery</div><h1>Wedding cakes worth planning ahead for.</h1><p>Willow Cakes &amp; Pastries in Niagara-on-the-Lake: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Start a cake enquiry</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Online ordering path instead of repeated price-list downloads.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Wedding cakes</h3><p>What Willow Cakes &amp; Pastries offers, who it is for, and how to get started in Niagara-on-the-Lake.</p></article><article><span>02</span><h3>Pastries</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Custom orders</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Willow Cakes &amp; Pastries · Niagara-on-the-Lake, Ontario<br>willowordering@gmail.com</p></div><a class="btn" href="mailto:willowordering@gmail.com">Start a cake enquiry</a></div></section>
-<footer><strong>Willow Cakes &amp; Pastries</strong> · Niagara-on-the-Lake, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Willow Cakes &amp; Pastries. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Willow Cakes &amp; Pastries in Niagara-on-the-Lake: wedding cakes, pastries and custom orders with a lead-time check and enquiry builder.">
+<title>Willow Cakes &amp; Pastries — Design Concept | Niagara-on-the-Lake</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Jost:wght@400;600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:Jost,system-ui;background:#fdf7f2;color:#4a2f35}.bar{background:#6d4350;color:#fdf7f2}
+.wrap{max-width:1160px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#fdf7f2ee;backdrop-filter:blur(8px);border-bottom:1px solid #ecd9d2}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}.logo{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;text-decoration:none}.logo span{color:#b76e79}
+#nav{display:flex;gap:26px}#nav a{text-decoration:none;font-weight:600;letter-spacing:.04em}#menuBtn{display:none;background:none;border:1.5px solid #b76e79;color:#6d4350;border-radius:99px;padding:8px 16px;font:inherit}
+.btn{display:inline-block;background:#b76e79;color:#fff;border:0;padding:15px 30px;border-radius:99px;font:600 1rem Jost;letter-spacing:.05em;cursor:pointer;text-decoration:none;transition:.25s}.btn:hover{background:#9d5765;transform:translateY(-2px)}.btn.alt{background:transparent;color:#6d4350;border:1.5px solid #b76e79}
+.hero{text-align:center;padding:84px 6% 0}.k{letter-spacing:.34em;text-transform:uppercase;font-weight:600;font-size:.78rem;color:#b76e79}
+h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(3.2rem,8vw,6.4rem);line-height:1;margin:.25em auto;max-width:14ch}h1 i{color:#b76e79}
+.hero p{font-size:1.18rem;color:#7a5a61;max-width:56ch;margin:auto}.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:32px 0 56px}
+.hero-imgs{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:18px;max-width:1160px;margin:auto;padding:0 6%}
+.hero-imgs img{height:380px;width:100%;object-fit:cover;border-radius:200px 200px 18px 18px}.hero-imgs img.mid{height:460px;margin-top:-40px}
+section{padding:92px 0}h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.05;margin:0 0 14px;text-align:center}
+.lede{color:#7a5a61;max-width:60ch;margin:0 auto;text-align:center;font-size:1.1rem}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:38px 0 26px}.filters button{font:600 1rem Jost;padding:11px 24px;border-radius:99px;border:1.5px solid #b76e79;background:transparent;color:#6d4350;cursor:pointer}
+.filters button.on{background:#b76e79;color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.gallery figure{margin:0;background:#fff;border:1px solid #f0ded6;border-radius:22px;overflow:hidden;transition:.3s}
+.gallery figure:hover{transform:translateY(-6px);box-shadow:0 22px 40px #b76e7926}.gallery img{height:260px;width:100%;object-fit:cover}
+.gallery figcaption{padding:20px 22px}.gallery h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;margin:0}.gallery p{color:#7a5a61;margin:6px 0 0}
+.lead{background:#6d4350;color:#fdf7f2;border-radius:36px;padding:clamp(28px,5vw,60px);text-align:center}.lead h2{color:#fff}.lead p{color:#ecd9d2;max-width:58ch;margin:auto}
+.lead .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;align-items:end}.lead label{text-align:left}.lead input{width:auto}
+#leadOut{font-family:'Cormorant Garamond',serif;font-size:1.7rem;margin-top:22px;min-height:1.4em}
+.fix{border:1.5px dashed #b76e79;border-radius:26px;padding:clamp(24px,4vw,44px);text-align:center}.fix strong{font-family:'Cormorant Garamond',serif;font-size:1.8rem;display:block;margin-bottom:8px}.fix p{color:#7a5a61;max-width:66ch;margin:auto}
+.builder{background:#fff;border:1px solid #f0ded6;border-radius:36px;padding:clamp(26px,4.5vw,56px);box-shadow:0 30px 60px #b76e791a}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#97757d;font-size:.9rem}
+.faq p{color:#7a5a61}footer{padding:48px 0;color:#97757d;border-top:1px solid #ecd9d2}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+@media(max-width:880px){.hero-imgs{grid-template-columns:1fr 1fr}.hero-imgs img{height:240px}.hero-imgs img.mid{height:240px;margin:0}.hero-imgs img:last-child{display:none}
+.gallery{grid-template-columns:1fr}#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fdf7f2;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:62px 0}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Willow Cakes &amp; Pastries website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top">Willow <span>Cakes &amp; Pastries</span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#gallery">Gallery</a><a href="#timing">Timing</a><a href="#enquire">Enquire</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="hero" id="top"><p class="k rv">Niagara-on-the-Lake, Ontario</p>
+<h1 class="rv">Wedding cakes worth <i>planning ahead</i> for.</h1>
+<p class="rv">Wedding cakes, pastries, and custom orders — with an enquiry path that replaces repeated price-list downloads with one clear message.</p>
+<div class="cta rv"><a class="btn" href="#enquire">Start a cake enquiry</a><a class="btn alt" href="#timing">Check your timing</a></div></div>
+<div class="hero-imgs">
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=80" alt="Stock photo of assorted pastries illustrating this bakery design concept" onerror="this.style.opacity='0'">
+<img class="mid" src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1100&q=80" alt="Stock photo of an elegant celebration cake illustrating this design concept" onerror="this.style.opacity='0'">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Stock photo of fresh baked goods illustrating this design concept" onerror="this.style.opacity='0'"></div>
+<section id="gallery"><div class="wrap"><p class="k" style="text-align:center">What we make</p><h2 class="rv">Three ways to order</h2>
+<p class="lede rv">Filter by occasion. The photos are concept imagery; your enquiry describes the cake you actually have in mind.</p>
+<div class="filters" role="group" aria-label="Filter gallery">
+<button data-filter="all" class="on">Everything</button><button data-filter="wedding">Wedding cakes</button><button data-filter="pastry">Pastries</button><button data-filter="custom">Custom orders</button></div>
+<div class="gallery">
+<figure data-cat="wedding" class="rv"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1000&q=80" alt="Stock photo of a celebration cake with candles" loading="lazy" onerror="this.style.opacity='0'"><figcaption><h3>Wedding cakes</h3><p>The centrepiece, planned with lead time. Share your date, guest count, and the look you love.</p></figcaption></figure>
+<figure data-cat="pastry" class="rv"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1000&q=80" alt="Stock photo of assorted pastries" loading="lazy" onerror="this.style.opacity='0'"><figcaption><h3>Pastries</h3><p>For gatherings large and small. Tell us the occasion and how many people you are feeding.</p></figcaption></figure>
+<figure data-cat="custom" class="rv"><img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1000&q=80" alt="Stock photo of a decorated custom cake" loading="lazy" onerror="this.style.opacity='0'"><figcaption><h3>Custom orders</h3><p>Birthdays, showers, milestones. Describe the theme and any flavours you have in mind.</p></figcaption></figure>
+</div></div></section>
+<div class="wrap"><div class="lead rv" id="timing"><p class="k" style="color:#eec9cf">Timing check</p><h2>Is your date far enough out?</h2>
+<p>Willow's current site asks for about three months' lead for wedding cakes. Pick your date and see where you stand — then enquire either way, and let the bakery confirm.</p>
+<div class="row"><label><span>Event date</span><input type="date" id="eventDate"></label>
+<button class="btn" type="button" id="leadBtn" style="background:#fdf7f2;color:#6d4350">Check my date</button></div>
+<p id="leadOut" aria-live="polite"></p></div></div>
+<section><div class="wrap"><div class="fix rv"><strong>What this concept fixes</strong>
+<p>One enquiry path instead of downloading the same price list three times, secure image links throughout, and ordering that starts with your date and guest count — the two things a bakery needs first.</p></div></div></section>
+<section id="enquire" style="padding-top:0"><div class="wrap"><div class="builder rv"><p class="k">Cake enquiry</p>
+<h2 style="text-align:left">Tell us about the occasion</h2>
+<form id="enquiry" data-email="willowordering@gmail.com" data-subject="Cake enquiry — Willow Cakes &amp; Pastries (concept)" novalidate>
+<div class="fgrid"><label><span>Occasion</span><select name="Occasion"><option>Wedding</option><option>Birthday</option><option>Shower</option><option>Other celebration</option><option>Just pastries</option></select></label><label><span>Event date</span><input name="Event date" type="date" placeholder=""></label><label><span>Guests / servings</span><input name="Servings" type="number" placeholder="e.g. 80"></label><label><span>Flavours or style you love</span><input name="Style notes" type="text" placeholder="Optional"></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>Describe the cake or pastries you have in mind *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my enquiry</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:willowordering@gmail.com">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Before you enquire</h2>
+<details><summary>How much lead time should I allow?</summary><p>Willow's current site states about three months for wedding cakes. Use the timing check above, and confirm directly with the bakery.</p></details>
+<details><summary>Does this page place an order?</summary><p>No. It is an unofficial concept that prepares your enquiry for your own email app. Nothing is ordered or paid here.</p></details>
+<details><summary>How do I reach the bakery?</summary><p>Email <a href="mailto:willowordering@gmail.com">willowordering@gmail.com</a>.</p></details>
+</div></section></main>
+<script>
+document.getElementById('leadBtn').onclick=()=>{const v=document.getElementById('eventDate').value;const o=document.getElementById('leadOut');
+if(!v){o.textContent='Pick a date first.';return}
+const days=Math.round((new Date(v+'T12:00')-new Date())/864e5);
+o.textContent=days<0?'That date has passed — pick a future date.':days>=90?days+' days out — comfortably beyond the three-month guide. A good time to enquire.':days+' days out — inside the three-month guide. Enquire now and let the bakery confirm what is possible.';};
+window.__extra=()=>{const o=document.getElementById('leadOut').textContent;return o?'Timing check: '+o:''};
+</script>
+<footer><div class="wrap foot"><div><strong>Willow Cakes &amp; Pastries</strong> · Niagara-on-the-Lake, Ontario<br><a href="mailto:willowordering@gmail.com">willowordering@gmail.com</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Willow Cakes &amp; Pastries. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

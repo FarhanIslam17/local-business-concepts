@@ -1,22 +1,202 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>M. Paradis CPA — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#f0fdfa;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#134e4a;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(120deg,#111827,#134e4a)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #134e4a;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#134e4a;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official M. Paradis CPA website. Nothing here can be booked or bought.</div>
-<header><div class="logo">M. Paradis CPA<small>Accounting · Ottawa, Ontario</small></div><a class="btn" href="mailto:mp.cpa@accountingimpots.ca">Contact the office</a></header>
-<div class="hero"><div class="k">Ottawa · Accounting</div><h1>Ottawa accounting in English and French.</h1><p>M. Paradis CPA in Ottawa: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Contact the office</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Full contact page with services and clear enquiry path.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Accounting</h3><p>What M. Paradis CPA offers, who it is for, and how to get started in Ottawa.</p></article><article><span>02</span><h3>Tax returns</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Business support</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>M. Paradis CPA · Ottawa, Ontario<br>mp.cpa@accountingimpots.ca</p></div><a class="btn" href="mailto:mp.cpa@accountingimpots.ca">Contact the office</a></div></section>
-<footer><strong>M. Paradis CPA</strong> · Ottawa, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by M. Paradis CPA. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>M. Paradis CPA — Design Concept</title>
+<meta name="description" content="Unofficial bilingual design concept for M. Paradis CPA, accounting in Ottawa, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--paper:#f4f4f0;--ink:#16181d;--red:#c8102e;--mut:#5d6068;--soft:#e7e7df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.bar{background:var(--ink);color:#f4f4f0;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:stretch;background:var(--paper);border-bottom:2px solid var(--ink)}
+.logo{padding:16px 4%;font-family:Archivo,sans-serif;font-weight:900;font-size:24px;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
+.logo i{width:14px;height:14px;background:var(--red);display:inline-block}
+.logo small{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+nav{display:flex;align-items:center;gap:28px;font-weight:600;font-size:14px}
+nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--red)}
+.lang{display:flex;border-left:2px solid var(--ink)}
+.lang button{appearance:none;border:0;background:transparent;font:inherit;font-weight:800;padding:0 20px;cursor:pointer;letter-spacing:.08em}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:15px 28px;text-decoration:none;font-weight:700;border:2px solid var(--red);transition:.2s;cursor:pointer;font:inherit}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;border-bottom:2px solid var(--ink)}
+.hero-copy{padding:84px 6% 72px;border-right:2px solid var(--ink)}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-weight:600}
+h1{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.035em;font-size:clamp(48px,7vw,104px);line-height:.96;margin:26px 0;text-transform:uppercase}
+h1 .thin{display:block;font-weight:500;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.hero p{font-size:18px;color:var(--mut);max-width:52ch;margin:0 0 36px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-side{display:grid;grid-template-rows:1fr auto}
+.hero-side img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block;filter:grayscale(.35) contrast(1.05)}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.hero-stats div{padding:22px 24px}.hero-stats div+div{border-left:2px solid var(--ink)}
+.hero-stats b{font-family:Archivo,sans-serif;font-size:26px;display:block;line-height:1.1}
+.hero-stats span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+section{padding:88px 6%}
+.sec-row{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+h2{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.03em;font-size:clamp(34px,4.6vw,60px);line-height:1;margin:12px 0 0;text-transform:uppercase;max-width:16ch}
+.lead{color:var(--mut);max-width:46ch;margin:0;font-size:16px}
+.ledger{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:90px 1fr 1.2fr 60px;gap:24px;align-items:center;padding:28px 10px;border-bottom:1px solid #c9c9bd;transition:.2s;text-decoration:none;color:inherit}
+.row:hover{background:#fff;padding-left:22px}
+.row .no{font-family:"IBM Plex Mono",monospace;color:var(--red);font-weight:600}
+.row h3{font-family:Archivo,sans-serif;font-size:26px;margin:0}
+.row p{color:var(--mut);margin:0;font-size:15px}
+.row .arr{font-size:26px;text-align:right;transition:.2s}.row:hover .arr{transform:translateX(6px);color:var(--red)}
+.check-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;background:var(--ink);color:#f4f4f0;margin:0 -6%;padding:88px 6%}
+.check-wrap h2{color:#fff}.check-wrap .lead{color:#a9abb3}
+.progress{height:10px;background:#ffffff26;margin:34px 0 12px}.progress i{display:block;height:100%;width:0;background:var(--red);transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.progress-label{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#a9abb3}
+.checks{display:grid;gap:12px}
+.check{display:flex;gap:16px;align-items:flex-start;background:#ffffff0a;border:1px solid #ffffff2a;padding:18px 20px;cursor:pointer;transition:.2s}
+.check:hover{border-color:#ffffff66}
+.check input{width:22px;height:22px;accent-color:var(--red);margin-top:2px;flex:none;cursor:pointer}
+.check b{display:block}.check span{color:#a9abb3;font-size:14px}
+.check.done{opacity:.55}.check.done b{text-decoration:line-through}
+.seasons{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink)}
+.season{padding:34px;border-left:2px solid var(--ink)}.season:first-child{border-left:0}
+.season .mono{font-family:"IBM Plex Mono",monospace;color:var(--red);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.season h3{font-family:Archivo,sans-serif;font-size:24px;margin:14px 0 10px}.season p{color:var(--mut);margin:0;font-size:15px}
+.faq{max-width:840px}
+.faq details{border-top:2px solid var(--ink)}
+.faq summary{cursor:pointer;font-family:Archivo,sans-serif;font-weight:700;font-size:20px;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary:after{content:"+";color:var(--red)}.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--mut);margin:0 0 22px;max-width:66ch}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;border-top:2px solid var(--ink)}
+form{display:grid;gap:14px}
+label{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+input,select,textarea{width:100%;margin-top:8px;padding:15px 16px;border:2px solid var(--ink);background:#fff;font:inherit;border-radius:0;text-transform:none;letter-spacing:0}
+textarea{min-height:104px;resize:vertical}
+.form-msg{display:none;background:var(--soft);border-left:4px solid var(--red);padding:15px 17px;font-size:15px}
+footer{padding:40px 6%;background:var(--ink);color:#a9abb3;font-size:14px;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer strong{color:#fff;font-family:Archivo,sans-serif;font-size:20px}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:980px){nav{display:none}.hero{grid-template-columns:1fr}.hero-copy{border-right:0;padding:56px 6%}.row{grid-template-columns:56px 1fr 40px}.row p{display:none}
+.check-wrap,.contact{grid-template-columns:1fr}.seasons{grid-template-columns:1fr}.season{border-left:0;border-top:2px solid var(--ink)}.season:first-child{border-top:0}section{padding:64px 6%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}}
+@media(max-width:640px){.lang button{padding:0 10px}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" data-en="Design concept only — not the official M. Paradis CPA website. Nothing here can be booked or bought." data-fr="Concept de design seulement — ce n'est pas le site officiel de M. Paradis CPA. Rien ne peut être réservé ou acheté ici.">Design concept only — not the official M. Paradis CPA website. Nothing here can be booked or bought.</div>
+<header>
+ <div class="logo"><i aria-hidden="true"></i>M. Paradis <span style="color:var(--red)">CPA</span><small>Ottawa</small></div>
+ <nav aria-label="Main">
+  <a href="#services" data-en="Services" data-fr="Services">Services</a>
+  <a href="#checklist" data-en="Tax checklist" data-fr="Liste fiscale">Tax checklist</a>
+  <a href="#seasons" data-en="Year-round" data-fr="Toute l'année">Year-round</a>
+  <a href="#contact">Contact</a>
+ </nav>
+ <div class="lang" role="group" aria-label="Language / Langue">
+  <button id="lang-en" aria-pressed="true">EN</button><button id="lang-fr" aria-pressed="false">FR</button>
+ </div>
+</header>
+
+<div class="hero">
+ <div class="hero-copy">
+  <div class="tag" data-en="Accounting · Ottawa, Ontario" data-fr="Comptabilité · Ottawa, Ontario">Accounting · Ottawa, Ontario</div>
+  <h1><span data-en="Numbers," data-fr="Des chiffres,">Numbers,</span><span class="thin" data-en="in order." data-fr="en ordre.">in order.</span></h1>
+  <p data-en="Accounting and tax support in English and French — presented with the precision the work itself demands. Try the EN / FR toggle above: a bilingual city deserves a bilingual site." data-fr="Soutien comptable et fiscal en anglais et en français — présenté avec la précision que le travail exige. Essayez le bouton EN / FR ci-dessus : une ville bilingue mérite un site bilingue.">Accounting and tax support in English and French — presented with the precision the work itself demands. Try the EN / FR toggle above: a bilingual city deserves a bilingual site.</p>
+  <div class="hero-cta">
+   <a class="btn" href="#contact" data-en="Start a conversation" data-fr="Commencer la conversation">Start a conversation</a>
+   <a class="btn ghost" href="#checklist" data-en="Tax-season checklist" data-fr="Liste pour la saison des impôts">Tax-season checklist</a>
+  </div>
+ </div>
+ <div class="hero-side">
+  <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1100&q=80" alt="Calculator, notebook and tax documents arranged on a desk" onerror="this.style.opacity='0'">
+  <div class="hero-stats">
+   <div><b>EN / FR</b><span data-en="Bilingual service" data-fr="Service bilingue">Bilingual service</span></div>
+   <div><b>Ottawa</b><span data-en="Local practice" data-fr="Cabinet local">Local practice</span></div>
+  </div>
+ </div>
+</div>
+
+<section id="main" id="services">
+ <div class="sec-row reveal"><div><div class="tag">01 — <span data-en="Services" data-fr="Services">Services</span></div>
+ <h2 data-en="The ledger, line by line." data-fr="Le grand livre, ligne par ligne.">The ledger, line by line.</h2></div>
+ <p class="lead" data-en="Final service list to be confirmed with the practice. Each line would open its own detailed page in a full build." data-fr="Liste finale des services à confirmer avec le cabinet. Chaque ligne ouvrirait sa propre page détaillée.">Final service list to be confirmed with the practice. Each line would open its own detailed page in a full build.</p></div>
+ <div class="ledger reveal">
+  <a class="row" href="#contact"><span class="no">/01</span><h3 data-en="Personal tax" data-fr="Impôt des particuliers">Personal tax</h3><p data-en="Returns prepared with every slip accounted for — nothing left in a shoebox." data-fr="Déclarations préparées avec chaque feuillet pris en compte.">Returns prepared with every slip accounted for — nothing left in a shoebox.</p><span class="arr">→</span></a>
+  <a class="row" href="#contact"><span class="no">/02</span><h3 data-en="Small business accounting" data-fr="Comptabilité de PME">Small business accounting</h3><p data-en="Bookkeeping and year-end support that keeps owners out of spreadsheet chaos." data-fr="Tenue de livres et soutien de fin d'année sans chaos de tableurs.">Bookkeeping and year-end support that keeps owners out of spreadsheet chaos.</p><span class="arr">→</span></a>
+  <a class="row" href="#contact"><span class="no">/03</span><h3 data-en="Corporate tax" data-fr="Impôt des sociétés">Corporate tax</h3><p data-en="Filings and planning on a calendar you can see, not a deadline you discover." data-fr="Déclarations et planification sur un calendrier visible, pas une échéance surprise.">Filings and planning on a calendar you can see, not a deadline you discover.</p><span class="arr">→</span></a>
+  <a class="row" href="#contact"><span class="no">/04</span><h3 data-en="Advice, in your language" data-fr="Conseils, dans votre langue">Advice, in your language</h3><p data-en="Questions answered in English or French, in plain terms either way." data-fr="Des réponses en anglais ou en français, en termes clairs dans les deux cas.">Questions answered in English or French, in plain terms either way.</p><span class="arr">→</span></a>
+ </div>
+</section>
+
+<section id="checklist" style="padding-top:0"><div class="check-wrap">
+ <div class="reveal"><div class="tag">02 — <span data-en="Interactive" data-fr="Interactif">Interactive</span></div>
+ <h2 data-en="Tax season, ticked off." data-fr="La saison des impôts, cochée.">Tax season, ticked off.</h2>
+ <p class="lead" data-en="A working checklist clients can actually use before their appointment. Tick items to watch progress — this concept stores nothing." data-fr="Une liste pratique à utiliser avant le rendez-vous. Cochez les éléments pour suivre votre progression — ce concept ne conserve rien.">A working checklist clients can actually use before their appointment. Tick items to watch progress — this concept stores nothing.</p>
+ <div class="progress" aria-hidden="true"><i id="bar-fill"></i></div>
+ <div class="progress-label" id="bar-label" aria-live="polite">0 / 6</div></div>
+ <div class="checks reveal" id="checks">
+  <label class="check"><input type="checkbox"><span><b data-en="Income slips" data-fr="Feuillets de revenu">Income slips</b><span>T4 / T4A / RL-1 and any other slips received.</span></span></label>
+  <label class="check"><input type="checkbox"><span><b data-en="Last year's notice of assessment" data-fr="Avis de cotisation de l'an dernier">Last year's notice of assessment</b><span data-en="From CRA (and Revenu Québec if applicable)." data-fr="De l'ARC (et de Revenu Québec, s'il y a lieu).">From CRA (and Revenu Québec if applicable).</span></span></label>
+  <label class="check"><input type="checkbox"><span><b data-en="Receipts and deductions" data-fr="Reçus et déductions">Receipts and deductions</b><span data-en="Medical, charitable, childcare, tuition, and similar records." data-fr="Frais médicaux, dons, garde d'enfants, scolarité et dossiers semblables.">Medical, charitable, childcare, tuition, and similar records.</span></span></label>
+  <label class="check"><input type="checkbox"><span><b data-en="Investment summaries" data-fr="Sommaires de placements">Investment summaries</b><span>T3 / T5 / T5008 statements from your institutions.</span></span></label>
+  <label class="check"><input type="checkbox"><span><b data-en="Business or rental records" data-fr="Dossiers d'entreprise ou de location">Business or rental records</b><span data-en="Income and expenses, if either applies to you." data-fr="Revenus et dépenses, si cela s'applique à vous.">Income and expenses, if either applies to you.</span></span></label>
+  <label class="check"><input type="checkbox"><span><b data-en="Questions list" data-fr="Liste de questions">Questions list</b><span data-en="Anything that changed this year — job, home, family, plans." data-fr="Tout ce qui a changé cette année — emploi, maison, famille, projets.">Anything that changed this year — job, home, family, plans.</span></span></label>
+ </div>
+</div></section>
+
+<section id="seasons">
+ <div class="sec-row reveal"><div><div class="tag">03 — <span data-en="Year-round" data-fr="Toute l'année">Year-round</span></div>
+ <h2 data-en="Not just April." data-fr="Pas seulement en avril.">Not just April.</h2></div></div>
+ <div class="seasons reveal">
+  <div class="season"><span class="mono" data-en="Winter" data-fr="Hiver">Winter</span><h3 data-en="Prepare" data-fr="Préparer">Prepare</h3><p data-en="Gather slips early, spot missing documents, and book before the rush." data-fr="Rassemblez vos feuillets tôt et réservez avant la cohue.">Gather slips early, spot missing documents, and book before the rush.</p></div>
+  <div class="season"><span class="mono" data-en="Spring" data-fr="Printemps">Spring</span><h3 data-en="File" data-fr="Déclarer">File</h3><p data-en="Returns filed accurately, with a clear summary of the result." data-fr="Déclarations produites avec précision, avec un résumé clair du résultat.">Returns filed accurately, with a clear summary of the result.</p></div>
+  <div class="season"><span class="mono" data-en="All year" data-fr="Toute l'année">All year</span><h3 data-en="Plan" data-fr="Planifier">Plan</h3><p data-en="Instalments, business decisions, and life changes — planned, not reacted to." data-fr="Acomptes, décisions d'affaires et changements de vie — planifiés, pas subis.">Instalments, business decisions, and life changes — planned, not reacted to.</p></div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="sec-row reveal"><div><div class="tag">04 — FAQ</div><h2 data-en="Straight answers." data-fr="Des réponses directes.">Straight answers.</h2></div></div>
+ <div class="faq reveal">
+  <details><summary data-en="Do you serve clients in French?" data-fr="Servez-vous les clients en français?">Do you serve clients in French?</summary>
+   <p data-en="This concept is built bilingually for Ottawa. Confirm preferred language when you reach out, and the full site would carry both versions of every page." data-fr="Ce concept est bilingue pour Ottawa. Indiquez votre langue préférée lorsque vous écrivez; le site complet offrirait les deux versions de chaque page.">This concept is built bilingually for Ottawa. Confirm preferred language when you reach out, and the full site would carry both versions of every page.</p></details>
+  <details><summary data-en="What should a new client bring?" data-fr="Que doit apporter un nouveau client?">What should a new client bring?</summary>
+   <p data-en="Start with the checklist above. If something is missing, bring what you have — identifying gaps is part of the first conversation." data-fr="Commencez par la liste ci-dessus. S'il manque quelque chose, apportez ce que vous avez — repérer les manques fait partie de la première conversation.">Start with the checklist above. If something is missing, bring what you have — identifying gaps is part of the first conversation.</p></details>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="reveal"><div class="tag">05 — Contact</div>
+ <h2 data-en="Put your numbers in order." data-fr="Mettez vos chiffres en ordre.">Put your numbers in order.</h2>
+ <p class="lead" style="margin-top:18px">M. Paradis CPA · Ottawa, Ontario<br><a href="mailto:mp.cpa@accountingimpots.ca">mp.cpa@accountingimpots.ca</a></p>
+ <p class="lead" style="margin-top:14px;font-size:14px" data-en="Concept form only — submissions are not sent or stored. Use the email link for real contact." data-fr="Formulaire de concept seulement — rien n'est envoyé ni conservé. Utilisez le lien courriel pour un vrai contact.">Concept form only — submissions are not sent or stored. Use the email link for real contact.</p></div>
+ <form id="cform" class="reveal" novalidate>
+  <label><span data-en="Your name" data-fr="Votre nom">Your name</span><input name="name" required autocomplete="name" placeholder="Full name / Nom complet"></label>
+  <label><span data-en="I need help with" data-fr="J'ai besoin d'aide pour">I need help with</span>
+   <select name="type"><option>Personal tax / Impôt des particuliers</option><option>Small business / PME</option><option>Corporate tax / Impôt des sociétés</option><option>Other / Autre</option></select></label>
+  <label>Message<textarea name="msg" required placeholder="EN or FR — your choice. / EN ou FR — à vous de choisir."></textarea></label>
+  <button class="btn" type="submit" data-en="Prepare my message" data-fr="Préparer mon message">Prepare my message</button>
+  <div class="form-msg" id="fmsg" role="status"></div>
+ </form>
+</section>
+
+<footer><div><strong>M. Paradis CPA</strong><br>Accounting · Ottawa, Ontario</div>
+<p style="max-width:62ch;margin:0">Unofficial design concept for illustration only. Not affiliated with or endorsed by M. Paradis CPA. No reviews, prices, hours, or credentials are claimed here; details to be confirmed before any real site is published. Photography: Unsplash.</p></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+function setLang(l){document.documentElement.lang=l;
+document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[l]});
+$('lang-en').setAttribute('aria-pressed',l==='en');$('lang-fr').setAttribute('aria-pressed',l==='fr');}
+$('lang-en').addEventListener('click',()=>setLang('en'));
+$('lang-fr').addEventListener('click',()=>setLang('fr'));
+const boxes=[...document.querySelectorAll('#checks input')];
+function prog(){const done=boxes.filter(b=>b.checked).length;
+boxes.forEach(b=>b.closest('.check').classList.toggle('done',b.checked));
+$('bar-fill').style.width=(done/boxes.length*100)+'%';
+$('bar-label').textContent=done+' / '+boxes.length+(done===boxes.length?' — ready for your appointment. / Prêt pour votre rendez-vous.':'');}
+boxes.forEach(b=>b.addEventListener('change',prog));prog();
+$('cform').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=$('fmsg');
+if(!f.name.value.trim()||!f.msg.value.trim()){m.style.display='block';m.textContent='Please add your name and a message. / Veuillez ajouter votre nom et un message.';return;}
+m.style.display='block';m.innerHTML='Merci / Thanks, '+f.name.value.trim().split(' ')[0].replace(/</g,'&lt;')+'. This concept does not send messages — please email <a href="mailto:mp.cpa@accountingimpots.ca">mp.cpa@accountingimpots.ca</a>.';});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

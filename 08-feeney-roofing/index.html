@@ -1,22 +1,213 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Feeney Roofing — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#fff7ed;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#7c2d12;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(170deg,#111827,#7c2d12)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #7c2d12;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#7c2d12;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Feeney Roofing website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Feeney Roofing<small>Roofing · Peterborough, Ontario</small></div><a class="btn" href="mailto:office@feeneyincorp.ca">Get an estimate</a></header>
-<div class="hero"><div class="k">Peterborough · Roofing</div><h1>Peterborough roofing, explained before you call.</h1><p>Feeney Roofing in Peterborough: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Get an estimate</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Real FAQ answers instead of placeholder text.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Roofing</h3><p>What Feeney Roofing offers, who it is for, and how to get started in Peterborough.</p></article><article><span>02</span><h3>Repairs</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Estimates</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Feeney Roofing · Peterborough, Ontario<br>office@feeneyincorp.ca</p></div><a class="btn" href="mailto:office@feeneyincorp.ca">Get an estimate</a></div></section>
-<footer><strong>Feeney Roofing</strong> · Peterborough, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Feeney Roofing. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!DOCTYPE html>
+<html lang="en-CA"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Feeney Roofing, Peterborough — Design Concept</title>
+<meta name="description" content="Unofficial design concept for Feeney Roofing in Peterborough, Ontario. Roofing, repairs and estimates, explained before you call.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,900;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1e3a2f;--forest2:#2c5545;--slate:#46545e;--cream:#f4efe3;--rust:#c2542b;--ink:#22302a;--mut:#63736a;--line:#ddd2ba}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+::selection{background:#e8cfa3}:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99}
+.concept{background:var(--forest);color:#e9e2cd;text-align:center;font-size:.8rem;padding:.55rem 1rem}.concept b{color:#e8b26a}
+header{position:sticky;top:0;z-index:50;background:rgba(244,239,227,.96);border-bottom:1px solid var(--line)}
+.nav{max-width:1220px;margin:auto;display:flex;align-items:center;gap:2rem;padding:.95rem 1.4rem}
+.logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--forest);font-family:Bitter,serif;font-weight:900;font-size:1.4rem;line-height:1}
+.logo small{display:block;font-family:"Work Sans";font-weight:700;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rust);margin-top:.3rem}
+.peak{width:44px;height:44px;background:var(--forest);color:#e8b26a;display:grid;place-items:center;font-size:1.3rem;clip-path:polygon(50% 0,100% 100%,0 100%);padding-top:14px;flex:none}
+nav.links{margin-left:auto;display:flex;gap:1.7rem}nav.links a{color:var(--ink);text-decoration:none;font-weight:600}
+nav.links a:hover{color:var(--rust)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--rust);color:#fff;text-decoration:none;font-weight:700;padding:.95rem 1.8rem;border-radius:4px;border:2px solid var(--rust);cursor:pointer;font:inherit;transition:.25s}
+.btn:hover{background:var(--forest);border-color:var(--forest);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--forest);border-color:var(--forest)}.btn.ghost:hover{background:var(--forest);color:#fff}
+.hero{display:grid;grid-template-columns:64px 1.05fr .95fr;max-width:1320px;margin:auto;align-items:stretch}
+.hero-side{writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;letter-spacing:.42em;text-transform:uppercase;font-size:.7rem;font-weight:700;color:var(--slate);border-right:1px solid var(--line);padding:2rem 0}
+.hero-copy{padding:4.5rem 3rem 4.5rem 3.5rem;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--rust)}
+h1{font-family:Bitter,serif;font-weight:900;font-size:clamp(2.8rem,5.4vw,5rem);line-height:1.02;color:var(--forest);margin:1.1rem 0}
+h1 em{font-weight:600;color:var(--rust)}
+.lede{font-size:1.15rem;color:var(--mut);max-width:32rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+.hero-photo{position:relative;min-height:600px}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:22px;bottom:22px;background:rgba(30,58,47,.94);color:#e9e2cd;border-radius:10px;padding:1rem 1.2rem;max-width:300px;font-size:.92rem}
+.hero-photo figcaption b{color:#e8b26a}
+section{padding:4.8rem 1.4rem}.wrap{max-width:1220px;margin:auto}
+h2{font-family:Bitter,serif;font-weight:900;font-size:clamp(2rem,4vw,3.3rem);line-height:1.08;color:var(--forest)}
+.sub{color:var(--mut);max-width:38rem;margin-top:1rem;font-size:1.05rem}
+.rows{margin-top:2.8rem;border-top:2px solid var(--forest)}
+.srow{display:grid;grid-template-columns:90px 1fr 1.2fr auto;gap:1.6rem;align-items:center;padding:2rem .4rem;border-bottom:1px solid var(--line);transition:.25s}
+.srow:hover{background:#efe7d2;padding-left:1.1rem}
+.srow .n{font-family:Bitter,serif;font-style:italic;font-size:1.4rem;color:var(--rust)}
+.srow h3{font-family:Bitter,serif;font-size:1.7rem;color:var(--forest)}
+.srow p{color:var(--mut)}
+.srow a{font-weight:700;color:var(--rust);text-decoration:none;white-space:nowrap}
+.health{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:start;margin-top:2.8rem}
+.hlist{display:grid;gap:.75rem}
+.hitem{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.25rem;cursor:pointer;align-items:flex-start;transition:.2s}
+.hitem:hover{border-color:var(--forest2)}
+.hitem input{width:21px;height:21px;accent-color:var(--forest2);margin-top:.2rem;flex:none}
+.hitem b{display:block;color:var(--forest)}.hitem span{color:var(--mut);font-size:.93rem}
+.gauge{background:var(--forest);color:#e9e2cd;border-radius:18px;padding:2.4rem;text-align:center;position:sticky;top:100px}
+.gauge svg{width:230px;max-width:100%}
+.gauge .score{font-family:Bitter,serif;font-weight:900;font-size:3.4rem;color:#fff;line-height:1;margin-top:-64px}
+.gauge .band{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#e8b26a;margin-top:.5rem}
+.gauge p{color:#b9c8bc;margin-top:.9rem;font-size:.96rem}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.8rem}
+.season{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.8rem;transition:.3s}
+.season:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(30,58,47,.13)}
+.season .when{font-family:Bitter,serif;font-style:italic;color:var(--rust);font-size:1.1rem}
+.season h3{font-family:Bitter,serif;color:var(--forest);font-size:1.3rem;margin:.5rem 0}
+.season p{color:var(--mut);font-size:.95rem}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+.book img{width:100%;height:410px;object-fit:cover;border-radius:14px;margin-top:1.8rem}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2.2rem;box-shadow:0 24px 50px rgba(30,58,47,.1)}
+label{font-weight:700;display:block;margin:1.1rem 0 .4rem;color:var(--forest)}
+input,select,textarea{width:100%;font:inherit;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--rust);outline:none;box-shadow:0 0 0 3px rgba(194,84,43,.16)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.err{color:#b3261e;font-weight:700;margin-top:.6rem;min-height:1.3em}
+.confirm{display:none;background:#e9f2e7;border:1.5px solid #a3c69b;border-radius:12px;padding:1.2rem;margin-top:1.2rem}
+.confirm.show{display:block}
+details{border-bottom:1px solid var(--line);padding:1.25rem .2rem;max-width:840px}
+summary{font-family:Bitter,serif;font-weight:700;font-size:1.25rem;color:var(--forest);cursor:pointer}
+details p{color:var(--mut);margin-top:.55rem;max-width:44rem}
+footer{background:var(--forest);color:#c3d2c6;padding:3.5rem 1.4rem 2rem}
+.foot{max-width:1220px;margin:auto;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer a.btn{color:#fff}footer a{color:#e8b26a}.fine{max-width:1220px;margin:2.5rem auto 0;border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;font-size:.84rem;color:#93aa99}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){nav.links{display:none}.nav{gap:1rem}.nav .btn{padding:.7rem 1.1rem;white-space:nowrap}.logo{font-size:1.12rem}.hero{grid-template-columns:1fr}.hero-side{display:none}.hero-copy{padding:3rem 1.3rem}.hero-photo{min-height:340px}.srow{grid-template-columns:1fr;gap:.5rem}.health,.book{grid-template-columns:1fr}.seasons{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}section{padding:3.4rem 1.1rem}.gauge{position:static}}
+@media(max-width:560px){.seasons{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept"><b>Design concept only</b> — not the official Feeney Roofing website. Nothing here can be booked or bought.</div>
+<header><div class="nav">
+<a class="logo" href="#top"><span class="peak">⌂</span><span>Feeney Roofing<small>Peterborough · Ontario</small></span></a>
+<nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#health">Roof health check</a><a href="#seasons">Seasons</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#estimate" style="margin-left:auto">Get an estimate</a>
+</div></header>
+<main id="main">
+<div class="hero" id="top">
+<div class="hero-side">Roofing · Repairs · Estimates — Peterborough, Ontario</div>
+<div class="hero-copy">
+<p class="eyebrow">Roofing · Peterborough</p>
+<h1>Your roof, explained <em>before</em> you call.</h1>
+<p class="lede">Roofing, repairs and estimates with real answers in the FAQ — not placeholder text — and a health check that tells you whether to worry, watch, or book.</p>
+<div class="cta"><a class="btn" href="#estimate">Get an estimate →</a><a class="btn ghost" href="#health">Check my roof's health</a></div>
+</div>
+<figure class="hero-photo">
+<img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80&auto=format&fit=crop" alt="Cabin-style house with a pitched roof by the water" fetchpriority="high" onerror="this.style.opacity='0'">
+<figcaption><b>Real FAQ answers.</b> The questions homeowners actually ask, answered where they look for them.</figcaption>
+</figure></div>
+
+<section id="services"><div class="wrap reveal">
+<p class="eyebrow">Services</p><h2>Three things, done properly</h2>
+<div class="rows">
+<div class="srow"><span class="n">No. 1</span><h3>Roofing</h3><p>Full roof work planned around your home and the season — materials, timing and cleanup explained before day one.</p><a href="#estimate">Estimate →</a></div>
+<div class="srow"><span class="n">No. 2</span><h3>Repairs</h3><p>Leaks and damage traced to their source, then repaired — with photos so you can see what was wrong and what changed.</p><a href="#health">Health check →</a></div>
+<div class="srow"><span class="n">No. 3</span><h3>Estimates</h3><p>A written estimate you can read, compare and sit with. No pressure, no placeholder numbers.</p><a href="#estimate">Request →</a></div>
+</div></div></section>
+
+<section id="health" style="padding-top:0"><div class="wrap reveal">
+<p class="eyebrow">Interactive health check</p><h2>Score your roof from the ground</h2>
+<p class="sub">No ladder required. Tick what you can see from the yard, the attic hatch, or last season's photos — the gauge does the worrying for you.</p>
+<div class="health">
+<div class="hlist" id="hlist"></div>
+<div class="gauge" aria-live="polite">
+<svg viewBox="0 0 220 125" role="img" aria-label="Roof health gauge">
+<path d="M15 115 A95 95 0 0 1 205 115" fill="none" stroke="#33503f" stroke-width="17" stroke-linecap="round"/>
+<path id="gaugeArc" d="M15 115 A95 95 0 0 1 205 115" fill="none" stroke="#e8b26a" stroke-width="17" stroke-linecap="round" stroke-dasharray="299" stroke-dashoffset="299" style="transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1),stroke .4s"/>
+</svg>
+<div class="score"><span id="score">100</span><span style="font-size:1.2rem;color:#b9c8bc"> / 100</span></div>
+<p class="band" id="band">Start ticking</p>
+<p id="gaugeText">A perfect score until you tell it otherwise. Tick anything you have noticed.</p>
+<a class="btn" href="#estimate" style="margin-top:1.4rem">Get an estimate →</a>
+</div></div></div></section>
+
+<section id="seasons" style="padding-top:0"><div class="wrap reveal">
+<p class="eyebrow">Peterborough seasons</p><h2>What each season asks of your roof</h2>
+<div class="seasons">
+<div class="season"><p class="when">Spring</p><h3>After the thaw</h3><p>Check for lifted shingles and ice-dam staining. Small winter damage is cheapest to fix now.</p></div>
+<div class="season"><p class="when">Summer</p><h3>Best work window</h3><p>Long dry stretches suit full roof work. Estimates booked early get the best scheduling choice.</p></div>
+<div class="season"><p class="when">Fall</p><h3>Before freeze-up</h3><p>Clear gutters, check flashing, and seal the small gaps that become ice dams in January.</p></div>
+<div class="season"><p class="when">Winter</p><h3>Watch, don't climb</h3><p>Note ice buildup and ceiling stains from inside. Roof work waits for safe conditions.</p></div>
+</div></div></section>
+
+<section id="estimate" style="padding-top:0"><div class="wrap book reveal">
+<div><p class="eyebrow">Get an estimate</p><h2>One form, with your health score attached</h2>
+<p class="sub">This concept form builds your request on screen and can open it as an email draft — nothing is sent automatically.</p>
+<img src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=1000&q=80&auto=format&fit=crop" alt="Suburban houses with pitched shingle roofs" loading="lazy" onerror="this.style.opacity='0'"></div>
+<form id="estForm" novalidate>
+<label for="svc">I need</label>
+<select id="svc"><option>Roofing (full roof)</option><option>Repair</option><option>Estimate / inspection</option><option>Not sure yet</option></select>
+<div class="grid2"><div><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name" required></div>
+<div><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.ca" required></div></div>
+<div class="grid2"><div><label for="age">Approximate roof age</label>
+<select id="age"><option>Under 10 years</option><option>10–20 years</option><option>Over 20 years</option><option>No idea</option></select></div>
+<div><label for="area">Neighbourhood <span style="color:var(--mut);font-weight:400">(optional)</span></label><input id="area" placeholder="e.g. Northcrest"></div></div>
+<label for="notes">What are you noticing? <span style="color:var(--mut);font-weight:400">(optional)</span></label>
+<textarea id="notes" rows="3" placeholder="e.g. Stain appeared on the upstairs ceiling after the last thaw…"></textarea>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Build my estimate request</button>
+<div class="confirm" id="confirm" aria-live="polite"></div>
+</form></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap reveal">
+<p class="eyebrow">Questions, answered</p><h2 style="margin-bottom:2rem">The FAQ, with real answers</h2>
+<details><summary>How do I know if I need a repair or a new roof?</summary><p>Age plus pattern. A single leak on a young roof is usually a repair. Widespread curling, granule loss and repeat leaks on a roof past twenty years usually means replacement is the honest math. The health check above is a first read; an inspection settles it.</p></details>
+<details><summary>What does an estimate involve?</summary><p>Looking at the roof itself — surface, flashing, ventilation and, where accessible, the attic side — then a written number with the scope spelled out, so you can compare it against any other quote line by line.</p></details>
+<details><summary>Can roof work happen in winter?</summary><p>Emergency repairs to stop water getting in, yes, when conditions allow safe access. Full roof work generally waits for dry, above-freezing stretches so materials seal properly.</p></details>
+<details><summary>Is this the official Feeney Roofing website?</summary><p>No. This is an unofficial design concept showing how the site could look and work. It is not affiliated with or endorsed by Feeney Roofing, and nothing can be booked or bought here.</p></details>
+</div></section>
+</main>
+<footer><div class="foot">
+<div><p style="font-family:Bitter,serif;font-weight:900;font-size:1.5rem;color:#fff">Feeney Roofing</p><p>Peterborough, Ontario</p></div>
+<div><p>Reach the business directly:</p><p><a href="mailto:office@feeneyincorp.ca">office@feeneyincorp.ca</a></p></div>
+<a class="btn" href="#estimate">Get an estimate</a></div>
+<p class="fine">Unofficial design concept for illustration only. Not affiliated with or endorsed by Feeney Roofing. No reviews, prices, hours or credentials are claimed here; the health score is a general guide, not an inspection. All details to be confirmed with the business before any real site is published. Photography: Unsplash.</p>
+</footer>
+<script>
+const items=[
+["Shingles curling or cupping at the edges","A sign the shingles are nearing end of life.",16],
+["Granules collecting in gutters or downspouts","Bald shingles age quickly under sun and freeze-thaw.",12],
+["Missing, cracked or lifted shingles","Open seams are where leaks begin.",16],
+["Ceiling or attic water stains","Water is already finding a way in.",20],
+["Moss, algae streaks or heavy debris","Trapped moisture shortens roof life.",8],
+["Sagging or uneven roofline","Possible decking issue — worth prompt attention.",20],
+["Ice dams most winters","Often a ventilation and insulation signal, not just weather.",8]];
+const hlist=document.getElementById('hlist');
+items.forEach(it=>{const l=document.createElement('label');l.className='hitem';
+l.innerHTML=`<input type="checkbox" data-w="${it[2]}"><span><b>${it[0]}</b><span>${it[1]}</span></span>`;
+hlist.appendChild(l);});
+function updateGauge(){
+const lost=[...hlist.querySelectorAll('input:checked')].reduce((a,b)=>a+ +b.dataset.w,0);
+const score=Math.max(0,100-lost);
+document.getElementById('score').textContent=score;
+const arc=document.getElementById('gaugeArc');
+arc.style.strokeDashoffset=299-(299*score/100);
+arc.style.stroke=score>=80?"#7fc97f":score>=55?"#e8b26a":"#e07a5f";
+const band=document.getElementById('band'),txt=document.getElementById('gaugeText');
+if(lost===0){band.textContent="Nothing ticked";txt.textContent="A perfect score until you tell it otherwise. Tick anything you have noticed.";}
+else if(score>=80){band.textContent="Healthy, keep watching";txt.textContent="Minor signs only. Note them, re-check after the next season, and mention them at your next estimate.";}
+else if(score>=55){band.textContent="Book an inspection";txt.textContent="Enough signs that guessing stops being useful. An inspection now is cheaper than a leak later.";}
+else{band.textContent="Act soon";txt.textContent="This pattern usually means active or imminent water entry. Request an estimate and say what you ticked.";}}
+hlist.addEventListener('change',updateGauge);updateGauge();
+document.getElementById('estForm').addEventListener('submit',e=>{e.preventDefault();
+const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),
+svc=document.getElementById('svc').value,age=document.getElementById('age').value,
+area=document.getElementById('area').value.trim(),notes=document.getElementById('notes').value.trim(),err=document.getElementById('err');
+if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="Please add your name and a valid email.";return;}
+err.textContent="";const score=document.getElementById('score').textContent;
+const ticked=[...hlist.querySelectorAll('input:checked')].map(b=>b.closest('.hitem').querySelector('b').textContent);
+const body=encodeURIComponent(`Hi Feeney Roofing,\n\nI'd like an estimate for: ${svc}\nRoof age: ${age}\nRoof health score from your site concept: ${score}/100${ticked.length?'\nNoticed: '+ticked.join('; '):''}\nName: ${name}\nEmail: ${email}${area?'\nNeighbourhood: '+area:''}${notes?'\nNotes: '+notes:''}`);
+const c=document.getElementById('confirm');c.classList.add('show');
+c.innerHTML=`<b style="color:var(--forest)">Estimate request ready, ${name.split(' ')[0]}.</b><br>${svc} · roof ${age.toLowerCase()} · health score ${score}/100.<br><span style="color:var(--mut)">Concept demo — nothing was sent.</span><br><a class="btn" style="margin-top:.8rem" href="mailto:office@feeneyincorp.ca?subject=${encodeURIComponent('Estimate request — '+svc)}&body=${body}">Open this as an email draft →</a>`;});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

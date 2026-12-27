@@ -1,22 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Precision Physiotherapy — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#eff6ff;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#1d4ed8;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(145deg,#111827,#1d4ed8)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #1d4ed8;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#1d4ed8;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Precision Physiotherapy, Hamilton.">
+<title>Precision Physiotherapy — Design Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;color:#101418;background:#f2f4f1;line-height:1.6}
+:focus-visible{outline:3px solid #8ac926;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.bar{background:#101418;color:#d7f26d;text-align:center;padding:9px 16px;font-size:13px;letter-spacing:.03em}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:15px 5vw;background:rgba(16,20,24,.96);color:#fff}
+.logo{font-weight:900;font-size:21px;text-transform:uppercase;letter-spacing:.02em}.logo span{color:#d7f26d}.logo small{display:block;font-family:'Archivo Narrow';font-size:11px;letter-spacing:.28em;color:#9fb0a5;font-weight:600}
+nav{display:flex;gap:26px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em}nav a{text-decoration:none;color:#fff}nav a:hover{color:#d7f26d}
+.btn{display:inline-block;background:#d7f26d;color:#101418;padding:14px 26px;border-radius:4px;text-decoration:none;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border:0;cursor:pointer;font-size:14px;transition:.25s;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+.btn:hover{background:#c2e34c;transform:translateY(-2px)}.btn.dark{background:#101418;color:#fff}.burger{display:none;background:none;border:0;font-size:26px;color:#fff;cursor:pointer}
+.hero{position:relative;background:#101418;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.hero .in{position:relative;padding:96px 5vw 84px;max-width:1300px;margin:auto}
+.k{letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:700;color:#d7f26d}
+h1{font-weight:900;text-transform:uppercase;font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:-.01em;margin:18px 0}h1 span{color:transparent;-webkit-text-stroke:2px #d7f26d}
+.lede{font-size:19px;color:#d5ddd6;max-width:54ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid #33413a;margin-top:56px}
+.stats div{padding:20px 34px 4px 0;margin-right:34px}.stats b{font-size:34px;font-weight:900;color:#d7f26d;display:block}.stats span{font-family:'Archivo Narrow';letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#9fb0a5}
+.fix{max-width:1300px;margin:34px auto 0;padding:18px 26px;background:#fff;border-left:6px solid #8ac926;width:calc(100% - 10vw)}
+section{padding:68px 5vw;max-width:1300px;margin:auto}h2{font-weight:900;text-transform:uppercase;font-size:clamp(30px,4.2vw,52px);line-height:1.05;margin:8px 0 12px}
+.rows{border-top:3px solid #101418;margin-top:34px}
+.row{display:grid;grid-template-columns:70px 1fr 1.4fr auto;gap:20px;align-items:center;padding:26px 10px;border-bottom:1px solid #ccd4cb;transition:.25s}
+.row:hover{background:#fff;padding-left:22px}.row .n{font-weight:900;color:#8ac926;font-size:20px}.row h3{margin:0;font-size:22px;text-transform:uppercase}.row p{margin:0;color:#4c5a52}
+.row a{font-weight:800;text-decoration:none;color:#101418;border-bottom:3px solid #d7f26d;white-space:nowrap}
+.note{font-size:13px;color:#71807a}
+.planner{display:grid;grid-template-columns:1fr 1fr;gap:4vw;background:#101418;color:#e8eee9;border-radius:8px;padding:52px}
+.planner h2{color:#fff}.planner p{color:#b7c4ba}
+label{display:block;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 8px}
+select,input{width:100%;padding:13px 14px;border-radius:4px;border:1px solid #3a4740;background:#1a2126;color:#fff;font:inherit}
+input[type=range]{accent-color:#d7f26d;padding:0}
+.out{background:#d7f26d;color:#101418;border-radius:8px;padding:28px;align-self:start}.out h3{margin:0 0 10px;text-transform:uppercase;font-weight:900}
+.out ul{margin:0;padding-left:20px}.out li{margin:8px 0}.err{color:#ffb4a2;min-height:22px;font-weight:700}
+footer{background:#101418;color:#9fb0a5;padding:44px 5vw;font-size:14px}footer strong{color:#fff;text-transform:uppercase}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.planner{grid-template-columns:1fr;padding:32px 22px}.row{grid-template-columns:44px 1fr}.row p,.row a{grid-column:2}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#101418;flex-direction:column;padding:18px 5vw}nav.open{display:flex}.burger{display:block}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
 </style></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official Precision Physiotherapy website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Precision Physiotherapy<small>Physiotherapy · Hamilton, Ontario</small></div><a class="btn" href="mailto:info@precisionphysio.ca">Find a clinic</a></header>
-<div class="hero"><div class="k">Hamilton · Physiotherapy</div><h1>Hamilton physiotherapy across locations.</h1><p>Precision Physiotherapy in Hamilton: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Find a clinic</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Clean location list and correct page titles.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Physiotherapy</h3><p>What Precision Physiotherapy offers, who it is for, and how to get started in Hamilton.</p></article><article><span>02</span><h3>Rehabilitation</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Clinic locations</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Precision Physiotherapy · Hamilton, Ontario<br>info@precisionphysio.ca</p></div><a class="btn" href="mailto:info@precisionphysio.ca">Find a clinic</a></div></section>
-<footer><strong>Precision Physiotherapy</strong> · Hamilton, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Precision Physiotherapy. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">Precision <span>Physio</span><small>Hamilton Downtown · Ontario</small></div>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="let n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+<nav><a href="#services">Services</a><a href="#plan">Recovery plan</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Book assessment</a></header>
+<main id="main">
+<div class="hero"><img class="bg" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1800&auto=format&fit=crop" alt="" onerror="this.remove()">
+<div class="in rv"><div class="k">Physiotherapy · Hamilton &amp; across Ontario</div>
+<h1>Move like<br><span>you mean it.</span></h1>
+<p class="lede">Assessment-led physiotherapy with a plan you can measure — built for people who want their training, work and weekends back.</p>
+<div class="cta"><a class="btn" href="#plan">Build my recovery outline</a><a class="btn dark" href="#services" style="border:1.5px solid #d7f26d">See services</a></div>
+<div class="stats"><div><b data-count="15">0</b><span>Ontario locations*</span></div><div><b>1</b><span>Plan, measured weekly</span></div><div><b>0</b><span>Guesswork</span></div></div>
+<p class="note" style="color:#8fa398">*Location count from public listings at concept time — to be confirmed by the business.</p>
+</div></div>
+<p class="fix"><strong>What this concept fixes:</strong> the “Hamilton Downtown Downtown” title, duplicated location lists and mixed contact emails — one clean location system, one domain email.</p>
+<section id="services" class="rv"><div class="k" style="color:#5c8a12">Services</div><h2>Precision, applied.</h2>
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop" alt="Strength training in a gym (stock photo)" loading="lazy" onerror="this.remove()" style="width:100%;height:360px;object-fit:cover;display:block;margin-top:28px">
+<div class="rows">
+<div class="row"><span class="n">01</span><h3>Assessment</h3><p>Movement, strength and load tolerance tested properly before anyone prescribes a single exercise.</p><a href="#plan">Start here →</a></div>
+<div class="row"><span class="n">02</span><h3>Manual therapy</h3><p>Hands-on treatment to settle pain and restore motion, paired with work you do between visits.</p><a href="#contact">Ask us →</a></div>
+<div class="row"><span class="n">03</span><h3>Exercise rehab</h3><p>Progressive loading programs that rebuild capacity — not generic printouts.</p><a href="#plan">Plan it →</a></div>
+<div class="row"><span class="n">04</span><h3>Return to sport</h3><p>Criteria-based clearance: strength, hop and workload benchmarks before full training.</p><a href="#contact">Ask us →</a></div>
+</div><p class="note">Example service structure for the concept — final services per location to be confirmed with the business.</p></section>
+<section id="plan"><div class="planner rv"><div><div class="k">Interactive planner</div>
+<h2>Outline your recovery.</h2><p>Pick a goal and a timeline. This generates a conversation outline for your assessment — not a treatment plan and not medical advice.</p>
+<form id="f" novalidate>
+<label for="goal">Main goal</label><select id="goal"><option value="">Choose one…</option><option>Return to running / sport</option><option>Work without pain</option><option>Recover from an injury</option><option>Move better day to day</option></select>
+<label for="weeks">Target timeline: <span id="wv">8</span> weeks</label>
+<input type="range" id="weeks" min="2" max="24" value="8" oninput="document.getElementById('wv').textContent=this.value">
+<label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name">
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit">Generate outline + email</button></form></div>
+<div class="out" id="out" aria-live="polite"><h3>Your outline</h3><p>Choose a goal and timeline, then generate. Your outline and a ready-to-send email will appear here.</p></div>
+</div></section>
+<section id="contact" class="rv"><div class="k" style="color:#5c8a12">Contact</div><h2>One email. Every location.</h2>
+<p style="max-width:62ch;color:#4c5a52">No Gmail-versus-domain confusion, no fax number promoted like it's 1998. One address routes you to the right clinic:</p>
+<p><a class="btn dark" href="mailto:info@precisionphysio.ca">info@precisionphysio.ca</a></p></section>
+</main>
+<footer><strong>Precision Physiotherapy</strong> · Hamilton, Ontario · info@precisionphysio.ca
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Precision Physiotherapy. Stock photography via Unsplash. No reviews, prices, hours or credentials are claimed here; all details to be confirmed with the business before any real site is published.</p></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');
+x.target.querySelectorAll('[data-count]').forEach(el=>{let t=+el.dataset.count,i=0;const iv=setInterval(()=>{el.textContent=++i;if(i>=t)clearInterval(iv)},60)});}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const g=document.getElementById('goal').value,w=document.getElementById('weeks').value,n=document.getElementById('name').value.trim(),err=document.getElementById('err'),out=document.getElementById('out');
+if(!g||!n){err.textContent='Choose a goal and add your name.';return}
+err.textContent='';
+out.innerHTML='<h3>Outline for '+n.replace(/</g,'&lt;')+'</h3><ul><li><b>Goal:</b> '+g+'</li><li><b>Target window:</b> '+w+' weeks (to validate at assessment)</li><li><b>Week 1:</b> full assessment + baseline measures</li><li><b>Midpoint:</b> re-test against baseline, adjust load</li><li><b>Final week:</b> criteria check before full return</li></ul><p>Your email is opening in your mail app — review and send it yourself. Nothing is booked by this page.</p>';
+const body='Hello Precision Physiotherapy,\n\nI would like to book an assessment.\nGoal: '+g+'\nTarget timeline: '+w+' weeks\nName: '+n+'\n\nThank you.';
+location.href='mailto:info@precisionphysio.ca?subject='+encodeURIComponent('Assessment request — '+g)+'&body='+encodeURIComponent(body);});
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

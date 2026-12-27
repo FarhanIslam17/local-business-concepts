@@ -1,22 +1,104 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Queen King Dental — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#ecfeff;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#0e7490;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800;border:2px solid #0e7490}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(135deg,#111827,#0e7490)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #0e7490;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#0e7490;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Queen King Dental website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Queen King Dental<small>Dental · Hamilton, Ontario</small></div><a class="btn" href="mailto:info@queenkingdental.com">Book an appointment</a></header>
-<div class="hero"><div class="k">Hamilton · Dental</div><h1>Hamilton dental care, easy to book.</h1><p>Queen King Dental in Hamilton: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Book an appointment</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Duplicated sections, three phone numbers and conflicting hours replaced with one contact block.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>General dentistry</h3><p>What Queen King Dental offers, who it is for, and how to get started in Hamilton.</p></article><article><span>02</span><h3>Cosmetic dentistry</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Emergency care</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Queen King Dental · Hamilton, Ontario<br>info@queenkingdental.com</p></div><a class="btn" href="mailto:info@queenkingdental.com">Book an appointment</a></div></section>
-<footer><strong>Queen King Dental</strong> · Hamilton, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Queen King Dental. No reviews, prices, hours, credentials, specialist claims, or results are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Queen King Dental in Hamilton: general, cosmetic and emergency dental care with an appointment request builder.">
+<title>Queen King Dental — Design Concept | Hamilton</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:'Plus Jakarta Sans',system-ui;background:#f2faf9;color:#12333a}.bar{background:#0b4f5c;color:#e6f6f4}
+.wrap{max-width:1180px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#fffffff0;backdrop-filter:blur(10px);box-shadow:0 4px 24px #0b4f5c14}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}.logo{font-weight:800;font-size:1.25rem;text-decoration:none}.logo b{color:#0e7c8c}.logo span{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#5d7d84}
+#nav{display:flex;gap:26px}#nav a{text-decoration:none;font-weight:700}#menuBtn{display:none;background:none;border:1.5px solid #0e7c8c;color:#0b4f5c;border-radius:99px;padding:8px 16px;font:inherit}
+.btn{display:inline-block;background:#0e7c8c;color:#fff;border:0;padding:15px 28px;border-radius:99px;font:800 1rem 'Plus Jakarta Sans';cursor:pointer;text-decoration:none;transition:.25s;box-shadow:0 12px 24px #0e7c8c33}
+.btn:hover{background:#0b6575;transform:translateY(-2px)}.btn.alt{background:#fff;color:#0b4f5c;border:1.5px solid #bfe0e2;box-shadow:none}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center;padding:76px 0 84px}
+.pill{display:inline-block;background:#d9f0ee;color:#0b4f5c;font-weight:800;padding:8px 16px;border-radius:99px;font-size:.85rem}
+h1{font-size:clamp(2.9rem,6.4vw,5.2rem);line-height:1.02;letter-spacing:-.02em;margin:.35em 0}h1 em{font-style:normal;color:#0e7c8c}
+.hero p{font-size:1.16rem;color:#41616a;max-width:50ch}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-img{position:relative}.hero-img img{border-radius:36px;height:560px;width:100%;object-fit:cover;box-shadow:0 34px 60px #0b4f5c2b}
+.float{position:absolute;left:-24px;bottom:34px;background:#fff;border-radius:20px;padding:18px 22px;box-shadow:0 20px 40px #0b4f5c26;max-width:280px}
+.float strong{display:block;color:#0b4f5c}.float span{color:#5d7d84;font-size:.92rem}
+section{padding:88px 0}h2{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.06;letter-spacing:-.015em;margin:0 0 14px}
+.lede{color:#41616a;max-width:60ch;font-size:1.1rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.cards article{background:#fff;border-radius:28px;padding:34px 30px;box-shadow:0 16px 36px #0b4f5c12;transition:.3s}
+.cards article:hover{transform:translateY(-8px)}.ic{width:56px;height:56px;border-radius:18px;background:#d9f0ee;display:grid;place-items:center;font-size:1.5rem;color:#0b4f5c;font-weight:800}
+.cards h3{font-size:1.4rem;margin:18px 0 8px}.cards p{color:#41616a;margin:0}
+.fix{background:#0b4f5c;color:#dff2f0;border-radius:32px;padding:clamp(28px,4vw,50px);display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.fix strong{font-size:1.6rem;color:#fff}.fix p{margin:0;max-width:66ch}
+.builder{background:#fff;border-radius:36px;padding:clamp(26px,4.5vw,56px);box-shadow:0 30px 60px #0b4f5c1a}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}.steps span{background:#eef7f6;color:#0b4f5c;font-weight:800;border-radius:99px;padding:8px 16px;font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#5d7d84;font-size:.9rem}
+.note{background:#fff7e8;border:1px solid #f2ddae;border-radius:18px;padding:18px 22px;color:#6b5518}
+.faq p{color:#41616a}footer{padding:48px 0;color:#5d7d84;border-top:1px solid #d7e9e7}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+@media(max-width:880px){.hero,.fix{grid-template-columns:1fr}.hero-img img{height:380px}.float{left:16px}.cards{grid-template-columns:1fr}
+#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:60px 0}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Queen King Dental website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top">Queen King <b>Dental</b><span>Hamilton, Ontario</span></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#care">Care</a><a href="#book">Request a visit</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="wrap hero" id="top"><div class="rv"><span class="pill">Hamilton dental care</span>
+<h1>Care for your smile, <em>easy to book.</em></h1>
+<p>General dentistry, cosmetic dentistry, and emergency care — with one contact block, one clear request path, and no duplicated sections to wade through.</p>
+<div class="cta"><a class="btn" href="#book">Request an appointment</a><a class="btn alt" href="#care">Explore care</a></div></div>
+<div class="hero-img rv"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1600&q=80" alt="Stock photo of a dental professional illustrating this design concept" onerror="this.style.opacity='0'">
+<div class="float"><strong>One clear next step</strong><span>Choose a reason, a time window, and how to reach you. Done in a minute.</span></div></div></div>
+<section id="care" style="padding-top:0"><div class="wrap"><span class="pill rv">Care</span><h2 class="rv" style="margin-top:16px">What brings you in?</h2>
+<div class="cards">
+<article class="rv"><div class="ic" aria-hidden="true">✓</div><h3>General dentistry</h3><p>Everyday dental care and checkups. Tell us when you were last seen, if you remember, and anything that has been bothering you.</p></article>
+<article class="rv"><div class="ic" aria-hidden="true">✦</div><h3>Cosmetic dentistry</h3><p>Care focused on how your smile looks. Describe the change you have in mind and the office can talk through options.</p></article>
+<article class="rv"><div class="ic" aria-hidden="true">!</div><h3>Emergency care</h3><p>Pain, a broken tooth, or something that cannot wait. Say what happened and when, so the reply can prioritise correctly.</p></article></div></div></section>
+<div class="wrap"><div class="fix rv"><strong>What this concept fixes</strong>
+<p>Duplicated sections, three different phone numbers, and conflicting hours are replaced with a single contact block and a single request path — the details a patient needs, once, correctly.</p></div></div>
+<section id="book"><div class="wrap"><div class="builder rv"><span class="pill">Appointment request</span>
+<h2 style="margin-top:16px">Request a visit</h2>
+<div class="steps"><span>1 · Reason</span><span>2 · Time window</span><span>3 · How to reach you</span></div>
+<form id="enquiry" data-email="info@queenkingdental.com" data-subject="Appointment request — Queen King Dental (concept)" novalidate>
+<div class="fgrid"><label><span>Reason for visit</span><select name="Reason"><option>General dentistry / checkup</option><option>Cosmetic dentistry</option><option>Emergency / pain</option><option>Not sure</option></select></label><label><span>Preferred time</span><select name="Preferred time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>First available</option></select></label><label><span>New or returning?</span><select name="Patient"><option>New patient</option><option>Returning patient</option></select></label><label><span>Preferred day(s)</span><input name="Preferred days" type="text" placeholder="e.g. Tuesdays or Fridays"></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>Anything the office should know? *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my request</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:info@queenkingdental.com">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+<p class="note" style="margin-top:22px"><strong>Urgent symptoms?</strong> This concept page cannot triage or book you. For severe pain, swelling, bleeding, or trauma, contact the office directly by email at <a href="mailto:info@queenkingdental.com">info@queenkingdental.com</a> — or seek urgent care / call 911 for a medical emergency.</p>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Questions</h2>
+<details><summary>Does this page book my appointment?</summary><p>No. It is an unofficial design concept. It prepares your request for your own email app; the office confirms any appointment directly.</p></details>
+<details><summary>What should a first message include?</summary><p>Reason for the visit, preferred days and times, whether you are a new or returning patient, and the best way to reach you.</p></details>
+<details><summary>How do I reach the office?</summary><p>Email <a href="mailto:info@queenkingdental.com">info@queenkingdental.com</a>.</p></details>
+</div></section></main>
+<footer><div class="wrap foot"><div><strong>Queen King Dental</strong> · Hamilton, Ontario<br><a href="mailto:info@queenkingdental.com">info@queenkingdental.com</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Queen King Dental. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

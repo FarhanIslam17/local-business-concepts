@@ -1,22 +1,214 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Mahin Law — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#faf5ff;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#3b0764;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(170deg,#111827,#3b0764)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #3b0764;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#3b0764;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mahin Law — Design Concept</title>
+<meta name="description" content="Unofficial design concept for Mahin Law in Pickering, Ontario.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;1,8..60,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--stone:#ece7dd;--ink:#23261f;--sage:#5c6b52;--sage-d:#42503a;--clay:#b07d4f;--mut:#666a5e;--line:#d5cdbb;--card:#f6f2e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--stone);line-height:1.65}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.bar{background:var(--ink);color:#e6dfcd;text-align:center;padding:9px 16px;font-size:13px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 5%;background:rgba(236,231,221,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:"Libre Franklin",sans-serif;font-weight:900;font-size:25px;letter-spacing:-.02em;line-height:1}
+.logo span{color:var(--sage)}
+.logo small{display:block;font-family:Inter;font-weight:700;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut);margin-top:5px}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px}nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--sage-d)}
+.btn{display:inline-block;background:var(--sage-d);color:#fff;padding:14px 27px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--sage-d);transition:.25s;cursor:pointer;font:inherit}
+.btn:hover{background:var(--ink);border-color:var(--ink);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff}
+.hero{padding:76px 7% 0;text-align:left}
+.hero .where{font-family:"Source Serif 4",serif;font-style:italic;font-size:20px;color:var(--sage-d)}
+h1{font-family:"Libre Franklin",sans-serif;font-weight:900;letter-spacing:-.035em;font-size:clamp(50px,8.4vw,124px);line-height:.95;margin:18px 0 26px;max-width:11ch}
+h1 em{font-family:"Source Serif 4",serif;font-weight:500;font-style:italic;letter-spacing:-.01em;color:var(--sage-d)}
+.hero-row{display:grid;grid-template-columns:1fr 1.4fr;gap:4vw;align-items:end;margin-bottom:56px}
+.hero p{font-size:18px;color:var(--mut);max-width:46ch;margin:0 0 30px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:8px;display:block}
+.hero-img figcaption{position:absolute;left:22px;bottom:22px;background:rgba(35,38,31,.88);color:#ece7dd;padding:16px 20px;border-radius:8px;font-size:14px;max-width:360px;backdrop-filter:blur(6px)}
+.hero-img figcaption strong{font-family:"Source Serif 4",serif;font-size:18px;display:block}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin-top:64px;background:var(--card)}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:slide 30s linear infinite;font-family:"Libre Franklin",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--sage-d);white-space:nowrap}
+.marquee-track span:after{content:"◆";margin-left:48px;color:var(--clay);font-size:10px}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:92px 7%}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:800;color:var(--sage-d)}
+h2{font-family:"Libre Franklin",sans-serif;font-weight:900;letter-spacing:-.03em;font-size:clamp(34px,4.6vw,60px);line-height:1.02;margin:14px 0 16px;max-width:17ch}
+h2 em{font-family:"Source Serif 4",serif;font-weight:500;font-style:italic;color:var(--sage-d)}
+.lead{color:var(--mut);font-size:17px;max-width:58ch}
+/* expanding practice rows */
+.practice{border-top:1px solid var(--ink);margin-top:48px}
+.prow{border-bottom:1px solid var(--line)}
+.prow button{appearance:none;width:100%;border:0;background:transparent;font:inherit;text-align:left;cursor:pointer;display:grid;grid-template-columns:70px 1fr auto;gap:22px;align-items:center;padding:30px 8px;transition:.2s}
+.prow button:hover{padding-left:20px}
+.prow .no{font-family:"Source Serif 4",serif;font-style:italic;color:var(--clay);font-size:19px}
+.prow h3{font-family:"Libre Franklin",sans-serif;font-weight:700;font-size:clamp(24px,3.4vw,40px);margin:0;letter-spacing:-.02em}
+.prow .plus{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px;transition:.35s}
+.prow.open .plus{transform:rotate(45deg);background:var(--sage-d);color:#fff;border-color:var(--sage-d)}
+.prow .body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.7,.2,1)}
+.prow .body-in{display:grid;grid-template-columns:70px 1fr 320px;gap:22px;padding:0 8px 36px}
+.prow .body p{color:var(--mut);margin:0 0 16px;max-width:56ch}
+.prow .body img{width:100%;height:210px;object-fit:cover;border-radius:8px}
+.prow .body a{font-weight:800;color:var(--sage-d)}
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;background:var(--ink);color:#ece7dd;margin:0 -7%;padding:92px 7%}
+.prep h2{color:#fff}.prep h2 em{color:#b7c4a8}.prep .lead{color:#b9bda9}
+.prep-list{display:grid;gap:12px}
+.prep-item{display:flex;gap:16px;align-items:flex-start;background:#ffffff0a;border:1px solid #ffffff26;border-radius:14px;padding:19px 21px;cursor:pointer;transition:.2s}
+.prep-item:hover{border-color:#ffffff66}
+.prep-item input{width:22px;height:22px;accent-color:var(--clay);margin-top:2px;flex:none;cursor:pointer}
+.prep-item b{display:block;color:#fff}.prep-item span{color:#b9bda9;font-size:14px}
+.prep-item.done{opacity:.55}.prep-item.done b{text-decoration:line-through}
+.prep-count{font-family:"Source Serif 4",serif;font-style:italic;font-size:19px;color:#b7c4a8;margin-top:24px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.val{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:34px}
+.val .n{font-family:"Source Serif 4",serif;font-style:italic;color:var(--clay);font-size:20px}
+.val h3{font-family:"Libre Franklin",sans-serif;font-size:23px;margin:14px 0 10px}.val p{color:var(--mut);margin:0}
+.faq{max-width:820px;margin-top:36px}
+.faq details{border-top:1px solid var(--ink)}
+.faq summary{cursor:pointer;font-family:"Libre Franklin",sans-serif;font-weight:700;font-size:20px;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary:after{content:"+";color:var(--clay)}.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--mut);margin:0 0 22px;max-width:66ch}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:34px}
+label{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+input,select,textarea{width:100%;margin-top:7px;padding:14px 16px;border:1.5px solid var(--line);border-radius:8px;background:#fff;font:inherit;text-transform:none;letter-spacing:0}
+textarea{min-height:104px;resize:vertical}
+.form-msg{display:none;background:#e6ebdd;border:1px solid #c3cfb0;border-radius:8px;padding:15px 17px;font-size:15px;text-transform:none;letter-spacing:0;font-weight:500}
+footer{padding:44px 7%;background:var(--ink);color:#b9bda9;font-size:14px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer strong{color:#fff;font-family:"Libre Franklin",sans-serif;font-size:21px}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:980px){nav{display:none}.hero-row,.prep,.contact{grid-template-columns:1fr}.values{grid-template-columns:1fr}
+.prow .body-in{grid-template-columns:1fr}.prow .body img{height:240px}section{padding:64px 6%}.prep{margin:0 -6%;padding:64px 6%}}
+@media(max-width:560px){.prow button{grid-template-columns:44px 1fr auto}.hero-img img{height:360px}header .btn{padding:11px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none}.prow .body{max-height:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head><body><a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official Mahin Law website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Mahin Law<small>Law · Pickering, Ontario</small></div><a class="btn" href="mailto:info@mahinlaw.ca">Request a consultation</a></header>
-<div class="hero"><div class="k">Pickering · Law</div><h1>Pickering legal help, clearly presented.</h1><p>Mahin Law in Pickering: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Request a consultation</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Real headings and contact details, no placeholders.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Legal services</h3><p>What Mahin Law offers, who it is for, and how to get started in Pickering.</p></article><article><span>02</span><h3>Consultations</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Representation</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Mahin Law · Pickering, Ontario<br>info@mahinlaw.ca</p></div><a class="btn" href="mailto:info@mahinlaw.ca">Request a consultation</a></div></section>
-<footer><strong>Mahin Law</strong> · Pickering, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Mahin Law. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">Mahin <span>Law</span><small>Pickering, Ontario</small></div>
+<nav aria-label="Main"><a href="#practice">Practice</a><a href="#prep">Prepare</a><a href="#values">Approach</a><a href="#faq">Questions</a></nav>
+<a class="btn" href="#contact">Book a consultation</a></header>
+
+<div class="hero">
+ <div class="where">Pickering, Ontario — legal help, clearly presented.</div>
+ <h1>Legal help without the <em>fog.</em></h1>
+ <div class="hero-row">
+  <div>
+   <p>Real practice areas, real next steps, and one consistent way to reach the firm — replacing placeholder pages with information Pickering clients can act on.</p>
+   <div class="hero-cta"><a class="btn" href="#contact">Start a conversation</a><a class="btn ghost" href="#practice">Explore practice areas</a></div>
+  </div>
+  <figure class="hero-img" style="margin:0">
+   <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=80" alt="Two people shaking hands across a desk" onerror="this.style.opacity='0'">
+   <figcaption><strong>First conversations matter</strong>Come as you are — bring questions, leave with a plan.</figcaption>
+  </figure>
+ </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq">
+ <span>Consultations</span><span>Clear next steps</span><span>Pickering, Ontario</span><span>Plain language</span><span>Documents reviewed</span><span>Questions welcome</span>
+</div></div>
+
+<section id="main" id="practice">
+ <div class="reveal"><div class="kicker">Practice areas</div><h2>Open a row. <em>See what it involves.</em></h2>
+ <p class="lead">Final practice areas to be confirmed with the firm. Each row expands in place — no dead placeholder pages, no hunting for a phone number.</p></div>
+ <div class="practice reveal" id="practice-list">
+  <div class="prow open"><button aria-expanded="true"><span class="no">No. 1</span><h3>Consultations &amp; advice</h3><span class="plus">+</span></button>
+   <div class="body"><div class="body-in"><span></span><div>
+    <p>Not sure what kind of legal help you need? A first consultation sorts the facts, the deadlines, and the realistic options — in plain language.</p>
+    <a href="#contact">Request a consultation →</a></div>
+    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="Reviewing documents before signing" loading="lazy" onerror="this.style.opacity='0'"></div></div></div>
+  <div class="prow"><button aria-expanded="false"><span class="no">No. 2</span><h3>Documents &amp; agreements</h3><span class="plus">+</span></button>
+   <div class="body"><div class="body-in"><span></span><div>
+    <p>Contracts and agreements reviewed before you sign — what each clause means, what to negotiate, and what to walk away from.</p>
+    <a href="#prep">Prepare your documents →</a></div>
+    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Planning documents and a laptop" loading="lazy" onerror="this.style.opacity='0'"></div></div></div>
+  <div class="prow"><button aria-expanded="false"><span class="no">No. 3</span><h3>Disputes &amp; next steps</h3><span class="plus">+</span></button>
+   <div class="body"><div class="body-in"><span></span><div>
+    <p>When something has gone wrong, understand the paths available — negotiation, mediation, or formal proceedings — and what each would involve.</p>
+    <a href="#contact">Talk it through →</a></div>
+    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=800&q=80" alt="Stone columns of a courthouse" loading="lazy" onerror="this.style.opacity='0'"></div></div></div>
+  <div class="prow"><button aria-expanded="false"><span class="no">No. 4</span><h3>Planning ahead</h3><span class="plus">+</span></button>
+   <div class="body"><div class="body-in"><span></span><div>
+    <p>The paperwork that protects families and businesses before there is a problem — organized, explained, and kept current.</p>
+    <a href="#contact">Plan ahead →</a></div>
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="A family home at dusk" loading="lazy" onerror="this.style.opacity='0'"></div></div></div>
+ </div>
+</section>
+
+<section id="prep" style="padding-top:0"><div class="prep">
+ <div class="reveal"><div class="kicker" style="color:#b7c4a8">Interactive</div>
+ <h2>Arrive <em>prepared,</em> not overwhelmed.</h2>
+ <p class="lead">Tick off what you have before a first meeting. Missing items are fine — knowing what is missing is itself useful. This concept stores nothing.</p>
+ <p class="prep-count" id="prep-count" aria-live="polite">0 of 5 gathered — a good place to start.</p></div>
+ <div class="prep-list reveal" id="prep-list">
+  <label class="prep-item"><input type="checkbox"><span><b>Key documents</b><span>Contracts, letters, or notices related to your matter.</span></span></label>
+  <label class="prep-item"><input type="checkbox"><span><b>A short timeline</b><span>Dates and events in order, even roughly.</span></span></label>
+  <label class="prep-item"><input type="checkbox"><span><b>Names involved</b><span>People or businesses connected to the matter.</span></span></label>
+  <label class="prep-item"><input type="checkbox"><span><b>Your questions</b><span>Written down, so nothing gets forgotten in the room.</span></span></label>
+  <label class="prep-item"><input type="checkbox"><span><b>Your goal</b><span>What a good outcome looks like to you.</span></span></label>
+ </div>
+</div></section>
+
+<section id="values">
+ <div class="reveal"><div class="kicker">Approach</div><h2>How the work <em>should feel.</em></h2></div>
+ <div class="values">
+  <article class="val reveal"><span class="n">i.</span><h3>Plain language first</h3><p>Legal terms explained when they appear — never used as a wall.</p></article>
+  <article class="val reveal"><span class="n">ii.</span><h3>Costs discussed early</h3><p>How fees work, raised at the start rather than discovered later.</p></article>
+  <article class="val reveal"><span class="n">iii.</span><h3>Written next steps</h3><p>Leave every meeting knowing who does what, and by when.</p></article>
+ </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+ <div class="reveal"><div class="kicker">Questions</div><h2>Before you reach out.</h2></div>
+ <div class="faq reveal">
+  <details><summary>What happens at a first consultation?</summary><p>You describe the situation, the firm asks questions, and you discuss realistic options and next steps. Bring whatever documents you have — see the checklist above.</p></details>
+  <details><summary>Does this page give legal advice?</summary><p>No. This is an unofficial design concept. General information here is not legal advice for your specific situation.</p></details>
+  <details><summary>Where is the firm located?</summary><p>Mahin Law serves Pickering, Ontario. Exact address and hours to be confirmed with the firm before any real site is published.</p></details>
+ </div>
+</section>
+
+<section class="contact" id="contact" style="padding-top:0">
+ <div class="reveal"><div class="kicker">Contact</div><h2>Tell the story <em>in a few lines.</em></h2>
+ <p class="lead">Mahin Law · Pickering, Ontario<br><a href="mailto:info@mahinlaw.ca">info@mahinlaw.ca</a></p>
+ <p class="lead" style="font-size:15px">Concept form only — submissions are not sent or stored. Use the email link for real contact.</p></div>
+ <form id="cform" class="reveal" novalidate>
+  <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+  <label>Matter type<select name="type"><option>Consultation / advice</option><option>Documents / agreement</option><option>Dispute</option><option>Planning ahead</option><option>Not sure yet</option></select></label>
+  <label>Brief summary<textarea name="msg" required placeholder="A few sentences is enough."></textarea></label>
+  <button class="btn" type="submit">Prepare my message</button>
+  <div class="form-msg" id="fmsg" role="status"></div>
+ </form>
+</section>
+
+<footer><div><strong>Mahin Law</strong><br>Pickering, Ontario</div>
+<p style="max-width:62ch;margin:0">Unofficial design concept for illustration only. Not affiliated with or endorsed by Mahin Law. No reviews, prices, hours, results, or credentials are claimed here; details to be confirmed before any real site is published. Photography: Unsplash.</p></footer>
+
+<script>
+const mq=document.getElementById('mq');mq.innerHTML+=mq.innerHTML;
+document.querySelectorAll('.prow').forEach(row=>{
+ const btn=row.querySelector('button'),body=row.querySelector('.body');
+ function set(open){row.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
+  body.style.maxHeight=open?body.scrollHeight+'px':'0px';}
+ if(row.classList.contains('open'))requestAnimationFrame(()=>set(true));
+ btn.addEventListener('click',()=>{const was=row.classList.contains('open');
+  document.querySelectorAll('.prow').forEach(r=>{r.classList.remove('open');
+   r.querySelector('button').setAttribute('aria-expanded','false');
+   r.querySelector('.body').style.maxHeight='0px';});
+  if(!was)set(true);});});
+const boxes=[...document.querySelectorAll('#prep-list input')];
+function prep(){const done=boxes.filter(b=>b.checked).length;
+ boxes.forEach(b=>b.closest('.prep-item').classList.toggle('done',b.checked));
+ document.getElementById('prep-count').textContent=done+' of '+boxes.length+' gathered'+
+  (done===boxes.length?' — you are ready for a first meeting.':done>=3?' — nearly there.':' — a good place to start.');}
+boxes.forEach(b=>b.addEventListener('change',prep));prep();
+document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=document.getElementById('fmsg');
+if(!f.name.value.trim()||!f.msg.value.trim()){m.style.display='block';m.textContent='Please add your name and a brief summary.';return;}
+m.style.display='block';m.innerHTML='Thanks, '+f.name.value.trim().split(' ')[0].replace(/</g,'&lt;')+'. This concept does not send messages — please email <a href="mailto:info@mahinlaw.ca">info@mahinlaw.ca</a> to reach the firm.';});
+addEventListener('resize',()=>document.querySelectorAll('.prow.open .body').forEach(b=>b.style.maxHeight=b.scrollHeight+'px'));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.prow .body').forEach(b=>b.style.maxHeight='none');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

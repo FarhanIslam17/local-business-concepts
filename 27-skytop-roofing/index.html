@@ -1,22 +1,100 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Skytop Roofing — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#ecfeff;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#164e63;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(120deg,#111827,#164e63)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #164e63;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#164e63;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Skytop Roofing website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Skytop Roofing<small>Roofing · Port Hope, Ontario</small></div><a class="btn" href="mailto:info@skytoproofing.ca">Request an estimate</a></header>
-<div class="hero"><div class="k">Port Hope · Roofing</div><h1>Port Hope roofing, residential and commercial.</h1><p>Skytop Roofing in Port Hope: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Request an estimate</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Typo fixed, zero counters removed, services clear.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Residential roofing</h3><p>What Skytop Roofing offers, who it is for, and how to get started in Port Hope.</p></article><article><span>02</span><h3>Commercial roofing</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Repairs</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Skytop Roofing · Port Hope, Ontario<br>info@skytoproofing.ca</p></div><a class="btn" href="mailto:info@skytoproofing.ca">Request an estimate</a></div></section>
-<footer><strong>Skytop Roofing</strong> · Port Hope, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Skytop Roofing. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Skytop Roofing in Port Hope: residential and commercial roofing and repairs, with an estimate request builder.">
+<title>Skytop Roofing — Design Concept | Port Hope</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.bar{position:relative;z-index:60;text-align:center;padding:9px 16px;font:600 12.5px/1.4 system-ui;letter-spacing:.02em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#111;padding:10px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid #0003;font:inherit;background:#fff;color:#17202a}
+label{font-weight:700;font-size:.92rem;display:block}label span{display:block;margin-bottom:6px}
+.err{color:#b91c1c;font-weight:700;min-height:1.4em}.out{white-space:pre-wrap;background:#fff;color:#17202a;border-radius:12px;padding:16px;display:none}
+.out.show{display:block}.faq details{border-top:1px solid #0002;padding:16px 0}.faq summary{cursor:pointer;font-weight:800;font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:Archivo,system-ui;background:#0d151c;color:#eef3f6}.bar{background:#c97b3f;color:#14100c}
+.wrap{max-width:1240px;margin:auto;padding:0 6%}header{position:sticky;top:0;z-index:50;background:#0d151ce8;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1f}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:20px}.logo{font-weight:900;letter-spacing:.14em;text-transform:uppercase}.logo b{color:#e09a5a}
+#nav{display:flex;gap:28px}#nav a{text-decoration:none;font-weight:600}#nav a:hover{color:#e09a5a}#menuBtn{display:none;background:none;border:1px solid #fff5;color:#fff;border-radius:8px;padding:8px 14px;font:inherit}
+.btn{display:inline-block;background:#c97b3f;color:#14100c;border:0;padding:15px 26px;border-radius:4px;font:800 1rem Archivo;cursor:pointer;text-decoration:none;transition:.25s}.btn:hover{background:#e09a5a;transform:translateY(-2px)}.btn.alt{background:transparent;color:#fff;border:1.5px solid #fff7}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:82vh}.hero-txt{padding:9vh 6% 8vh 12%;align-self:center}
+.k{color:#e09a5a;letter-spacing:.28em;text-transform:uppercase;font-weight:800;font-size:.8rem}
+h1{font-size:clamp(3rem,7vw,6.2rem);line-height:.96;letter-spacing:-.02em;margin:.25em 0;text-transform:uppercase}h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #e09a5a}
+.hero p{font-size:1.18rem;color:#c3d0d9;max-width:46ch}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-img{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);position:relative}.hero-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.hero-img figcaption{position:absolute;bottom:18px;right:18px;background:#0d151cd9;padding:8px 14px;font-size:.8rem;border-left:3px solid #c97b3f}
+.strip{border-block:1px solid #ffffff22;padding:18px 0;overflow:hidden;white-space:nowrap;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#8fa5b3}
+.strip div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}h2{font-size:clamp(2.1rem,4.5vw,3.4rem);line-height:1.05;margin:0 0 14px;text-transform:uppercase;letter-spacing:-.01em}
+.lede{color:#aebfca;max-width:62ch;font-size:1.1rem}
+.svc{margin-top:48px;border-top:1px solid #ffffff22}.svc article{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:24px;padding:34px 10px;border-bottom:1px solid #ffffff22;transition:.3s}
+.svc article:hover{background:#14212c;padding-left:24px}.svc .n{font-size:2rem;font-weight:900;color:#c97b3f}.svc h3{font-size:1.6rem;margin:0}.svc p{color:#aebfca;margin:0}
+.fix{background:#c97b3f;color:#1a120a;padding:34px 6%;display:flex;gap:28px;align-items:center;flex-wrap:wrap}.fix strong{font-size:1.4rem}.fix p{margin:0;max-width:70ch;font-weight:600}
+.builder{background:#111e29;border:1px solid #ffffff1c;border-radius:8px;padding:clamp(24px,4vw,48px)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{grid-column:1/-1}.fine{color:#8fa5b3;font-size:.9rem}
+.faq summary{color:#eef3f6}.faq p{color:#aebfca}footer{border-top:1px solid #ffffff22;padding:44px 0;color:#8fa5b3}.foot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero-txt{padding:56px 6% 40px}.hero-img{clip-path:none;height:340px}.svc article{grid-template-columns:52px 1fr}.svc p{grid-column:2}
+#nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0d151c;flex-direction:column;padding:20px 6%}#nav.open{display:flex}#menuBtn{display:block}.fgrid,.foot{grid-template-columns:1fr}section{padding:64px 0}}
+@media(max-width:900px){.wrap{padding-left:20px!important;padding-right:20px!important}}/*qa-mobile-pad*/
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<div class="bar" role="note">Design concept only — not the official Skytop Roofing website. Nothing here can be booked or bought.</div>
+
+<header><div class="wrap nav"><a class="logo" href="#top" style="text-decoration:none">Skytop <b>Roofing</b></a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#process">Process</a><a href="#estimate">Estimate builder</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="main"><div class="hero" id="top"><div class="hero-txt rv"><p class="k">Port Hope, Ontario</p>
+<h1>Port Hope roofs, <em>quoted plainly.</em></h1>
+<p>Residential and commercial roofing, plus repairs — presented plainly, so you can see what Skytop Roofing does and start an estimate without hunting through the page.</p>
+<div class="cta"><a class="btn" href="#estimate">Build my estimate request</a><a class="btn alt" href="#services">See services</a></div></div>
+<figure class="hero-img" style="margin:0"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=80" alt="Stock photo of a house exterior illustrating this roofing design concept" onerror="this.style.opacity='0'"><figcaption>Concept imagery — not a Skytop project</figcaption></figure></div>
+<div class="strip" aria-hidden="true"><div>Residential roofing &nbsp;·&nbsp; Commercial roofing &nbsp;·&nbsp; Repairs &nbsp;·&nbsp; Port Hope &nbsp;·&nbsp; Residential roofing &nbsp;·&nbsp; Commercial roofing &nbsp;·&nbsp; Repairs &nbsp;·&nbsp; Port Hope &nbsp;·&nbsp;</div></div>
+<section id="services"><div class="wrap"><p class="k rv">What we do</p><h2 class="rv">Three things.<br>No filler.</h2>
+<div class="svc">
+<article class="rv"><span class="n">01</span><h3>Residential roofing</h3><p>Roofing work for homes in the Port Hope area. Tell us about the house, the roof's age if you know it, and what you're seeing — that is enough to start the conversation.</p></article>
+<article class="rv"><span class="n">02</span><h3>Commercial roofing</h3><p>Roofing for commercial properties, scoped around the building rather than a one-size package. Property type and access details help the first reply be a useful one.</p></article>
+<article class="rv"><span class="n">03</span><h3>Repairs</h3><p>Leaks, damage, or a section that no longer looks right. Describe where the problem shows up inside and out; photos can follow by email.</p></article></div></div></section>
+<div class="fix rv"><strong>What this concept fixes</strong><p>The current site's “Commerical” typo and zero-value counters are gone. Services read correctly, and the estimate path is one tap from anywhere on the page.</p></div>
+<section id="process"><div class="wrap"><p class="k rv">Process</p><h2 class="rv">From first message<br>to clear next step</h2>
+<div class="svc">
+<article class="rv"><span class="n">1</span><h3>Describe the roof</h3><p>Use the builder below: property type, concern, and timing. Two minutes, no account, nothing submitted behind your back.</p></article>
+<article class="rv"><span class="n">2</span><h3>Send it your way</h3><p>The concept prepares the message; you open it in your own email app or copy it. You stay in control of what gets sent.</p></article>
+<article class="rv"><span class="n">3</span><h3>Hear back with next steps</h3><p>Timing, options, and what an on-site look would involve — confirmed directly with the business, not promised by a webpage.</p></article></div></div></section>
+<section id="estimate" style="padding-top:0"><div class="wrap"><div class="builder rv"><p class="k">Estimate builder</p><h2>Start the request</h2>
+<form id="enquiry" data-email="info@skytoproofing.ca" data-subject="Estimate request — Skytop Roofing (concept)" novalidate>
+<div class="fgrid"><label><span>Property type</span><select name="Property type"><option>Residential</option><option>Commercial</option><option>Not sure</option></select></label><label><span>What do you need?</span><select name="Need"><option>New roof / replacement</option><option>Repair</option><option>Not sure — advice first</option></select></label><label><span>Timing</span><select name="Timing"><option>As soon as possible</option><option>This season</option><option>Planning ahead</option></select></label><label><span>Town / area</span><input name="Area" type="text" placeholder="e.g. Port Hope"></label>
+<label><span>Your name *</span><input name="name" autocomplete="name" required></label>
+<label><span>Email or phone *</span><input name="contact" autocomplete="email" required></label>
+<label class="wide"><span>What is happening with the roof? *</span><textarea name="detail" rows="4" required></textarea></label></div>
+<p class="err" id="err" role="alert"></p><button class="btn" type="submit">Prepare my estimate request</button>
+<p class="fine">This concept does not send or store anything. It prepares a message you can review, copy, or open in your own email app.</p>
+<div class="out" id="out" aria-live="polite"></div>
+<div id="mailWrap" style="display:none;gap:12px;flex-wrap:wrap;margin-top:14px"><a class="btn" id="mail" href="mailto:info@skytoproofing.ca">Open in my email app</a><button class="btn alt" type="button" id="copy">Copy message</button></div></form>
+</div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap faq"><h2 class="rv">Before you write</h2>
+<details><summary>What should I include in a first message?</summary><p>Property type, what you are seeing (leak, missing shingles, staining), roughly when it started, and your town. That is plenty for a first reply.</p></details>
+<details><summary>Does this page book or price anything?</summary><p>No. This is an unofficial design concept. It prepares a message for your own email app; pricing and scheduling are confirmed with Skytop Roofing directly.</p></details>
+<details><summary>How do I reach the business?</summary><p>Email <a href="mailto:info@skytoproofing.ca">info@skytoproofing.ca</a>.</p></details>
+</div></section></main>
+<footer><div class="wrap foot"><div><strong>Skytop Roofing</strong> · Port Hope, Ontario<br><a href="mailto:info@skytoproofing.ca">info@skytoproofing.ca</a></div>
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Skytop Roofing. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published. Photography is stock imagery from <a href="https://unsplash.com" rel="noopener">Unsplash</a>, shown to illustrate layout and mood — not photos of this business or its work.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});$$('.rv').forEach(el=>io.observe(el));
+const mb=$('#menuBtn');if(mb)mb.onclick=()=>{const n=$('#nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+$$('[data-filter]').forEach(b=>b.onclick=()=>{$$('[data-filter]').forEach(x=>x.classList.toggle('on',x===b));$$('[data-cat]').forEach(c=>c.style.display=(b.dataset.filter==='all'||c.dataset.cat===b.dataset.filter)?'':'none')});
+const form=$('#enquiry');
+if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),detail=(d.get('detail')||'').trim();
+if(!name||!contact||!detail){$('#err').textContent='Please add your name, a way to reach you, and a few details.';return}$('#err').textContent='';
+let lines=[`Name: ${name}`,`Contact: ${contact}`];for(const[k,v]of d.entries()){if(!['name','contact','detail'].includes(k)&&String(v).trim())lines.push(`${k}: ${v}`)}lines.push('',detail);
+const extra=window.__extra?window.__extra():'';
+const body=lines.join('\n')+(extra?'\n\n'+extra:'');const out=$('#out');out.textContent=body;out.classList.add('show');
+$('#mail').href='mailto:'+form.dataset.email+'?subject='+encodeURIComponent(form.dataset.subject)+'&body='+encodeURIComponent(body);
+$('#mailWrap').style.display='flex';out.scrollIntoView({behavior:'smooth',block:'nearest'})});
+const cp=$('#copy');if(cp)cp.onclick=async()=>{try{await navigator.clipboard.writeText($('#out').textContent);cp.textContent='Copied'}catch{cp.textContent='Select the text above to copy'}};
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

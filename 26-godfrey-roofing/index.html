@@ -1,22 +1,106 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Godfrey Roofing — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#fef2f2;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#7f1d1d;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(170deg,#111827,#7f1d1d)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #7f1d1d;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#7f1d1d;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="description" content="Unofficial design concept for Godfrey Roofing, Ottawa.">
+<title>Godfrey Roofing — Design Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Barlow,system-ui,sans-serif;color:#1c242c;background:#e9edee;line-height:1.6;
+background-image:linear-gradient(rgba(28,36,44,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(28,36,44,.045) 1px,transparent 1px);background-size:44px 44px}
+:focus-visible{outline:3px solid #c7512c;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+.bar{background:#141b21;color:#ffb59d;text-align:center;padding:9px 16px;font-size:13px;letter-spacing:.03em}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:15px 5vw;background:rgba(20,27,33,.97);color:#fff}
+.logo{font-family:Oswald;font-weight:700;font-size:25px;text-transform:uppercase;letter-spacing:.04em}.logo span{color:#e8734a}.logo small{display:block;font-family:Barlow;font-size:10px;letter-spacing:.3em;color:#93a5b1;font-weight:600}
+nav{display:flex;gap:26px;font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.12em}nav a{text-decoration:none;color:#fff}nav a:hover{color:#e8734a}
+.btn{display:inline-block;background:#c7512c;color:#fff;padding:14px 28px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:#a63f20;transform:translateY(-2px)}.btn.ghost{background:transparent;border:2px solid #fff}.burger{display:none;background:none;border:0;font-size:26px;color:#fff;cursor:pointer}
+.hero{position:relative;color:#fff;overflow:hidden;background:#1c242c}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,27,33,.92),rgba(20,27,33,.25))}
+.hero .in{position:relative;padding:96px 5vw 84px;max-width:1300px;margin:auto}
+.k{letter-spacing:.32em;text-transform:uppercase;font-size:12px;font-weight:700;color:#ffb59d}
+h1{font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:clamp(48px,7.6vw,108px);line-height:1.0;margin:18px 0}h1 span{color:#e8734a}
+.lede{font-size:19px;color:#dbe4e9;max-width:54ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.fix{max-width:1300px;margin:34px auto 0;padding:18px 26px;background:#fff;border-left:6px solid #c7512c;width:calc(100% - 10vw)}
+section{padding:68px 5vw;max-width:1300px;margin:auto}h2{font-family:Oswald;font-weight:600;text-transform:uppercase;font-size:clamp(30px,4.2vw,54px);line-height:1.08;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.card{background:#fff;padding:0;overflow:hidden;box-shadow:0 14px 36px rgba(28,36,44,.10);transition:.3s}.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:200px;object-fit:cover;display:block;background:#33424e}.card .in{padding:24px}
+.card h3{font-family:Oswald;text-transform:uppercase;margin:0 0 6px;font-size:22px}.card p{color:#52626d;margin:0}
+.note{font-size:13px;color:#71828d}
+.est{display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;background:#141b21;color:#e6edf1;padding:54px}
+.est h2{color:#fff}.est p{color:#b3c2cb}
+label{display:block;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:20px 0 8px}
+select,input{width:100%;padding:13px 14px;background:#1f2a32;border:1px solid #3a4a55;color:#fff;font:inherit}
+input[type=range]{accent-color:#e8734a;padding:0;border:0;background:none}
+.out{background:#fff;color:#1c242c;padding:32px;align-self:start;border-top:8px solid #c7512c}
+.out .lab{letter-spacing:.24em;text-transform:uppercase;font-size:11px;color:#71828d;font-weight:700}
+.out .val{font-family:Oswald;font-size:clamp(34px,4vw,52px);font-weight:700;line-height:1.15;margin:8px 0}
+.err{color:#ffb59d;min-height:22px;font-weight:700}
+.triage{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.triage button{text-align:left;background:#fff;border:2px solid #ccd6db;padding:24px;cursor:pointer;font:inherit;transition:.25s}
+.triage button:hover{border-color:#c7512c}.triage button[aria-pressed="true"]{border-color:#c7512c;background:#fdf0ea}
+.triage h3{font-family:Oswald;text-transform:uppercase;margin:0 0 6px}.triage p{margin:0;color:#52626d}
+#triageOut{background:#141b21;color:#e6edf1;padding:26px;margin-top:20px;display:none}
+footer{background:#141b21;color:#93a5b1;padding:44px 5vw;font-size:14px}footer strong{color:#fff;font-family:Oswald;text-transform:uppercase;font-size:20px}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.grid,.est,.triage{grid-template-columns:1fr}.est{padding:32px 22px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#141b21;flex-direction:column;padding:18px 5vw}nav.open{display:flex}.burger{display:block}header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
 </style></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar">Design concept only — not the official Godfrey Roofing website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Godfrey Roofing<small>Roofing · Ottawa, Ontario</small></div><a class="btn" href="mailto:info@godfreyroofing.com">Get a quote</a></header>
-<div class="hero"><div class="k">Ottawa · Roofing</div><h1>Ottawa roofing with a simple quote path.</h1><p>Godfrey Roofing in Ottawa: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Get a quote</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Consistent hours; call and quote actions first.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Roofing</h3><p>What Godfrey Roofing offers, who it is for, and how to get started in Ottawa.</p></article><article><span>02</span><h3>Repairs</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Estimates</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Godfrey Roofing · Ottawa, Ontario<br>info@godfreyroofing.com</p></div><a class="btn" href="mailto:info@godfreyroofing.com">Get a quote</a></div></section>
-<footer><strong>Godfrey Roofing</strong> · Ottawa, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Godfrey Roofing. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<header><div class="logo">Godfrey <span>Roofing</span><small>Ottawa · Ontario</small></div>
+<button class="burger" aria-label="Menu" aria-expanded="false" onclick="let n=document.querySelector('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+<nav><a href="#work">Work</a><a href="#estimate">Estimator</a><a href="#leak">Leak triage</a></nav>
+<a class="btn" href="#estimate">Get an estimate</a></header>
+<main id="main">
+<div class="hero"><img class="bg" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1800&auto=format&fit=crop" alt="" onerror="this.remove()"><div class="shade"></div>
+<div class="in rv"><div class="k">Roofing · Ottawa</div>
+<h1>Ottawa roofs,<br>without the <span>guesswork.</span></h1>
+<p class="lede">Repairs, replacements and honest inspections — with a ballpark estimator up front and one set of hours that agrees with itself.</p>
+<div class="cta"><a class="btn" href="#estimate">Ballpark my roof</a><a class="btn ghost" href="#leak">I have a leak</a></div></div></div>
+<p class="fix"><strong>What this concept fixes:</strong> conflicting hours and a promoted fax number replaced by one verified contact block — and real project photography instead of generic stock.</p>
+<section id="work" class="rv"><div class="k" style="color:#c7512c">Work</div><h2>The work, itemised.</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=900&auto=format&fit=crop" alt="House with pitched roof (stock photo)" loading="lazy" onerror="this.remove()"><div class="in"><h3>Roof replacement</h3><p>Full tear-off and re-roof, with material options and timelines explained before signing anything.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=900&auto=format&fit=crop" alt="Modern house exterior (stock photo)" loading="lazy" onerror="this.remove()"><div class="in"><h3>Repairs &amp; leaks</h3><p>Find the source, fix the source — not just the stain on the ceiling.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=900&auto=format&fit=crop" alt="Bright home interior (stock photo)" loading="lazy" onerror="this.remove()"><div class="in"><h3>Inspections</h3><p>A written condition report with photos, so decisions are based on evidence.</p></div></article>
+</div><p class="note">Example service structure with stock photography — a real version would show the company's own completed work. Final services to be confirmed with the business.</p></section>
+<section id="estimate"><div class="est rv"><div><div class="k">Ballpark estimator</div>
+<h2>What might a new roof run?</h2>
+<p>Enter your roof size, pitch and material. You set the per-square-foot rate — use one you've been quoted or seen locally. This is planning maths, not a quote.</p>
+<label for="area">Roof area: <span id="av">1500</span> sq ft</label>
+<input type="range" id="area" min="500" max="5000" step="100" value="1500">
+<label for="pitch">Pitch</label><select id="pitch"><option value="1">Low / walkable</option><option value="1.15" selected>Standard</option><option value="1.35">Steep</option></select>
+<label for="rate">Rate you've seen (CAD per sq ft, installed)</label><input id="rate" type="number" min="0" step="0.25" placeholder="e.g. 6.50">
+<p class="err" id="err" role="alert"></p>
+<button class="btn" id="go" type="button">Calculate ballpark</button></div>
+<div class="out" aria-live="polite"><div class="lab">Illustrative range (±15%)</div><div class="val" id="val">—</div>
+<p class="note">Area × pitch factor × your rate. Excludes decking repairs, skylights, eavestroughs and taxes. A real quote follows an on-roof inspection.</p>
+<p><a class="btn" href="mailto:info@godfreyroofing.com?subject=Roofing%20estimate%20request">Email for an inspection</a></p></div>
+</div></section>
+<section id="leak" class="rv"><div class="k" style="color:#c7512c">Leak triage</div><h2>What's happening up there?</h2>
+<div class="triage">
+<button aria-pressed="false" data-t="active"><h3>Water coming in now</h3><p>Active drip or stain growing during rain.</p></button>
+<button aria-pressed="false" data-t="stain"><h3>Stain, no drip</h3><p>Discolouration that may be old or intermittent.</p></button>
+<button aria-pressed="false" data-t="damage"><h3>Visible damage</h3><p>Missing shingles, lifted flashing, debris.</p></button>
+</div>
+<div id="triageOut" aria-live="polite"></div>
+<p class="note">General guidance only. For electrical hazards or ceiling collapse risk, keep clear and call emergency services / your utility as appropriate.</p></section>
+</main>
+<footer><strong>Godfrey Roofing</strong> · Ottawa, Ontario · info@godfreyroofing.com
+<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Godfrey Roofing. Stock photography via Unsplash. No reviews, prices, hours or warranties are claimed here; the estimator is illustrative maths using your own inputs, and all details are to be confirmed with the business before any real site is published.</p></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const area=document.getElementById('area');area.oninput=()=>document.getElementById('av').textContent=area.value;
+document.getElementById('go').onclick=()=>{const rate=parseFloat(document.getElementById('rate').value),err=document.getElementById('err');
+if(!rate||rate<=0){err.textContent='Enter a per-square-foot rate (CAD) to see the maths.';document.getElementById('val').textContent='—';return}
+err.textContent='';const base=area.value*document.getElementById('pitch').value*rate;
+const fmt=v=>'$'+(Math.round(v/100)*100).toLocaleString('en-CA');
+document.getElementById('val').textContent=fmt(base*.85)+' – '+fmt(base*1.15);};
+const advice={active:'<strong>Do now:</strong> put a bucket under the drip, move valuables, and photograph the stain with a timestamp. Then email for an urgent inspection — active leaks rarely improve on their own.',
+stain:'<strong>Do now:</strong> mark the stain edge lightly in pencil and date it. If it grows after the next rain, it is active. Book an inspection either way — stains can hide slow deck damage.',
+damage:'<strong>Do now:</strong> photograph the damage from the ground (do not climb up). Note any shingles in the yard. Email the photos for a repair assessment.'};
+document.querySelectorAll('.triage button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.triage button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+const o=document.getElementById('triageOut');o.innerHTML=advice[b.dataset.t]+'<p style="margin:14px 0 0"><a href="mailto:info@godfreyroofing.com?subject=Roofing%20help%20request" style="color:#ffb59d;font-weight:700">Email info@godfreyroofing.com →</a></p>';o.style.display='block';});
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>

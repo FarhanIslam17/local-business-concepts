@@ -1,22 +1,239 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Wilson&#x27;s Roofing — Design Concept</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:#17202a;background:#fff7ed;line-height:1.55}
-.bar{background:#111827;color:#fde68a;text-align:center;padding:9px;font-size:13px}header{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;background:#fff;position:sticky;top:0;box-shadow:0 2px 14px #0001;z-index:2}
-.logo{font-weight:850;font-size:20px}.logo small{display:block;color:#64748b;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.btn{display:inline-block;background:#9a3412;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800}.ghost{background:transparent;border:2px solid #fff}
-.hero{padding:76px 6%;color:#fff;background:linear-gradient(145deg,#111827,#9a3412)}.hero .k{letter-spacing:.16em;text-transform:uppercase;font-weight:800;opacity:.85}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.08;max-width:17ch;margin:14px 0}.hero p{max-width:58ch;font-size:19px;color:#e5e7eb}
-.fix{margin:26px 6%;background:#fff;border-left:6px solid #9a3412;padding:20px 24px;border-radius:12px;box-shadow:0 4px 20px #0001}section{padding:44px 6%}h2{font-size:34px;margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}article{background:#fff;padding:26px;border-radius:16px;box-shadow:0 4px 20px #0001}article span{color:#9a3412;font-weight:900}article p{color:#5b6b7a}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.steps div{padding:24px;background:#111827;color:#fff;border-radius:16px}
-.contact{background:#fff;border-radius:18px;padding:30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer{padding:34px 6%;background:#111827;color:#cbd5e1;font-size:14px}
-@media(max-width:640px){header .btn{display:none}.hero{padding:54px 6%}}
-</style></head><body>
-<div class="bar">Design concept only — not the official Wilson&#x27;s Roofing website. Nothing here can be booked or bought.</div>
-<header><div class="logo">Wilson&#x27;s Roofing<small>Roofing · Oshawa, Ontario</small></div><a class="btn" href="mailto:info@wilsonsroofing.ca">Get a roofing quote</a></header>
-<div class="hero"><div class="k">Oshawa · Roofing</div><h1>Oshawa roofing with a clear quote path.</h1><p>Wilson&#x27;s Roofing in Oshawa: services, trust signals, and one clear way to reach out, built for how customers actually browse on mobile.</p><a class="btn" href="#contact">Get a roofing quote</a> <a class="btn ghost" href="#services">View services</a></div>
-<div class="fix"><strong>What this concept fixes:</strong> Lorem ipsum and zero counters gone; real services up front.</div>
-<section id="services"><h2>Services</h2><div class="grid"><article><span>01</span><h3>Roof replacement</h3><p>What Wilson&#x27;s Roofing offers, who it is for, and how to get started in Oshawa.</p></article><article><span>02</span><h3>Roof repair</h3><p>Straightforward details up front, so visitors can decide without calling around.</p></article><article><span>03</span><h3>Inspections &amp; estimates</h3><p>The next step is one tap away, with contact details that match everywhere on the site.</p></article></div></section>
-<section><h2>How it works</h2><div class="steps"><div><h3>1. Reach out</h3><p>Call or email with what you need.</p></div><div><h3>2. Get clear next steps</h3><p>Know timing, options, and what happens next.</p></div><div><h3>3. Book with confidence</h3><p>One consistent source for hours and contact details.</p></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Ready to talk?</h2><p>Wilson&#x27;s Roofing · Oshawa, Ontario<br>info@wilsonsroofing.ca</p></div><a class="btn" href="mailto:info@wilsonsroofing.ca">Get a roofing quote</a></div></section>
-<footer><strong>Wilson&#x27;s Roofing</strong> · Oshawa, Ontario<p>Unofficial design concept for illustration only. Not affiliated with or endorsed by Wilson&#x27;s Roofing. No reviews, prices, hours, or credentials are claimed here; details to be confirmed with the business before any real site is published.</p></footer>
-</body></html>
+<!DOCTYPE html>
+<html lang="en-CA"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wilson's Roofing, Oshawa — Design Concept</title>
+<meta name="description" content="Unofficial design concept for Wilson's Roofing in Oshawa, Ontario. Roof replacement, repair and inspections with a clear quote path.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#17181c;--coal2:#22242b;--orange:#f2620f;--amber:#ffb703;--paper:#f7f4ee;--mut:#5c6068;--line:#e2ddd2}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--paper);color:var(--coal);line-height:1.6;overflow-x:hidden}
+::selection{background:var(--amber)}:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99}
+.concept{background:var(--orange);color:#fff;text-align:center;font-size:.82rem;font-weight:700;padding:.55rem 1rem}
+header{position:absolute;top:37px;left:0;right:0;z-index:50}
+.nav{max-width:1240px;margin:auto;display:flex;align-items:center;gap:2rem;padding:1.2rem 1.4rem}
+.logo{color:#fff;text-decoration:none;font-family:Archivo;font-weight:900;font-size:1.45rem;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+.logo span{color:var(--orange)}.logo small{display:block;font-size:.58rem;letter-spacing:.34em;color:#d8dbe2;margin-top:.35rem}
+nav.links{margin-left:auto;display:flex;gap:1.8rem}nav.links a{color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:.08em}
+nav.links a:hover{color:var(--amber)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:1rem 1.8rem;border-radius:6px;border:2px solid var(--orange);cursor:pointer;font:inherit;text-transform:uppercase;letter-spacing:.05em;transition:.25s;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+.btn:hover{background:var(--amber);border-color:var(--amber);color:var(--coal);transform:translateY(-2px)}
+.btn.ghost{background:rgba(0,0,0,.25);border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--coal)}
+.hero{position:relative;background:var(--coal);color:#fff;padding:10.5rem 1.4rem 7rem;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(23,24,28,.94) 30%,rgba(23,24,28,.35) 75%)}
+.hero-in{position:relative;z-index:2;max-width:1240px;margin:auto}
+.kicker{display:inline-block;background:var(--orange);color:#fff;font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;padding:.45rem .9rem;transform:skewX(-12deg)}
+h1{font-family:Archivo;font-weight:900;text-transform:uppercase;font-size:clamp(3rem,7.5vw,6.4rem);line-height:.94;letter-spacing:-.02em;margin:1.4rem 0;max-width:11ch}
+h1 span{color:transparent;-webkit-text-stroke:2.5px var(--amber)}
+.lede{font-size:1.2rem;color:#e6e8ee;max-width:34rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.4rem}
+.hero-strip{position:relative;z-index:2;max-width:1240px;margin:3.5rem auto 0;display:flex;gap:2.5rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.25);padding-top:1.4rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.hero-strip b{color:var(--amber)}
+section{padding:5rem 1.4rem}.wrap{max-width:1240px;margin:auto}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--orange)}
+h2{font-family:Archivo;font-weight:900;text-transform:uppercase;font-size:clamp(2.1rem,4.4vw,3.6rem);line-height:1;letter-spacing:-.015em;margin-top:.7rem}
+.sub{color:var(--mut);max-width:38rem;margin-top:1rem;font-size:1.06rem}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:3rem}
+.card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--coal);padding:2.1rem;transition:.3s;position:relative}
+.card:hover{border-top-color:var(--orange);transform:translateY(-6px);box-shadow:0 24px 48px rgba(23,24,28,.14)}
+.card .n{font-family:Archivo;font-weight:900;font-size:2.6rem;color:#eee7d8;line-height:1}
+.card h3{font-family:Archivo;font-weight:800;text-transform:uppercase;font-size:1.3rem;margin:.9rem 0 .5rem}
+.card p{color:var(--mut)}
+.card a{color:var(--orange);font-weight:800;text-decoration:none;display:inline-block;margin-top:1.1rem}
+.dark{background:var(--coal);color:#e8eaf0}.dark h2{color:#fff}.dark .sub{color:#a7adb9}
+.calc{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;margin-top:3rem;align-items:start}
+.calc label{font-weight:700;display:flex;justify-content:space-between;margin:1.6rem 0 .5rem;color:#fff;text-transform:uppercase;letter-spacing:.06em;font-size:.88rem}
+.calc label output{color:var(--amber);font-family:Archivo}
+input[type=range]{width:100%;accent-color:var(--orange);height:30px;cursor:pointer}
+.seg{display:flex;gap:.6rem;flex-wrap:wrap}
+.seg button{padding:.7rem 1.2rem;background:var(--coal2);border:1.5px solid #3a3d47;color:#fff;border-radius:6px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}
+.seg button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange)}
+.mats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:.6rem}
+.mat{background:var(--coal2);border:1.5px solid #3a3d47;border-radius:10px;padding:1rem;cursor:pointer;text-align:left;color:#fff;font:inherit;transition:.2s}
+.mat b{font-family:Archivo;text-transform:uppercase;display:block}
+.mat span{color:#a7adb9;font-size:.85rem}
+.mat[aria-pressed="true"]{border-color:var(--amber);background:#2c2417;box-shadow:inset 0 0 0 1px var(--amber)}
+.result{background:#fff;color:var(--coal);border-radius:14px;padding:2.2rem;position:sticky;top:24px}
+.result .area{font-family:Archivo;font-weight:900;font-size:3.2rem;line-height:1}
+.result .range{font-family:Archivo;font-weight:900;font-size:1.9rem;color:var(--orange);margin-top:1rem;line-height:1.15}
+.result p{color:var(--mut);font-size:.92rem;margin-top:.8rem}
+.signs{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.signs img{width:100%;height:480px;object-fit:cover;border-radius:14px}
+.check-list{display:grid;gap:.8rem;margin-top:2rem}
+.sign{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;cursor:pointer;align-items:flex-start;transition:.2s}
+.sign:hover{border-color:var(--orange)}.sign input{width:21px;height:21px;accent-color:var(--orange);margin-top:.2rem;flex:none}
+.sign b{display:block}.sign span{color:var(--mut);font-size:.94rem}
+#signVerdict{margin-top:1.2rem;font-weight:700;color:var(--orange);min-height:1.6em}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+.book img{width:100%;height:420px;object-fit:cover;border-radius:14px;margin-top:1.8rem}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:2.2rem;box-shadow:0 24px 50px rgba(23,24,28,.1)}
+form label{font-weight:700;display:block;margin:1.1rem 0 .4rem}
+input,select,textarea{width:100%;font:inherit;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--coal)}
+input:focus,select:focus,textarea:focus{border-color:var(--orange);outline:none;box-shadow:0 0 0 3px rgba(242,98,15,.18)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.err{color:#b3261e;font-weight:700;margin-top:.6rem;min-height:1.3em}
+.confirm{display:none;background:#fff4e8;border:1.5px solid var(--amber);border-radius:12px;padding:1.2rem;margin-top:1.2rem}
+.confirm.show{display:block}
+details{border-bottom:1px solid var(--line);padding:1.2rem .2rem;max-width:840px}
+summary{font-family:Archivo;font-weight:800;text-transform:uppercase;font-size:1.05rem;cursor:pointer}
+details p{color:var(--mut);margin-top:.6rem;max-width:44rem}
+footer{background:var(--coal);color:#b9bec9;padding:3.5rem 1.4rem 2rem}
+.foot{max-width:1240px;margin:auto;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer a.btn{color:#fff}footer a{color:var(--amber)}.fine{max-width:1240px;margin:2.5rem auto 0;border-top:1px solid #33363f;padding-top:1.2rem;font-size:.84rem;color:#7d838f}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:920px){nav.links{display:none}header{position:relative;top:0;background:var(--coal)}.nav{gap:1rem}.nav .btn{padding:.7rem 1rem;font-size:.85rem;white-space:nowrap}.hero{padding-top:3.2rem!important}.svc,.calc,.signs,.book{grid-template-columns:1fr}.mats{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.hero{padding:8.5rem 1.2rem 4.5rem}section{padding:3.4rem 1.1rem}.result{position:static}.signs img{height:320px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+/*qa-safety*/img{background:linear-gradient(135deg,rgba(120,125,115,.35),rgba(70,80,75,.35))}.skip{position:absolute;left:-9999px;top:0}.skip:focus{left:8px;top:8px;z-index:999;background:#fff;color:#111;padding:10px 14px;border-radius:6px}
+</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Design concept only — not the official Wilson's Roofing website. Nothing here can be booked or bought.</div>
+<header><div class="nav">
+<a class="logo" href="#top">Wilson<span>'s</span> Roofing<small>Oshawa · Ontario</small></a>
+<nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#estimator">Quote estimator</a><a href="#signs">Warning signs</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#quote" style="margin-left:auto">Get a roofing quote</a>
+</div></header>
+<main id="main">
+<div class="hero" id="top">
+<img class="bg" src="https://images.unsplash.com/photo-1632759145351-1d592919f522?w=1800&q=80&auto=format&fit=crop" alt="" fetchpriority="high" onerror="this.style.opacity='0'">
+<div class="hero-in">
+<span class="kicker">Roofing · Oshawa</span>
+<h1>A roof over it. <span>Done right.</span></h1>
+<p class="lede">Replacement, repair and inspections — real services up front, a clear quote path, and no placeholder text where your answers should be.</p>
+<div class="cta"><a class="btn" href="#quote">Get a roofing quote →</a><a class="btn ghost" href="#estimator">Estimate my roof first</a></div>
+<div class="hero-strip"><span><b>01</b>&nbsp; Replacement</span><span><b>02</b>&nbsp; Repair</span><span><b>03</b>&nbsp; Inspections &amp; estimates</span></div>
+</div></div>
+
+<section id="services"><div class="wrap reveal">
+<p class="eyebrow">Services</p><h2>What we do up there</h2>
+<p class="sub">Straightforward details up front, so you can decide without calling around.</p>
+<div class="svc">
+<div class="card"><p class="n">01</p><h3>Roof replacement</h3><p>When repairs stop making sense, a full replacement planned around your home, your material and your timeline.</p><a href="#estimator">Size my roof →</a></div>
+<div class="card"><p class="n">02</p><h3>Roof repair</h3><p>Leaks, lifted shingles, storm damage — find the actual source first, then fix that, not everything around it.</p><a href="#signs">Check warning signs →</a></div>
+<div class="card"><p class="n">03</p><h3>Inspections &amp; estimates</h3><p>Not sure what you need? Start with an inspection and a written estimate you can compare, line by line.</p><a href="#quote">Request an estimate →</a></div>
+</div></div></section>
+
+<section class="dark" id="estimator"><div class="wrap reveal">
+<p class="eyebrow">Interactive estimator</p><h2>How big is your roof, really?</h2>
+<p class="sub">Slide, tap, done. You get an estimated roof area and an illustrative planning range — so a quote conversation starts from shared numbers.</p>
+<div class="calc">
+<div>
+<label for="sqft">Home footprint <output id="sqftOut">1,400 sq ft</output></label>
+<input type="range" id="sqft" min="600" max="4000" step="50" value="1400">
+<label>Roof pitch</label>
+<div class="seg" id="pitch" role="group" aria-label="Roof pitch">
+<button type="button" data-f="1.06" aria-pressed="false">Low slope</button>
+<button type="button" data-f="1.18" aria-pressed="true">Standard</button>
+<button type="button" data-f="1.38" aria-pressed="false">Steep</button>
+</div>
+<label>Material</label>
+<div class="mats" id="mats">
+<button type="button" class="mat" data-lo="5.5" data-hi="8" aria-pressed="true"><b>Asphalt shingle</b><span>The common, cost-effective default</span></button>
+<button type="button" class="mat" data-lo="11" data-hi="17" aria-pressed="false"><b>Metal</b><span>Longer life, higher upfront cost</span></button>
+<button type="button" class="mat" data-lo="9" data-hi="14" aria-pressed="false"><b>Cedar / premium</b><span>Character look, more upkeep</span></button>
+</div>
+<label>Complexity</label>
+<div class="seg" id="complex" role="group" aria-label="Roof complexity">
+<button type="button" data-f="1" aria-pressed="true">Simple rectangle</button>
+<button type="button" data-f="1.12" aria-pressed="false">Some valleys / dormers</button>
+<button type="button" data-f="1.25" aria-pressed="false">Very cut-up</button>
+</div>
+</div>
+<div class="result" aria-live="polite">
+<p style="letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--orange)">Estimated roof area</p>
+<div class="area"><span id="area">–</span><span style="font-size:1.1rem;color:var(--mut)"> sq ft</span></div>
+<p id="squares"></p>
+<div class="range" id="range">–</div>
+<p>Illustrative planning range using sample per-square-foot rates — <b>not Wilson's Roofing pricing</b> and not a quote. Your real number comes from an inspection of your actual roof.</p>
+<a class="btn" href="#quote" style="margin-top:1.2rem">Turn this into a quote request →</a>
+</div></div></div></section>
+
+<section id="signs"><div class="wrap signs reveal">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1100&q=80&auto=format&fit=crop" alt="House with a shingled roof and front lawn" loading="lazy" onerror="this.style.opacity='0'">
+<div>
+<p class="eyebrow">Self-check</p><h2>Is your roof trying to tell you something?</h2>
+<p class="sub">Tick anything you have noticed. Two or more usually means an inspection is worth it before the next big rain.</p>
+<div class="check-list" id="signList"></div>
+<p id="signVerdict" aria-live="polite"></p>
+</div></div></section>
+
+<section id="quote" style="padding-top:0"><div class="wrap book reveal">
+<div><p class="eyebrow">Get a roofing quote</p><h2>One form.<br>One clear quote path.</h2>
+<p class="sub">Your estimator numbers ride along automatically. This concept form builds your request on screen and can open it as an email draft — nothing is sent automatically.</p>
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1000&q=80&auto=format&fit=crop" alt="Suburban house with driveway and pitched roof" loading="lazy" onerror="this.style.opacity='0'"></div>
+<form id="quoteForm" novalidate>
+<label for="svc">I need</label>
+<select id="svc"><option>Roof replacement</option><option>Roof repair</option><option>Inspection &amp; estimate</option><option>Not sure yet</option></select>
+<div class="grid2"><div><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Full name" required></div>
+<div><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.ca" required></div></div>
+<label for="addr">Property address or neighbourhood <span style="color:var(--mut);font-weight:400">(optional)</span></label>
+<input id="addr" placeholder="e.g. Whitby border, near Thickson Rd">
+<label for="notes">What are you seeing? <span style="color:var(--mut);font-weight:400">(optional)</span></label>
+<textarea id="notes" rows="3" placeholder="e.g. Shingles curling on the south side, stain on the bedroom ceiling…"></textarea>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit" style="width:100%;justify-content:center">Build my quote request</button>
+<div class="confirm" id="confirm" aria-live="polite"></div>
+</form></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap reveal">
+<p class="eyebrow">Questions</p><h2 style="margin-bottom:2rem">Before you call</h2>
+<details><summary>Repair or replace — how do I know?</summary><p>Age, how widespread the wear is, and whether leaks keep returning. The warning-signs check above is a start; an inspection settles it with photos of your actual roof, not a sales pitch.</p></details>
+<details><summary>Is the estimator my quote?</summary><p>No. It uses sample rates to give a planning range. A real quote needs your roof measured and its condition seen — layers, decking, ventilation and access all move the number.</p></details>
+<details><summary>Is this the official Wilson's Roofing website?</summary><p>No. This is an unofficial design concept showing how the site could look and work. It is not affiliated with or endorsed by Wilson's Roofing, and nothing can be booked or bought here.</p></details>
+</div></section>
+</main>
+<footer><div class="foot">
+<div><p style="font-family:Archivo;font-weight:900;text-transform:uppercase;font-size:1.4rem;color:#fff">Wilson's Roofing</p><p>Oshawa, Ontario</p></div>
+<div><p>Reach the business directly:</p><p><a href="mailto:info@wilsonsroofing.ca">info@wilsonsroofing.ca</a></p></div>
+<a class="btn" href="#quote">Get a roofing quote</a></div>
+<p class="fine">Unofficial design concept for illustration only. Not affiliated with or endorsed by Wilson's Roofing. No reviews, prices, hours or credentials are claimed here; estimator figures use sample rates and are not this business's pricing. All details to be confirmed with the business before any real site is published. Photography: Unsplash.</p>
+</footer>
+<script>
+let pitchF=1.18,complexF=1,matLo=5.5,matHi=8,matName="Asphalt shingle";
+const sqft=document.getElementById('sqft');
+const fmt=n=>Math.round(n).toLocaleString('en-CA');
+function calc(){document.getElementById('sqftOut').textContent=fmt(+sqft.value)+" sq ft";
+const area=sqft.value*pitchF*complexF*1.08;
+document.getElementById('area').textContent=fmt(area);
+document.getElementById('squares').textContent="About "+(area/100).toFixed(1)+" roofing squares, including a waste allowance.";
+document.getElementById('range').textContent="$"+fmt(area*matLo)+" – $"+fmt(area*matHi);}
+sqft.addEventListener('input',calc);
+function seg(id,fn){const el=document.getElementById(id);
+el.querySelectorAll('button').forEach(b=>b.onclick=()=>{el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b);calc();});}
+seg('pitch',b=>pitchF=parseFloat(b.dataset.f));
+seg('complex',b=>complexF=parseFloat(b.dataset.f));
+document.querySelectorAll('.mat').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.mat').forEach(x=>x.setAttribute('aria-pressed',x===b));
+matLo=parseFloat(b.dataset.lo);matHi=parseFloat(b.dataset.hi);matName=b.querySelector('b').textContent;calc();});
+calc();
+const signs=[["Curling or cupping shingles","Edges lifting means the shingle is near the end of its life."],
+["Granules in the gutters","Bald spots age fast under sun and freeze-thaw."],
+["Ceiling or attic stains","Water is already getting in somewhere above."],
+["Missing or cracked shingles","Open seams are where leaks start."],
+["Sagging roofline","Possible decking or structural issue — do not wait."],
+["Moss or dark streaks","Trapped moisture shortens shingle life."]];
+const signList=document.getElementById('signList');
+signs.forEach(s=>{const l=document.createElement('label');l.className='sign';
+l.innerHTML=`<input type="checkbox"><span><b>${s[0]}</b><span>${s[1]}</span></span>`;signList.appendChild(l);});
+signList.addEventListener('change',()=>{const n=signList.querySelectorAll('input:checked').length;
+document.getElementById('signVerdict').textContent=
+n===0?"":n===1?"One sign: worth mentioning when you request an estimate.":
+n<=3?n+" signs: an inspection is a sensible next step before the next big rain.":
+n+" signs: do not wait on this — request an inspection and estimate now.";});
+document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();
+const name=document.getElementById('name').value.trim(),email=document.getElementById('email').value.trim(),
+svc=document.getElementById('svc').value,addr=document.getElementById('addr').value.trim(),
+notes=document.getElementById('notes').value.trim(),err=document.getElementById('err');
+if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="Please add your name and a valid email.";return;}
+err.textContent="";
+const est=`Estimated roof area ${document.getElementById('area').textContent} sq ft, ${matName}, illustrative range ${document.getElementById('range').textContent} (sample rates)`;
+const body=encodeURIComponent(`Hi Wilson's Roofing,\n\nI'd like a quote for: ${svc}\nName: ${name}\nEmail: ${email}${addr?'\nProperty: '+addr:''}\n${est}${notes?'\nNotes: '+notes:''}`);
+const c=document.getElementById('confirm');c.classList.add('show');
+c.innerHTML=`<b>Quote request ready, ${name.split(' ')[0]}.</b><br>${svc} · ${est}.<br><span style="color:var(--mut)">Concept demo — nothing was sent.</span><br><a class="btn" style="margin-top:.8rem" href="mailto:info@wilsonsroofing.ca?subject=${encodeURIComponent('Roofing quote request — '+svc)}&body=${body}">Open this as an email draft →</a>`;});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script><script>setTimeout(()=>document.querySelectorAll(".reveal,.rv").forEach(e=>e.classList.add("in")),4000)</script></body></html>
