@@ -828,6 +828,44 @@ h3{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.1}
 .proof figcaption{color:rgba(233,232,226,.86)}
 .proof figcaption span{color:rgba(233,232,226,.82)}
 
+/* micro-type floor at 320 */
+@media (max-width:560px){
+  .hero__credit{font-size:.72rem}
+  .gallery figcaption{font-size:.7rem}
+  .svc-group__head span{font-size:.68rem}
+  .hero__rail span{font-size:.72rem}
+}
+
+/* footer and small print: clear 4.5:1 */
+.foot__tag,.foot__bar,.foot__concept{color:rgba(239,241,240,.78)}
+.foot__addr{color:rgba(239,241,240,.82)}
+.hero__credit{color:#fff;background:rgba(15,20,18,.84);font-size:.72rem}
+.gallery figcaption{font-size:.72rem}
+
+/* micro-type and contrast: header line and group labels */
+.brand__sub{font-size:.66rem;color:#4A5A4C}
+.svc-group__head span{font-size:.7rem;color:#4A5A4C}
+@media (min-width:981px){.hero__credit{font-size:.72rem}.gallery figcaption{font-size:.72rem}}
+
+/* wordmark and tagline must render fully inside 320 */
+@media (max-width:400px){
+  .brand__name{font-size:.94rem;letter-spacing:0;white-space:normal;line-height:1.12}
+  .brand__sub{font-size:.58rem;letter-spacing:.08em;white-space:normal;line-height:1.2}
+  .brand{gap:8px}
+  .site-head__actions .btn{display:none}
+}
+
+/* the brand must yield, not push the menu button off-screen */
+.site-head__in{display:flex;align-items:center;gap:12px}
+.brand{min-width:0;flex:1 1 auto}
+.brand__type{min-width:0}
+.site-head__actions{flex:0 0 auto}
+.burger{flex:0 0 auto}
+@media (max-width:560px){
+  .brand__name{font-size:.9rem}
+  .brand__sub{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -892,7 +930,7 @@ h3{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.1}
   <section class="hero" id="top">
     <div class="wrap hero__in">
       <div class="hero__copy">
-        <p class="kicker" data-reveal>Landscape construction &middot; since 2004</p>
+        <p class="kicker" data-reveal>Landscape construction, since 2004</p>
         <h1 data-reveal>Ground that <em>holds</em>. Outdoors you actually use.</h1>
         <p class="hero__sub" data-reveal>Empire Landscaping builds retaining walls, paver driveways, patios and walkways across Kelowna and the Okanagan. The company has been at it since 2004.</p>
         <div class="hero__cta" data-reveal>
@@ -909,7 +947,7 @@ h3{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.1}
       <div class="hero__media" data-reveal>
         <img src="images/hero-700.jpg"
              srcset="images/hero-480.jpg 480w, images/hero-700.jpg 700w"
-             sizes="(max-width:980px) calc(100vw - 32px), 595px"
+             sizes="(max-width:980px) calc(100vw - 32px), (max-width:1180px) 44vw, 595px"
              width="700" height="525" alt="A retaining wall and stone stairs built by Empire Landscaping."
              fetchpriority="high" decoding="async" loading="eager">
         <span class="hero__credit">Photograph from the company's own site</span>
@@ -978,7 +1016,7 @@ h3{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.1}
       <figure data-reveal>
         <img src="images/paver-683.jpg"
              srcset="images/paver-480.jpg 480w, images/paver-683.jpg 683w"
-             sizes="(max-width:620px) 100vw, 683px"
+             sizes="(max-width:620px) 100vw, 682px"
              width="683" height="455" alt="A paver walkway and patio built by Empire Landscaping."
              loading="lazy" decoding="async">
         <figcaption>Paving, from the company's own gallery</figcaption>
@@ -986,7 +1024,7 @@ h3{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.1}
       <figure data-reveal>
         <img src="images/water-660.jpg"
              srcset="images/water-480.jpg 480w, images/water-660.jpg 660w"
-             sizes="(max-width:620px) 100vw, 683px"
+             sizes="(max-width:620px) 100vw, 660px"
              width="660" height="440" alt="A rock water feature with planting, built by Empire Landscaping."
              loading="lazy" decoding="async">
         <figcaption>Water and planting, from the company's own gallery</figcaption>
