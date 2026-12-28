@@ -306,11 +306,12 @@ h3{font-size:1.28rem;letter-spacing:-.01em;font-weight:500}
 .svc__list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--teal-tint);box-shadow:inset 0 0 0 1px rgba(14,106,110,.35)}
 .materials{
   margin-top:clamp(36px,5vw,56px);padding-top:26px;border-top:1px solid var(--line);
-  display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px;
+  display:grid;grid-template-columns:1.3fr 1fr;gap:18px 34px;align-items:start;
 }
+.materials__group{display:flex;flex-direction:column;gap:10px;min-width:0}
 .materials__label{font-size:.72rem;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.materials__label--gap{margin-top:26px}
-.materials__list{display:flex;flex-wrap:wrap;gap:10px 30px}
+.materials__label--gap{margin-top:0}
+.materials__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:6px 26px}
 .materials__list li{
   font-family:var(--font-display);font-size:1.02rem;color:#3B4A4C;letter-spacing:-.005em;
 }
@@ -598,6 +599,10 @@ h3{font-size:1.28rem;letter-spacing:-.01em;font-weight:500}
 .ownernotes__title{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#8FD0CB;font-weight:600}
 .ownernotes ul{display:grid;gap:8px;font-size:.88rem;line-height:1.6;list-style:disc;padding-left:20px}
 
+@media (max-width:760px){
+  .materials{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
@@ -787,21 +792,25 @@ h3{font-size:1.28rem;letter-spacing:-.01em;font-weight:500}
       </div>
 
       <div class="materials" data-reveal>
-        <p class="materials__label">Materials</p>
-        <ul class="materials__list">
-          <li>Asphalt shingle</li>
-          <li>Metal</li>
-          <li>Flat roof systems, EPDM</li>
-          <li>Vinyl siding</li>
-          <li>Eavestrough and fascia</li>
-        </ul>
-        <p class="materials__label materials__label--gap">Suppliers</p>
-        <ul class="materials__list">
-          <li>CertainTeed</li>
-          <li>Gentek</li>
-          <li>Royal Building Solutions</li>
-          <li>GAF</li>
-        </ul>
+        <div class="materials__group">
+          <p class="materials__label">Materials</p>
+          <ul class="materials__list">
+            <li>Asphalt shingle</li>
+            <li>Metal</li>
+            <li>Flat roof systems, EPDM</li>
+            <li>Vinyl siding</li>
+            <li>Eavestrough and fascia</li>
+          </ul>
+        </div>
+        <div class="materials__group">
+          <p class="materials__label">Suppliers</p>
+          <ul class="materials__list">
+            <li>CertainTeed</li>
+            <li>Gentek</li>
+            <li>Royal Building Solutions</li>
+            <li>GAF</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
