@@ -576,6 +576,19 @@ h3{font-size:1.28rem;letter-spacing:-.01em;font-weight:500}
   .contact-list li{grid-template-columns:1fr;gap:4px}
 }
 
+/* confirmation panel: rows are block-level pairs, and the panel keeps the card's width */
+.summary-row{display:block}
+.form-done{width:100%;max-width:100%}
+.form-done #doneSummary{display:block;width:100%}
+
+.form-card{width:100%;min-width:0;display:block}
+.quote__grid > *,.form__grid > *{min-width:0}
+.form-card .form-done{display:block}
+
+@media (max-width:900px){
+  .quote__grid,.form__grid{grid-template-columns:minmax(0,1fr)}
+}
+
 /* ============================================================
    Climate Pro Calgary — theme tokens and type system
    Navy and steel for the cooling side, amber for the heating side.
@@ -643,6 +656,9 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
 .choice{border-radius:var(--r-control)}
 .form-card{border-radius:var(--r-md)}
 .chips li,.chips span{border-radius:var(--r-pill)}
+@media (max-width:900px){
+  .quote__grid,.form__grid{grid-template-columns:minmax(0,1fr)}
+}
 
 /* ============================================================
    Climate Pro Calgary — section treatments
@@ -1102,12 +1118,12 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
           <fieldset class="step" data-step="1">
             <legend>What do you need?</legend>
             <div class="choice-grid">
-              <label class="choice"><input type="radio" name="service" value="Heat pump" data-summary data-required><span>Heat pump</span></label>
-              <label class="choice"><input type="radio" name="service" value="Furnace or thermostat" data-summary data-required><span>Furnace / thermostat</span></label>
-              <label class="choice"><input type="radio" name="service" value="Air conditioning" data-summary data-required><span>Air conditioning</span></label>
-              <label class="choice"><input type="radio" name="service" value="Water heater" data-summary data-required><span>Water heater</span></label>
-              <label class="choice"><input type="radio" name="service" value="Garage heater" data-summary data-required><span>Garage heater</span></label>
-              <label class="choice"><input type="radio" name="service" value="Not sure yet" data-summary data-required><span>Not sure yet</span></label>
+              <label class="choice"><input type="radio" name="service" value="Heat pump" data-summary data-required aria-required="true"><span>Heat pump</span></label>
+              <label class="choice"><input type="radio" name="service" value="Furnace or thermostat" data-summary data-required aria-required="true"><span>Furnace / thermostat</span></label>
+              <label class="choice"><input type="radio" name="service" value="Air conditioning" data-summary data-required aria-required="true"><span>Air conditioning</span></label>
+              <label class="choice"><input type="radio" name="service" value="Water heater" data-summary data-required aria-required="true"><span>Water heater</span></label>
+              <label class="choice"><input type="radio" name="service" value="Garage heater" data-summary data-required aria-required="true"><span>Garage heater</span></label>
+              <label class="choice"><input type="radio" name="service" value="Not sure yet" data-summary data-required aria-required="true"><span>Not sure yet</span></label>
             </div>
             <p class="err" data-err="service" role="alert"></p>
           </fieldset>
@@ -1116,7 +1132,7 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
             <legend>About the job</legend>
             <div class="field">
               <label for="need">What is happening</label>
-              <select id="need" name="need" data-summary data-required>
+              <select id="need" name="need" data-summary data-required aria-required="true">
                 <option value="">Choose one</option>
                 <option>New installation</option>
                 <option>Replacement</option>
@@ -1129,12 +1145,12 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
             </div>
             <div class="field">
               <label for="town">Town or community</label>
-              <input id="town" name="town" type="text" autocomplete="address-level2" placeholder="Calgary" data-summary data-required>
+              <input id="town" name="town" type="text" autocomplete="address-level2" placeholder="Calgary" data-summary data-required aria-required="true">
               <p class="err" data-err="town" role="alert"></p>
             </div>
             <div class="field">
               <label for="timing">How soon</label>
-              <select id="timing" name="timing" data-summary data-required>
+              <select id="timing" name="timing" data-summary>
                 <option value="">Choose one</option>
                 <option>Today, it is an emergency</option>
                 <option>This week</option>
@@ -1149,12 +1165,12 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
             <div class="field-row">
               <div class="field">
                 <label for="name">Name</label>
-                <input id="name" name="name" type="text" autocomplete="name" data-summary data-required>
+                <input id="name" name="name" type="text" autocomplete="name" data-summary data-required aria-required="true">
                 <p class="err" data-err="name" role="alert"></p>
               </div>
               <div class="field">
                 <label for="phone">Phone</label>
-                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="587-555-0123" data-summary data-required>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="587-555-0123" data-summary data-required aria-required="true">
                 <p class="err" data-err="phone" role="alert"></p>
               </div>
             </div>
@@ -1566,7 +1582,20 @@ h3{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.2}
         } else {
           val = (el.value || '').trim();
         }
-        if (val) parts.push(el.getAttribute('data-summary') + ': ' + val);
+        if (val) {
+          var lab = (el.getAttribute('data-summary') || '').trim();
+          if (!lab) {
+            var fs = el.closest ? el.closest('fieldset') : null;
+            var lg = fs ? fs.querySelector('legend') : null;
+            var lbl = el.id ? form.querySelector('label[for="' + el.id + '"]') : null;
+            if (!lbl && el.closest) lbl = el.closest('label');
+            if (el.type === 'radio' && lg) { lab = lg.textContent; }
+            else { lab = (lbl ? lbl.textContent : (lg ? lg.textContent : el.name)) || el.name; }
+            lab = lab.replace(/\(optional\)/i, '').replace(/\s+/g, ' ').trim();
+            lab = lab.charAt(0).toUpperCase() + lab.slice(1);
+          }
+          parts.push(lab + ': ' + val);
+        }
       });
       if (doneSummary) {
         doneSummary.innerHTML = '';
